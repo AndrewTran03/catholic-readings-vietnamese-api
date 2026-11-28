@@ -1,4 +1,6 @@
-# Catholic Readings Vietnamese API
+# `Catholic Readings Vietnamese` API
+
+⭐️ `Front (Landing)` Page (🏡): `https://andrewtran03.github.io/catholic-readings-vietnamese-api/index.html` ⭐️
 
 Free static JSON REST API for daily Vietnamese Catholic Mass readings hosted on GitHub Pages, inspired by [cpbjr/catholic-readings-api](https://github.com/cpbjr/catholic-readings-api) and aligned with the US Catholic (USCCB) liturgical calendar.
 
@@ -112,6 +114,11 @@ Base URL: `https://andrewtran03.github.io/catholic-readings-vietnamese-api/`
 └── tests/
     ├── fixtures/                           # Real sanitized thanhlinh.net HTML snapshots
     └── test_scraper.py                     # Unit & fixture tests
+└── static/                                 # Front (Landing) page
+    ├── front-page.html
+    ├── styles.css
+    └── app.js
+└── index.html
 ```
 
 ## Usage
