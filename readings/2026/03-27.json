@@ -1,0 +1,18 @@
+{
+  "date": "2026-03-27",
+  "monthDay": "3/27",
+  "season": "Lent",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Gr 20, 10-13",
+    "psalm": "Tv 17, 2-3a. 3bc-4. 5-6. 7",
+    "psalmRefrain": "Trong cơn đại hoạ, tôi đã cầu khẩn Chúa, tôi đã kêu xin Thiên Chúa của tôi",
+    "psalmText": "Đáp: Trong cơn đại hoạ, tôi đã cầu khẩn Chúa, tôi đã kêu xin Thiên Chúa của tôi\n1. Lạy Chúa là Thiên Chúa, là sơn động chỗ con nương mình, là khiên thuẫn, là uy quyền cứu độ, là sức hộ phù con. Con xướng ca khen ngợi cầu cứu Chúa, và con sẽ được cứu thoát khỏi tay quân thù.\n2. Sóng tử thần đã bao bọc thân con, và thác nước ôn dịch làm con kinh hãi. Thừng chão địa ngục đã quấn lấy con, lưới tử thần đã chụp bắt con rồi.\n3. Trong cơn đại hoạ, tôi đã cầu khẩn Chúa, tôi đã kêu xin Thiên Chúa của tôi; từ nơi thánh đài, Ngài nghe rõ tiếng, và tiếng tôi kêu thấu đến tai Ngài.",
+    "gospelAcclamation": "Ga 6:63c, 68c",
+    "gospelAcclamationText": "Lạy Chúa, Lời Chúa là Thần Khí và là Sự Sống, Chúa có những lời đem lại sự sống đời đời.",
+    "gospel": "Ga 10, 31-42"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-453",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-453",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/03-27.json"
+}

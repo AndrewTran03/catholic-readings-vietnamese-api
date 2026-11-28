@@ -1,0 +1,18 @@
+{
+  "date": "2026-10-07",
+  "monthDay": "10/7",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Gl 2, 1-2. 7-14",
+    "psalm": "Tv 116, 1. 2",
+    "psalmRefrain": "Hãy đi rao giảng Tin Mừng khắp thế gian (Mc 16, 15).",
+    "psalmText": "Đáp: Hãy đi rao giảng Tin Mừng khắp thế gian (Mc 16, 15).\n1) Toàn thể chư dân, hãy khen ngợi Chúa! Hết thảy các nước, hãy chúc tụng Người! - Đáp.\n2) Vì tình thương Chúa dành cho chúng ta thực là mãnh liệt, và lòng trung thành của Chúa tồn tại muôn đời. - Đáp.",
+    "gospelAcclamation": "Rm 8:15bc",
+    "gospelAcclamationText": "Alleluia. Alleluia. Anh em đã nhận được Thần Khí làm cho nên nghĩa tử, nhờ đó chúng ta được kêu lên rằng:\"Áp-ba! Cha ơi!\"Alleluia.",
+    "gospel": "Lc 11, 1-4"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-647",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-647",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/10-07.json"
+}

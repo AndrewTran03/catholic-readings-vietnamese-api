@@ -1,0 +1,18 @@
+{
+  "date": "2026-06-11",
+  "monthDay": "6/11",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Cv 11, 21b-26; 13, 1-3",
+    "psalm": "Tv 97, 1. 2-3a. 3cd-4. 5-6",
+    "psalmRefrain": "Chúa đã công bố ơn cứu độ trước mặt chư dân (c. 2a).",
+    "psalmText": "Đáp: Chúa đã công bố ơn cứu độ trước mặt chư dân (c. 2a).\n1. Hãy ca tụng Chúa một bài ca mới, vì Người đã thực hiện những việc lạ lùng. Tay mặt Người đã đem lại toàn thắng, cùng với cánh tay thánh thiện của Người.\n2. Chúa đã công bố ơn cứu độ, đã tỏ sự công chính Người trước mặt chư dân. Người đã nhớ lại lòng nhân hậu và trung thành đối nhà Israel.\n3. Mọi dân trên khắp cùng bờ cõi trái đất đã nhìn thấy ơn cứu độ của Thiên Chúa chúng tôi. Toàn thể địa cầu hãy hân hoan mừng Chúa, hãy vui mừng hoan lạc và đàn ca.\n4. Hãy ca mừng Chúa với đàn cầm thụ, với đàn cầm thụ, với nhạc cụ râm ran: Hãy thổi sáo và rúc tù và, hân hoan trước thánh nhan Chúa là Vua.",
+    "gospelAcclamation": "Ga 13:34",
+    "gospelAcclamationText": "Alleluia, alleluia! - Chúa nói: Thầy ban cho anh em một điều răn mới, là anh em hãy yêu thương nhau, như Thầy đã yêu thương anh em. - Alleluia.",
+    "gospel": "Mt 5, 20-26"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-529",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-529",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/06-11.json"
+}

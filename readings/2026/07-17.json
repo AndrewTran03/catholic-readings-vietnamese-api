@@ -1,0 +1,18 @@
+{
+  "date": "2026-07-17",
+  "monthDay": "7/17",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Is 38, 1-6. 21-22. 7-8",
+    "psalm": "Is 38, 10. 11. 12. 16",
+    "psalmRefrain": "Lạy Chúa, xin cứu mạng sống con, ngõ hầu con khỏi phải chết (c. 17b).",
+    "psalmText": "Đáp: Lạy Chúa, xin cứu mạng sống con, ngõ hầu con khỏi phải chết (c. 17b).\n1. Con đã từng nói: Đến nửa đời con, con sẽ đi đến cửa địa ngục. Con sẽ bị giam giữ những năm cuối đời con.\n2. Con đã từng nói: Con sẽ không nhìn thấy Thiên Chúa trong đất nước những kẻ nhân sinh: con sẽ không còn thấy người ta nữa, không còn trông thấy dân chúng sống yên vui.\n3. Miêu duệ con đã xa cách và lìa bỏ con, như chiếc lều của những mục tử. Như người thợ dệt, con lôi cuốn đời sống con đi; con chặt đứt nó, khi nó còn muốn kéo dài.\n4. Lạy Chúa, đời sống con là như thế, và đời sống tinh thần của con cũng như vậy, nhưng xin Chúa hãy thuyên chữa và cứu sống con\".",
+    "gospelAcclamation": "Ga 10:27",
+    "gospelAcclamationText": "Alleluia, alleluia! - Chúa nói: Chiên của tôi thì nghe tiếng tôi; tôi biết chúng, và chúng theo tôi. - Alleluia.",
+    "gospel": "Mt 12, 1-8"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-565",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-565",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/07-17.json"
+}

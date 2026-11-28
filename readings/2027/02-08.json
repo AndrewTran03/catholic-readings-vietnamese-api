@@ -1,0 +1,18 @@
+{
+  "date": "2027-02-08",
+  "monthDay": "2/8",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "St 1, 1-19",
+    "psalm": "Tv 103, 1-2a. 5-6. 10 và 12. 24 và 35c",
+    "psalmRefrain": "Nguyện cho Chúa hân hoan vì công cuộc của Chúa (c. 31b).",
+    "psalmText": "Đáp: Nguyện cho Chúa hân hoan vì công cuộc của Chúa (c. 31b).\n1. Linh hồn tôi ơi, hãy chúc tụng Chúa. Lạy Chúa là Thiên Chúa của con, Ngài rất ư vĩ đại! Ngài mặc lấy oai nghiêm huy hoàng, ánh sáng choàng thân như mang áo khoác.\n2. Ngài dựng vững địa cầu trên nền tảng, cho tới muôn đời nó chẳng lung lay. Ngài dùng biển che phủ nó như áo che thân, trên ngọn núi non muôn ngàn nước đọng.\n3. Ngài lệnh cho mạch nước tràn ra thành suối, chúng chảy rì rào giữa miền non núi. Bên cạnh chúng, chim trời cư ngụ, từ trong ngành cây vang ra tiếng hót.\n4. Lạy Chúa, thực nhiều thay công cuộc của Ngài! Ngài đã tạo thành vạn vật cách khôn ngoan, địa cầu đầy dẫy loài thụ tạo của Ngài. Linh hồn tôi ơi, hãy chúc tụng Chúa.",
+    "gospelAcclamation": "x. Mt 4,23",
+    "gospelAcclamationText": "Alleluia, alleluia! – Đức Giê-su rao giảng Tin Mừng Nước Trời, và chữa hết mọi kẻ bệnh hoạn tật nguyền trong dân. – Alleluia.",
+    "gospel": "Mc 6, 53-56"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-773",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-773",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2027/02-08.json"
+}

@@ -1,0 +1,17 @@
+{
+  "date": "2026-01-07",
+  "monthDay": "1/7",
+  "season": "Christmas",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "1 Ga 4, 11-18",
+    "psalm": "Tv 71, 2. 10. 12-13",
+    "psalmRefrain": "Lạy Chúa, muôn dân khắp mặt đất sẽ thờ lạy Chúa (c. 11).",
+    "psalmText": "Đáp: Lạy Chúa, muôn dân khắp mặt đất sẽ thờ lạy Chúa (c. 11).\n1. Lạy Chúa, xin ban quyền xét đoán khôn ngoan cho đức vua, và ban sự công chính cho hoàng tử, để người đoán xét dân Chúa cách công minh, và phân xử người nghèo khó cách chính trực.\n2. Các vua xứ Tác-xi và quần đảo sẽ mang lễ vật đến, các vua xứ Ả-rập và Saba sẽ đem triều cống lễ vật.\n3. Vì Người sẽ cứu thoát kẻ nghèo khó khỏi tay kẻ quyền thế, và sẽ cứu người bất hạnh không ai giúp đỡ. Người sẽ thương xót kẻ yếu đuối và người thiếu thốn, và cứu thoát mạng sống kẻ cùng khổ.",
+    "gospelAcclamationText": "Alleluia, alleluia! - Lạy Chúa Kitô, vinh danh Chúa là Đấng được loan truyền giữa muôn dân. Vinh danh Chúa là Đấng cả hoàn cầu tin kính. - Alleluia.",
+    "gospel": "Mc 6, 45-52"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-374",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-374",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/01-07.json"
+}

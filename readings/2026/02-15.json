@@ -1,0 +1,19 @@
+{
+  "date": "2026-02-15",
+  "monthDay": "2/15",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Hc 15,16-21",
+    "psalm": "Tv 118,1-2.4-5.17-18.33-34",
+    "psalmRefrain": "Phúc đức những ai tiến thân trong luật pháp của Chúa.",
+    "psalmText": "Đáp: Phúc đức những ai tiến thân trong luật pháp của Chúa.\n1. Phúc đức những ai có đường lối tinh tuyền, họ tiến thân trong luật pháp của Chúa. Phúc đức những ai giữ lời Chúa răn bảo, những người đó tận tâm tìm kiếm Chúa.\n2. Phần Chúa, Chúa ban bố huấn lệnh, để chúng được tuân giữ hết sức ân cần. Nguyện cho đường nẻo tôi vững chắc, để tuân giữ thánh chỉ của Chúa.\n3. Xin gia ân cho tôi tớ Chúa được sống, để tuân giữ những lời Chúa răn. Xin mở rộng tâm hồn con mắt của tôi, để quan chiêm những điều kỳ diệu trong luật Chúa.\n4. Lạy Chúa, xin tỏ cho tôi biết đường lối thánh chỉ Ngài, để tôi được hoàn toàn tuân giữ. Xin giáo huấn tôi, để tôi tuân giữ luật pháp của Ngài và để tôi hết lòng vâng theo luật đó.",
+    "secondReading": "1 Cr 2,6-10",
+    "gospelAcclamation": "x. Mt 11:25",
+    "gospelAcclamationText": "Alleluia – Alleluia – Lạy Cha là Chúa Tể trời đất, con xin ngợi khen Cha, vì Cha đã mặc khải mầu nhiệm Nước Trời cho những người bé mọn.– Alleluia.",
+    "gospel": "Mt 5, 17-37"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-413",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-413",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/02-15.json"
+}

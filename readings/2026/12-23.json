@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-23",
+  "monthDay": "12/23",
+  "season": "Advent",
+  "source": "ktcgkpv",
+  "readings": {
+    "firstReading": "Ml 3,1-4.23-24",
+    "psalm": "Tv 24,4-5a.8-9.10 và 14 (Đ. Lc 21,28)",
+    "psalmRefrain": "Hãy đứng thẳng và ngẩng đầu lên, vì anh em sắp được cứu chuộc.",
+    "psalmText": "Đáp: Hãy đứng thẳng và ngẩng đầu lên, vì anh em sắp được cứu chuộc.\n1. Lạy Chúa, đường nẻo Ngài, xin dạy cho con biết, lối đi của Ngài, xin chỉ bảo con. Xin dẫn con đi theo đường chân lý của Ngài và bảo ban dạy dỗ, vì chính Ngài là Thiên Chúa cứu độ con.\n2. Chúa là Đấng nhân từ chính trực, chỉ lối cho tội nhân, dẫn kẻ nghèo hèn đi theo đường công chính, dạy cho biết đường lối của Người.\n3. Tất cả đường lối Chúa đều là yêu thương và thành tín đối với những kẻ nào giữ giao ước và lề luật Chúa. Chúa xử thân tình với những ai kính sợ Chúa và cho họ biết giao ước của Người.",
+    "gospelAcclamationText": "Ha-lê-lui-a. Ha-lê-lui-a. Lạy Đức Ki-tô là Vua muôn nước, là đá tảng góc tường của toà nhà Giáo Hội. Xin ngự đến và cứu độ con người, Chúa đã lấy đất mà dựng nên. Ha-lê-lui-a.",
+    "gospel": "Lc 1,57-66"
+  },
+  "sourceLink": "https://ktcgkpv.org/readings/mass-reading",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-724",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/12-23.json"
+}

@@ -1,0 +1,19 @@
+{
+  "date": "2026-08-16",
+  "monthDay": "8/16",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Is 56, 1. 6-7",
+    "psalm": "Tv 66, 2-3. 5. 6 và 8",
+    "psalmRefrain": "Chư dân hãy ca tụng Ngài! Thân lạy Chúa, hết thảy chư dân hãy ca tụng Ngài (c. 4).",
+    "psalmText": "Đáp: Chư dân hãy ca tụng Ngài! Thân lạy Chúa, hết thảy chư dân hãy ca tụng Ngài (c. 4).\n1. Xin Thiên Chúa xót thương và chúc phúc lành cho chúng con, xin tỏ ra cho chúng con thấy long nhan Ngài tươi sáng, để trên địa cầu, thiên hạ nhìn biết đường lối của Ngài, cho chư dân người ta được rõ ơn Ngài cứu độ.\n2. Các dân tộc hãy mừng vui và khoái trá, vì Ngài công bình cai trị chư dân, và Ngài cai quản các nước địa cầu.\n3. Chư dân hãy ca tụng Ngài. Thân lạy Chúa, hết thảy chư dân hãy ca tụng Ngài! Xin Thiên Chúa chúc phúc lành cho chúng con, để cho khắp cùng bờ cõi trái đất kính sợ Ngài.",
+    "secondReading": "Rm 11, 13-15. 29-32",
+    "gospelAcclamation": "x. Mt 4:23",
+    "gospelAcclamationText": "Alleluia, alleluia! - Đức Giêsu rao giảng Tin Mừng Nước Trời, và chữa hết mọi kẻ bệnh hoạn tật nguyền trong dân. - Alleluia.",
+    "gospel": "Mt 15, 21-28"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-595",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-595",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/08-16.json"
+}

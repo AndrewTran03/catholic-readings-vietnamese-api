@@ -1,0 +1,18 @@
+{
+  "date": "2026-01-02",
+  "monthDay": "1/2",
+  "season": "Christmas",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "1 Ga 2,22-28",
+    "psalm": "Tv 97,1.2-3a, 3cd-4",
+    "psalmRefrain": "Mọi dân trên khắp cùng bờ cõi trái đất, đã nhìn thấy ơn cứu độ của Thiên Chúa chúng ta.",
+    "psalmText": "Đáp: Mọi dân trên khắp cùng bờ cõi trái đất, đã nhìn thấy ơn cứu độ của Thiên Chúa chúng ta.\n1. Hãy ca tụng Chúa một bài ca mới, vì Người đã thực hiện những việc lạ lùng. Tay mặt Người đã đem lại toàn thắng, cùng với cánh tay thánh thiện của Người.\n2. Chúa đã công bố ơn cứu độ, đã tỏ sự công chính Người trước mặt chư dân. Người đã nhớ lại lòng nhân hậu và trung thành đối với nhà Israel.\n3. Mọi dân trên khắp cùng bờ cõi trái đất, đã nhìn thấy ơn cứu độ của Thiên Chúa chúng ta. Toàn thể địa cầu, hãy hân hoan mừng Chúa, hãy mừng vui, hoan lạc và đàn ca.",
+    "gospelAcclamation": "Hr 1:1-2",
+    "gospelAcclamationText": "Alleluia. Alleluia. Thuở xưa, nhiều lần nhiều cách, Thiên Chúa đã phán dạy cha ông chúng ta qua các ngôn sứ; nhưng vào thời sau hết này, Thiên Chúa đã phán dạy chúng ta qua Thánh Tử. Alleluia.",
+    "gospel": "Ga 1,19-28"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-369",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-369",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/01-02.json"
+}

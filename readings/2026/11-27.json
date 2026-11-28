@@ -1,0 +1,18 @@
+{
+  "date": "2026-11-27",
+  "monthDay": "11/27",
+  "season": "Ordinary Time",
+  "source": "ktcgkpv",
+  "readings": {
+    "firstReading": "Kh 20,1-4.11 - 21,2",
+    "psalm": "Tv 83,3.4.5-6a và 8a (Đ. Kh 21,3b)",
+    "psalmRefrain": "Đây là nhà tạm Thiên Chúa ở cùng nhân loại.",
+    "psalmText": "Đáp: Đây là nhà tạm Thiên Chúa ở cùng nhân loại.\n1. Mảnh hồn này khát khao mòn mỏi mong tới được khuôn viên đền vàng. Cả tấm thân con cùng là tấc dạ những hướng lên Chúa Trời hằng sống mà hớn hở reo mừng.\n2. Lạy Chúa Tể càn khôn là Đức Vua, là Thiên Chúa con thờ, ngay chim sẻ còn tìm được mái ấm, cánh nhạn kia cũng làm tổ đặt con bên bàn thờ của Chúa!\n3. Phúc thay người ở trong thánh điện họ luôn luôn được hát mừng Ngài. Phúc thay kẻ lấy Ngài làm sức mạnh, càng tiến lên, họ càng mạnh bước.",
+    "gospelAcclamation": "Lc 21,28",
+    "gospelAcclamationText": "Ha-lê-lui-a. Ha-lê-lui-a. Anh em hãy đứng thẳng và ngẩng đầu lên, vì anh em sắp được cứu chuộc. Ha-lê-lui-a.",
+    "gospel": "Lc 21,29-33"
+  },
+  "sourceLink": "https://ktcgkpv.org/readings/mass-reading",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-698",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/11-27.json"
+}

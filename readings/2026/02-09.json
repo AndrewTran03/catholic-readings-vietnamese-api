@@ -1,0 +1,18 @@
+{
+  "date": "2026-02-09",
+  "monthDay": "2/9",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "1 V 8, 1-7. 9-13",
+    "psalm": "Tv 131, 6-7. 8-10",
+    "psalmRefrain": "Lạy Chúa, xin lên đường đi tới nơi an nghỉ (c. 8a).",
+    "psalmText": "Đáp: Lạy Chúa, xin lên đường đi tới nơi an nghỉ (c. 8a).\n1. Đây là điều chúng tôi đã nghe nói tại Ephrata, chúng tôi đã gặp thấy nơi đồng ruộng Gia-ar. Chúng ta hãy tiến vào nhà Chúa, hãy sụp lạy trước bệ dưới chân Ngài.\n2. Lạy Chúa, xin lên đường đi tới nơi an nghỉ, Chúa và Hòm Bia oai quyền của Chúa cùng đi! Các tư tế của Ngài hãy mặc lấy lòng đạo đức, và các tín đồ của Ngài hãy mừng rỡ hân hoan. Xin vì Đavít là tôi tớ Chúa, Chúa đừng hắt hủi người được Chúa xức dầu.",
+    "gospelAcclamation": "Mt 4:23",
+    "gospelAcclamationText": "Alleluia, alleluia! – Đức Giêsu rao giảng Tin Mừng Nước Trời, và chữa hết mọi kẻ bệnh hoạn tật nguyền trong dân. – Alleluia.",
+    "gospel": "Mc 6, 53-56"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-407",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-407",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/02-09.json"
+}

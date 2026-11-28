@@ -1,0 +1,18 @@
+{
+  "date": "2027-02-13",
+  "monthDay": "2/13",
+  "season": "Lent",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Is 58, 9b-14",
+    "psalm": "Tv 85, 1-2. 3-4. 5-6",
+    "psalmRefrain": "Lạy Chúa, xin dạy con đường lối Chúa, để con sống theo chân lý của Ngài",
+    "psalmText": "Đáp: Lạy Chúa, xin dạy con đường lối Chúa, để con sống theo chân lý của Ngài\n1. Lạy Chúa, xin ghé tai, xin nhậm lời con, vì con đau khổ và cơ bần. Xin bảo toàn mạng sống con vì con hiếu thảo với Ngài, xin cứu vớt người bầy tôi đang cậy trông vào Chúa.\n2. Ngài là Thiên Chúa của con, xin thương con, lạy Chúa, vì con ân cần kêu van Ngài. Nguyện cho bầy tôi Chúa được hân hoan, vì lạy Chúa, con vươn hồn lên tới Chúa.\n3. Lạy Chúa, vì Chúa nhân hậu và khoan dung, giàu lượng từ bi với những ai kêu cầu Chúa. Lạy Chúa, xin nghe lời con khẩn nguyện, và quan tâm đến tiếng con van nài.",
+    "gospelAcclamation": "Ed 33,11",
+    "gospelAcclamationText": "ĐỨC CHÚA phán: Ta chẳng vui gì khi kẻ gian ác phải chết, nhưng vui khi nó thay đổi đường lối để được sống.",
+    "gospel": "Lc 5, 27-32"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-778",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-778",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2027/02-13.json"
+}

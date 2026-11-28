@@ -1,0 +1,18 @@
+{
+  "date": "2026-11-03",
+  "monthDay": "11/3",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Pl 2, 5-11",
+    "psalm": "Tv 21, 26b-27. 28-30a. 31-32",
+    "psalmRefrain": "Lạy Chúa, bởi Chúa mà lời con ca ngợi vang lên trong Đại hội (c. 26a).",
+    "psalmText": "Đáp: Lạy Chúa, bởi Chúa mà lời con ca ngợi vang lên trong Đại hội (c. 26a).\n1. Bởi Chúa mà lời con ca ngợi vang lên trong Đại hội. Con sẽ làm trọn những lời khấn hứa của con, trước mặt những người tôn sợ Chúa. Bạn cơ bần sẽ ăn và được no nê, những kẻ tìm kiếm Chúa sẽ ca khen Chúa:\"Tâm hồn các bạn hãy vui sống tới muôn đời\".\n2. Thiên hạ sẽ ghi lòng và trở về với Chúa, khắp cùng bờ cõi địa cầu; và toàn thể bá tánh chư dân sẽ phủ phục trước thiên nhan Chúa. Bao người ngủ trong lòng đất sẽ tôn thờ duy một Chúa.\n3. Miêu duệ con sẽ phục vụ Ngài, sẽ tường thuật về Chúa cho thế hệ tương lai, và chúng kể cho dân hậu sinh biết đức công minh Chúa, rằng:\"Điều đó Chúa đã làm\".",
+    "gospelAcclamation": "Mt 11:28",
+    "gospelAcclamationText": "Alleluia. Alleluia. Chúa nói: Tất cả những ai đang vất vả mang gánh nặng nề, hãy đến cùng tôi, tôi sẽ cho nghỉ ngơi bồi dưỡng. Alleluia.",
+    "gospel": "Lc 14, 15-24"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-674",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-674",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/11-03.json"
+}

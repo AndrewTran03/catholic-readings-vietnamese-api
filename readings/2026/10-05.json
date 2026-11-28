@@ -1,0 +1,18 @@
+{
+  "date": "2026-10-05",
+  "monthDay": "10/5",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Gl 1, 6-12",
+    "psalm": "Tv 110, 1-2. 7-8. 9 và 10c",
+    "psalmRefrain": "Cho tới muôn đời Chúa vẫn nhớ lời minh ước (c. 5b).",
+    "psalmText": "Đáp: Cho tới muôn đời Chúa vẫn nhớ lời minh ước (c. 5b).\n1. Tôi sẽ ca tụng Chúa hết lòng, trong nhóm hiền nhân và trong Công hội. Vĩ đại thay công cuộc của Chúa tôi, thực đáng cho những người mến yêu quan tâm học hỏi.\n2. Công cuộc tay Chúa làm ra đều chân thật và công chính, mọi giới răn của Người đều đáng cậy tin. Những giới răn đó được lập ra cho đến muôn ngàn đời, được ban hành một cách chân thành và đoan chính.\n3. Chúa đã gửi tặng ơn giải phóng cho dân Người, để thiết lập lời minh ước tới muôn đời. Danh Người thực là thánh thiện và khả úy. Lời khen ngợi Chúa còn tồn tại tới muôn đời.",
+    "gospelAcclamation": "Ga 13:34",
+    "gospelAcclamationText": "Alleluia. Alleluia. Chúa nói: Thầy ban cho anh em một điều răn mới, là anh em hãy yêu thương nhau, như Thầy đã yêu thương anh em. Alleluia.",
+    "gospel": "Lc 10, 25-37"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-645",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-645",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/10-05.json"
+}

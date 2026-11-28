@@ -1,0 +1,19 @@
+{
+  "date": "2026-06-28",
+  "monthDay": "6/28",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "2 V 4, 8-11. 14-16a",
+    "psalm": "Tv 88, 2-3. 16-17. 18-19",
+    "psalmRefrain": "Lạy Chúa, con sẽ ca ngợi tình thương của Chúa tới muôn đời (c. 2a).",
+    "psalmText": "Đáp: Lạy Chúa, con sẽ ca ngợi tình thương của Chúa tới muôn đời (c. 2a).\n1. Con sẽ ca ngợi tình thương của Chúa tới muôn đời, qua mọi thế hệ miệng con loan truyền lòng trung thành Chúa. Vì Ngài đã phán:\"Tình thương của Ta đứng vững muôn đời\"; trên cõi trời cao, Ngài thiết lập lòng trung tín.\n2. Phúc thay dân tộc biết hân hoan, lạy Chúa, họ tiến thân trong ánh sáng nhan Ngài. Họ luôn luôn mừng rỡ vì danh Chúa, và tự hào vì đức công minh Ngài.\n3. Vì Chúa là vinh quang quyền năng của họ; nhờ ân huệ Chúa, uy quyền của chúng tôi được suy tôn. Bởi chưng khiên thuẫn chúng tôi là của Chúa, và vua chúng tôi thuộc về Đấng Thánh của Israel.",
+    "secondReading": "Rm 6, 3-4. 8-11",
+    "gospelAcclamation": "1 Pr 2:19",
+    "gospelAcclamationText": "Alleluia, alleluia! - Anh em là giống nòi được tuyển chọn, là hàng tư tế vương giả, là dân thánh, để loan truyền những kỳ công của Thiên Chúa, Đấng đã gọi anh em ra khỏi miền u tối, vào nơi đầy ánh sáng diệu huyền. - Alleluia.",
+    "gospel": "Mt 10, 37-42"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-546",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-546",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/06-28.json"
+}

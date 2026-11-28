@@ -1,0 +1,18 @@
+{
+  "date": "2026-08-11",
+  "monthDay": "8/11",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Ed 2, 8 - 3, 4",
+    "psalm": "Tv 118, 14. 24. 72. 103. 111. 131",
+    "psalmRefrain": "Các lời sấm của Chúa ngọt ngào trong cổ họng con là dường nào (c. 103a).",
+    "psalmText": "Đáp: Các lời sấm của Chúa ngọt ngào trong cổ họng con là dường nào (c. 103a).\n1. Con vui vì đường lối lời Ngài nghiêm huấn, dường bằng được mọi thứ giàu sang. - Đáp.\n2. Vì lời nghiêm huấn của Ngài là điều con ưa thích, các thánh chỉ của Ngài là những bậc cố vấn của con.\n3. Đối với con, luật pháp do miệng Chúa đáng chuộng hơn vàng bạc châu báu muôn ngàn.\n4. Các lời sấm của Ngài ngon ngọt thay cho cổ họng con, ngọt hơn cả mật ong đổ miệng con.\n5. Lời Ngài nghiêm huấn là sản nghiệp của con muôn đời: vì những điều đó khiến cho lòng con hoan hỉ.\n6. Con há miệng để hút nguồn sinh khí, vì con ham muốn những chỉ thị của Ngài. -",
+    "gospelAcclamation": "Mt 11:29",
+    "gospelAcclamationText": "Alleluia, alleluia! - Chúa nói: Anh em hãy mang lấy ách của tôi, và hãy học với tôi, vì tôi có lòng hiền hậu và khiêm nhường. - Alleluia.",
+    "gospel": "Mt 18, 1-5. 10. 12-14"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-590",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-590",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/08-11.json"
+}

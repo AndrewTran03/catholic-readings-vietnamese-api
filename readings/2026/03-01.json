@@ -1,0 +1,19 @@
+{
+  "date": "2026-03-01",
+  "monthDay": "3/1",
+  "season": "Lent",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "St 12, 1-4a",
+    "psalm": "Tv 32, 4-5. 18-19. 20 và 22",
+    "psalmRefrain": "Lạy Chúa, xin tỏ lòng từ bi Chúa cho chúng con, theo như chúng con tin cậy ở nơi Ngài",
+    "psalmText": "Đáp: Lạy Chúa, xin tỏ lòng từ bi Chúa cho chúng con, theo như chúng con tin cậy ở nơi Ngài\n1. Lời Chúa là lời chân chính, bao việc Chúa làm đều đáng cậy tin. Chúa yêu chuộng điều công minh chính trực, địa cầu đầy ân sủng Chúa.\n2. Kìa Chúa để mắt coi những kẻ kính sợ Ngài, nhìn xem những ai cậy trông ân sủng của Ngài, để cứu gỡ họ khỏi tay thần chết và nuôi dưỡng họ trong cảnh cơ hàn.\n3. Linh hồn chúng tôi mong đợi Chúa: chính Ngài là Đấng phù trợ và che chở chúng tôi. Lạy Chúa, xin tỏ lòng từ bi Chúa cho chúng con, theo như chúng con tin cậy ở nơi Ngài.",
+    "secondReading": "2 Tm 1, 8b-10",
+    "gospelAcclamation": "Mt 17:5",
+    "gospelAcclamationText": "Từ trong đám mây sáng chói, có tiếng Chúa Cha phán rằng: “Đây là Con Ta yêu dấu, các ngươi hãy nghe lời Người”.",
+    "gospel": "Mt 17, 1-9"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-427",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-427",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/03-01.json"
+}

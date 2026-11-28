@@ -1,0 +1,18 @@
+{
+  "date": "2026-05-16",
+  "monthDay": "5/16",
+  "season": "Easter",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Cv 18, 23-28",
+    "psalm": "Tv 46, 2-3. 8-9. 10",
+    "psalmRefrain": "Thiên Chúa là Vua khắp cõi trần gian (c. 8a).",
+    "psalmText": "Đáp: Thiên Chúa là Vua khắp cõi trần gian (c. 8a).\n1. Hết thảy chư dân, hãy vỗ tay, hãy reo mừng Thiên Chúa tiếng reo vui! Vì Chúa là Đấng Tối cao, khả uý, Người là Đại Đế trên khắp trần gian.\n2. Vì Thiên Chúa là Vua khắp cõi trần gian, hãy xướng ca vịnh mừng Người, Thiên Chúa thống trị trên các nước, Thiên Chúa ngự trên ngai thánh của Người.\n3. Vua chúa của chư dân, đã nhập đoàn với dân riêng Thiên Chúa của Abraham. Vì các vua chúa địa cầu thuộc quyền Thiên Chúa: Người là Đấng muôn phần cao cả!",
+    "gospelAcclamation": "Ga 16:28",
+    "gospelAcclamationText": "Alleluia, alleluia! - Thầy từ Chúa Cha mà đến, và Thầy đã đến thế gian. Nay Thầy lại bỏ thế gian mà đến cùng Chúa Cha. - Alleluia.",
+    "gospel": "Ga 16, 23b-28"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-503",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-503",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/05-16.json"
+}

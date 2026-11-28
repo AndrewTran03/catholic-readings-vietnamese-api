@@ -1,0 +1,18 @@
+{
+  "date": "2026-11-17",
+  "monthDay": "11/17",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Kh 3, 1-6. 14-22",
+    "psalm": "Tv 14, 2-3ab. 3cd-4ab. 5",
+    "psalmRefrain": "Ai chiến thắng, Ta sẽ cho ngồi với Ta trên ngai của Ta (Kh 3, 21).",
+    "psalmText": "Đáp: Ai chiến thắng, Ta sẽ cho ngồi với Ta trên ngai của Ta (Kh 3, 21).\n1. Người sống thanh liêm và thực thi công chính, và trong lòng suy nghĩ điều ngay, và lưỡi không bịa lời vu khống.\n2. Người không làm ác hại bạn đồng liêu, cũng không làm nhục cho ai lân cận. Người coi rẻ đứa bất nhân, nhưng kính yêu những ai tôn sợ Chúa.\n3. Người không xuất tiền đặt nợ thu lời, cũng không ăn hối lộ hại người hiền lương. Người thực thi những điều kể đó, thì muôn đời chẳng có lung lay.",
+    "gospelAcclamation": "1 Ga 4:10b",
+    "gospelAcclamationText": "Alleluia. Alleluia. Thiên Chúa đã yêu thương chúng ta, và sai Con của Người đến làm của lễ đền tội cho chúng ta. Alleluia.",
+    "gospel": "Lc 19, 1-10"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-688",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-688",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/11-17.json"
+}

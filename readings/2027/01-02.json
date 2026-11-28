@@ -1,0 +1,18 @@
+{
+  "date": "2027-01-02",
+  "monthDay": "1/2",
+  "season": "Christmas",
+  "source": "ktcgkpv",
+  "readings": {
+    "firstReading": "1 Ga 2,22-28",
+    "psalm": "Tv 97,1.2-3ab.3cd-4 (Đ. c.3cd)",
+    "psalmRefrain": "Toàn cõi đất này đã xem thấy ơn cứu độ của Thiên Chúa chúng ta.",
+    "psalmText": "Đáp: Toàn cõi đất này đã xem thấy ơn cứu độ của Thiên Chúa chúng ta.\n1. Hát lên mừng Chúa một bài ca mới, vì Người đã thực hiện bao kỳ công. Người chiến thắng nhờ bàn tay hùng mạnh, nhờ cánh tay chí thánh của Người.\n2. Chúa đã biểu dương ơn Người cứu độ, mặc khải đức công chính của Người trước mặt chư dân; Người đã nhớ lại ân tình và tín nghĩa dành cho nhà Ít-ra-en.\n3. Toàn cõi đất này đã xem thấy ơn cứu độ của Thiên Chúa chúng ta. Tung hô Chúa, hỡi toàn thể địa cầu, mừng vui lên, reo hò đàn hát.",
+    "gospelAcclamation": "Hr 1,1-2",
+    "gospelAcclamationText": "Ha-lê-lui-a. Ha-lê-lui-a. Thuở xưa, nhiều lần nhiều cách, Thiên Chúa đã phán dạy cha ông chúng ta qua các ngôn sứ; nhưng vào thời sau hết này, Thiên Chúa đã phán dạy chúng ta qua Thánh Tử. Ha-lê-lui-a.",
+    "gospel": "Ga 1,19-28"
+  },
+  "sourceLink": "https://ktcgkpv.org/readings/mass-reading",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-734",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2027/01-02.json"
+}

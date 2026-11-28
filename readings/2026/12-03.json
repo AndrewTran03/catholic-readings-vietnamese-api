@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-03",
+  "monthDay": "12/3",
+  "season": "Advent",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Is 26, 1-6",
+    "psalm": "Tv 117, 1 và 8-9. 19-21. 25-27a",
+    "psalmRefrain": "Chúc tụng Đấng nhân danh Chúa mà đến! (c. 26a)",
+    "psalmText": "Đáp: Chúc tụng Đấng nhân danh Chúa mà đến! (c. 26a)",
+    "gospelAcclamation": "Is 55:6",
+    "gospelAcclamationText": "Alleluia. Alleluia. Hãy tìm gặp Đức Chúa khi Người còn cho gặp, kêu cầu Người lúc Người ở kề bên. Alleluia.",
+    "gospel": "Mt 7, 21. 24-27"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-704",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-704",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/12-03.json"
+}

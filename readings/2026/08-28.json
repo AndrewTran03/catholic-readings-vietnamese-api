@@ -1,0 +1,18 @@
+{
+  "date": "2026-08-28",
+  "monthDay": "8/28",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "1 Cr 1, 17-25",
+    "psalm": "Tv 32, 1-2. 4-5. 10ab và 11",
+    "psalmRefrain": "Địa cầu đầy ân sủng của Chúa (c. 5b).",
+    "psalmText": "Đáp: Địa cầu đầy ân sủng của Chúa (c. 5b).\n1. Người hiền đức, hãy hân hoan trong Chúa! Ca ngợi là việc của những kẻ lòng ngay. Hãy ngợi khen Chúa với cây đàn cầm, với đàn mười dây, hãy xướng ca mừng Chúa.\n2. Vì lời Chúa là lời chân chính, bao việc Chúa làm đều đáng cậy tin. Chúa yêu chuộng điều công minh chính trực, địa cầu đầy ân sủng của Chúa.\n3. Chúa phá tan ý định của các nước, làm cho vô hiệu tư tưởng của chư dân. Ý định của Chúa tồn tại muôn đời, tư tưởng lòng Người còn mãi đời nọ sang đời kia.",
+    "gospelAcclamation": "Lc 21:36",
+    "gospelAcclamationText": "Alleluia, alleluia! - Anh em hãy tỉnh thức và cầu nguyện luôn, hầu đủ sức đứng vững trước mặt Con Người. - Alleluia.",
+    "gospel": "Mt 25, 1-13"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-607",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-607",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/08-28.json"
+}

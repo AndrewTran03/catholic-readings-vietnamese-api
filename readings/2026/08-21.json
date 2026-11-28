@@ -1,0 +1,18 @@
+{
+  "date": "2026-08-21",
+  "monthDay": "8/21",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Ed 37, 1-14",
+    "psalm": "Tv 106, 2-3. 4-5. 6-7. 8-9",
+    "psalmRefrain": "Hãy chúc tụng Chúa, vì đức từ bi Người còn muôn thuở (c. 1).",
+    "psalmText": "Đáp: Hãy chúc tụng Chúa, vì đức từ bi Người còn muôn thuở (c. 1).\n1. Hãy xướng lên, hỡi những người được Chúa thục mạng cho, những người Chúa đã thục mạng khỏi tay quân thù: những người Chúa đã họp lại từ muôn đất nước; từ đông sang tây và từ bắc chí nam.\n2. Xưa họ lạc lõng trong chốn cô liêu hoang địa, không biết đường đi tới thành trì có thể định cư. Lúc bấy giờ họ đói khát, và sinh lực trong người họ hao mòn.\n3. Họ kêu cầu cùng Chúa trong lúc khốn cùng, Người đã cứu họ thoát cảnh gian truân. Người dẫn họ đi trên con đường thẳng, để họ tới được thành trì có thể định cư.\n4. Những người đó hãy cảm ơn Chúa vì lòng nhân hậu, và những điều kỳ diệu của Người đối với con người ta. Bởi Người đã cho người đói khát được no đủ, người cơ hàn được tràn trề thiện hảo.",
+    "gospelAcclamation": "Tv 25:4b, 5a",
+    "gospelAcclamationText": "Alleluia, alleluia! - Lạy Thiên Chúa con thờ, lối đi của Ngài, xin chỉ bảo con. Xin dẫn con đi theo đường chân lý của Ngài. - Alleluia.",
+    "gospel": "Mt 22, 34-40"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-600",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-600",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/08-21.json"
+}

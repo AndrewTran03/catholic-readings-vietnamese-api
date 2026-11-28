@@ -1,0 +1,18 @@
+{
+  "date": "2026-04-14",
+  "monthDay": "4/14",
+  "season": "Easter",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Cv 4, 32-37",
+    "psalm": "Tv 92, 1ab. 1c-2. 5",
+    "psalmRefrain": "Chúa làm vua, Ngài đã mặc thiên oai (c. 1a).",
+    "psalmText": "Đáp: Chúa làm vua, Ngài đã mặc thiên oai (c. 1a).\n1. Chúa làm vua, Ngài đã mặc thiên oai. Chúa đã vận uy quyền, Ngài đã thắt long đai.\n2. Và Ngài giữ vững địa cầu, nó sẽ không còn lung lay. Ngai báu của Ngài thiết lập từ muôn thuở, tự đời đời vẫn có Chúa.\n3. Lời chứng bảo của Ngài rất đáng tin, lạy Chúa, sự thánh thiện là của riêng nhà Ngài, cho tới muôn muôn ngàn thuở.",
+    "gospelAcclamation": "Ga 3:14-15",
+    "gospelAcclamationText": "Alleluia, alleluia! - Con Người sẽ phải được giương cao, để ai tin vào Người thì được sống muôn đời. - Alleluia.",
+    "gospel": "Ga 3, 7-15"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-471",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-471",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/04-14.json"
+}

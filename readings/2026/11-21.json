@@ -1,0 +1,18 @@
+{
+  "date": "2026-11-21",
+  "monthDay": "11/21",
+  "season": "Ordinary Time",
+  "source": "ktcgkpv",
+  "readings": {
+    "firstReading": "Kh 11,4-12",
+    "psalm": "Tv 143,1.2.9-10 (Đ. c.1a)",
+    "psalmRefrain": "Chúc tụng Chúa là núi đá cho tôi nương ẩn.",
+    "psalmText": "Đáp: Chúc tụng Chúa là núi đá cho tôi nương ẩn.\n1. Chúc tụng Chúa là núi đá cho tôi nương ẩn, là Đấng dạy tôi nên người thiện chiến, luyện thành tay võ nghệ cao cường.\n2. Chúa là đồng minh, là đồn luỹ che chở, là thành trì bảo vệ, là Đấng giải thoát tôi. Chúa là khiên mộc cho tôi ẩn núp, Người bắt chư dân quy phục quyền tôi.\n3. Lạy Chúa Trời, xin dâng Chúa một bài ca mới, thập huyền cầm, con gảy đôi cung. Chính Ngài cho các vua thắng trận, cứu mạng Đa-vít, kẻ trung thần, khỏi lưỡi gươm ác nghiệt.",
+    "gospelAcclamation": "x. 2 Tm 1,10",
+    "gospelAcclamationText": "Ha-lê-lui-a. Ha-lê-lui-a. Đấng Cứu Độ chúng ta là Đức Giê-su Ki-tô đã tiêu diệt thần chết, và đã dùng Tin Mừng mà làm sáng tỏ phúc trường sinh. Ha-lê-lui-a.",
+    "gospel": "Lc 20,27-40"
+  },
+  "sourceLink": "https://ktcgkpv.org/readings/mass-reading",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-692",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/11-21.json"
+}

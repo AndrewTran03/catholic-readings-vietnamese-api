@@ -1,0 +1,18 @@
+{
+  "date": "2027-01-23",
+  "monthDay": "1/23",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Hr 9, 2-3, 11-14",
+    "psalm": "Tv 46, 2-3. 6-7. 8-9",
+    "psalmRefrain": "Thiên Chúa ngự lên giữa tiếng tưng bừng, Chúa ngự lên trong tiếng kèn vang (c. 6).",
+    "psalmText": "Đáp: Thiên Chúa ngự lên giữa tiếng tưng bừng, Chúa ngự lên trong tiếng kèn vang (c. 6).\n1. Hết thảy chư dân hãy vỗ tay, hãy reo mừng Thiên Chúa tiếng reo vui! Vì Chúa là Đấng Tối Cao, Khả uý, Người là Đại Đế trên khắp trần gian.\n2. Thiên Chúa ngự lên giữa tiếng tưng bừng, Chúa ngự lên trong tiếng kèn vang. Hãy ca mừng, ca mừng Thiên Chúa, hãy ca mừng, ca mừng Vua của chúng ta!\n3. Vì Thiên Chúa là vua khắp cõi trần gian, hãy xướng ca vịnh mừng Người, Thiên Chúa thống trị trên các nước, Thiên Chúa ngự trên ngai thánh của Người.",
+    "gospelAcclamation": "x. Cv 16,14b",
+    "gospelAcclamationText": "Alleluia, alleluia! – Lạy CHÚA, xin mở lòng chúng con, để chúng con lắng nghe lời của Con CHÚA. – Alleluia.",
+    "gospel": "Mc 3, 20-21"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-756",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-756",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2027/01-23.json"
+}

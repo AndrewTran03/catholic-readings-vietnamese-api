@@ -1,0 +1,19 @@
+{
+  "date": "2027-01-31",
+  "monthDay": "1/31",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Đnl 18, 15-20",
+    "psalm": "Tv 94, 1-2. 6-7. 8-9.",
+    "psalmRefrain": "Ước chi hôm nay các bạn nghe tiếng Người: các bạn đừng cứng lòng",
+    "psalmText": "Đáp: Ước chi hôm nay các bạn nghe tiếng Người: các bạn đừng cứng lòng\n1. Hãy tới, chúng ta hãy reo mừng Chúa, hãy hoan hô Đá Tảng cứu độ của ta! Hãy ra trước thiên nhan với lời ca ngợi, chúng ta hãy xướng ca để hoan hô Người.\n2. Hãy tiến lên, cúc cung bái và sụp lạy, hãy quỳ gối trước nhan Chúa, Đấng tạo thành ta. Vì chính Người là Thiên Chúa của ta, và ta là dân Người chăn dẫn, là đoàn chiên thuộc ở tay Người.\n3. Ước chi hôm nay các bạn nghe tiếng Người: “Đừng cứng lòng như ở Mê-ri-ba, như hôm ở Ma-xa trong khu rừng vắng, nơi mà cha ông các ngươi đã thử thách Ta, họ đã thử Ta mặc dầu đã thấy công cuộc của Ta”.",
+    "secondReading": "1 Cr 7, 32-35",
+    "gospelAcclamation": "Mt 4:16",
+    "gospelAcclamationText": "Alleluia, alleluia! – Đoàn dân đang ngồi trong cảnh tối tăm, đã thấy một ánh sáng huy hoàng, những kẻ đang ngồi trong vùng bóng tối của tử thần, nay được ánh sáng bừng lên chiếu rọi. – Alleluia.",
+    "gospel": "Mc 1, 21-28"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-764",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-764",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2027/01-31.json"
+}

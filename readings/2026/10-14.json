@@ -1,0 +1,18 @@
+{
+  "date": "2026-10-14",
+  "monthDay": "10/14",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Gl 5, 18-25",
+    "psalm": "Tv 1, 1-2. 3. 4 và 6",
+    "psalmRefrain": "Lạy Chúa, ai theo Chúa sẽ được ánh sáng ban sự sống (c. Jo 8,12).",
+    "psalmText": "Đáp: Lạy Chúa, ai theo Chúa sẽ được ánh sáng ban sự sống (c. Jo 8,12).\n1. Phúc cho ai không theo mưu toan kẻ gian ác, không đứng trong đường lối những tội nhân, không ngồi chung với những quân nhạo báng, nhưng vui thoả trong lề luật Chúa, và suy ngắm luật Chúa đêm ngày.\n2. Họ như cây trồng bên suối nước, trổ sinh hoa trái đúng mùa; lá cây không bao giờ tàn úa. Tất cả công việc họ làm đều thịnh đạt.\n3. Kẻ gian ác không được như vậy, họ như vỏ trấu bị gió cuốn đi; vì Chúa canh giữ đường lối người công chính, và đường kẻ gian ác dẫn tới diệt vong.",
+    "gospelAcclamation": "Ga 10:27",
+    "gospelAcclamationText": "Alleluia. Alleluia. Chúa nói: Chiên của tôi thì nghe tiếng tôi; tôi biết chúng, và chúng theo tôi. Alleluia.",
+    "gospel": "Lc 11, 42-46"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-654",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-654",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/10-14.json"
+}

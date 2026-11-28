@@ -1,0 +1,18 @@
+{
+  "date": "2027-03-06",
+  "monthDay": "3/6",
+  "season": "Lent",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Hs 6, 1b-6",
+    "psalm": "Tv 50, 3-4. 18-19. 20-21ab",
+    "psalmRefrain": "Ta muốn tình yêu, chớ không muốn hy lễ",
+    "psalmText": "Đáp: Ta muốn tình yêu, chớ không muốn hy lễ\n1. Lạy Chúa, nguyện thương con theo lòng nhân hậu Chúa, xoá tội con theo lượng cả đức từ bi. Xin rửa con tuyệt gốc lỗi lầm, và tẩy con sạch lâng tội ác.\n2. Bởi vì Chúa chẳng ưa gì sinh lễ, nếu con dâng lễ toàn thiêu Chúa sẽ không ưng. Của lễ con dâng, lạy Chúa, là tâm hồn tan nát, lạy Chúa, xin đừng chê tấm lòng tan nát, khiêm cung.\n3. Lạy Chúa, xin thịnh tình với Sion theo lòng nhân hậu, hầu xây lại thành trì của Giê-ru-sa-lem. Bấy giờ Chúa con sẽ nhận những lễ vật chính đáng, những hy sinh với lễ toàn thiêu.",
+    "gospelAcclamation": "x. Tv 94,7b.8a",
+    "gospelAcclamationText": "Ngày hôm nay, anh em chớ cứng lòng, nhưng hãy nghe tiếng CHÚA.",
+    "gospel": "Lc 18, 9-14"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-798",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-798",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2027/03-06.json"
+}

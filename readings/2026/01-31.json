@@ -1,0 +1,18 @@
+{
+  "date": "2026-01-31",
+  "monthDay": "1/31",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "2 Sm 12, 1-7a, 10-17",
+    "psalm": "Tv 50, 12-13. 14-15. 16-17.",
+    "psalmRefrain": "Ôi lạy Chúa, xin tạo cho con quả tim trong sạch (c. 12a).",
+    "psalmText": "Đáp: Ôi lạy Chúa, xin tạo cho con quả tim trong sạch (c. 12a).\n1. Ôi lạy Chúa, xin tạo cho con quả tim trong sạch, và canh tân tinh thần cương nghị trong người con. Xin đừng loại con khỏi thiên nhan Chúa, chớ thu hồi Thánh Thần Chúa ra khỏi con.\n2. Xin ban lại cho con niềm vui ơn cứu độ, với tinh thần quảng đại, Chúa đỡ nâng con. Con sẽ dạy kẻ bất nhân đường nẻo Chúa, và người tội lỗi sẽ trở về với Ngài.\n3. Xin cứu gỡ con khỏi đền nợ máu, ôi lạy Chúa là Chúa cứu độ con, lưỡi con sẽ ca ngợi đức công minh Chúa. Lạy Chúa, xin mở môi con, miệng con sẽ loan truyền lời ca khen.",
+    "gospelAcclamation": "Ga 3:16",
+    "gospelAcclamationText": "Alleluia, alleluia! - Thiên Chúa yêu thế gian đến nỗi đã ban Con Một, để ai tin vào con của Người thì được sống muôn đời. - Alleluia.",
+    "gospel": "Mc 4, 35-41"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-396",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-396",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/01-31.json"
+}

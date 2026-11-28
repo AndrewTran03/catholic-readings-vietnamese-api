@@ -1,0 +1,19 @@
+{
+  "date": "2027-02-02",
+  "monthDay": "2/2",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Ml 3, 1-4",
+    "psalm": "Tv 23, 7. 8. 9. 10",
+    "psalmRefrain": "Vua hiển vinh là ai vậy? (c. 8a)",
+    "psalmText": "Đáp: Vua hiển vinh là ai vậy? (c. 8a)\n1. Các cửa ơi, hãy ngẩng đầu lên; vươn mình lên, hỡi cửa ngàn thu! để Vua hiển vinh Người ngự qua.\n2. Nhưng Vua hiển vinh là ai vậy? Đó là Chúa dũng lực hùng anh, đó là Chúa anh hùng của chiến chinh.\n3. Các cửa ơi, hãy ngẩng đầu lên, vươn mình lên, hỡi cửa ngàn thu, để vua hiển vinh Người ngự qua.\n4. Nhưng Vua hiển vinh là ai vậy? Đó là Chúa đạo thiên binh, chính Người là Hoàng Đế hiển vinh.",
+    "secondReading": "Hr 2, 14-18",
+    "gospelAcclamation": "Lc 2,32",
+    "gospelAcclamationText": "Alleluia, alleluia! - Ánh sang đã chiếu soi muôn dân, và là vinh quang của Israel dân Chúa. - Alleluia.",
+    "gospel": "Lc 2, 22-32 [hoặc 22-40]"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-767",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-767",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2027/02-02.json"
+}

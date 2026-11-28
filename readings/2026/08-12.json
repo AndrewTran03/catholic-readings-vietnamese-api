@@ -1,0 +1,18 @@
+{
+  "date": "2026-08-12",
+  "monthDay": "8/12",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Ed 9, 1-7; 10, 18-22",
+    "psalm": "Tv 112, 1-2. 3-4. 5-6",
+    "psalmRefrain": "Trên muôn cõi trời, là vinh quang của Chúa (c. 4b).",
+    "psalmText": "Đáp: Trên muôn cõi trời, là vinh quang của Chúa (c. 4b).\n1. Hãy ngợi khen, hỡi những người tôi tớ Chúa, chư vị hãy ngợi khen danh Chúa. Nguyện danh Chúa được chúc tụng từ bây giờ và cho đến muôn đời.\n2. Từ mặt trời mọc lên tới khi lặn xuống, nguyện cho danh Chúa được ngợi khen. Chúa siêu việt trên hết thảy chư dân, trên muôn cõi trời là vinh quang của Chúa.\n3. Ai được như Thiên Chúa chúng tôi, Người ngự trên nơi cao thẳm, và Người để mắt nhìn coi, khắp cả trên trời dưới đất?",
+    "gospelAcclamation": "2 Cr 5:19",
+    "gospelAcclamationText": "Alleluia, alleluia! - Trong Đức Kitô, Thiên Chúa đã cho thế gian được hòa giải với Người, và giao cho chúng tôi công bố lời hòa giải. - Alleluia.",
+    "gospel": "Mt 18, 15-20"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-591",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-591",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/08-12.json"
+}

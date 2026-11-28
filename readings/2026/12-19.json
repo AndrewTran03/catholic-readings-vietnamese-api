@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-19",
+  "monthDay": "12/19",
+  "season": "Advent",
+  "source": "ktcgkpv",
+  "readings": {
+    "firstReading": "Tl 13,2-7.24-25a",
+    "psalm": "Tv 70,3-4a.5-6ab.16-17 (Đ. x. c.8)",
+    "psalmRefrain": "Miệng chứa chan lời tán tụng Chúa, suốt ngày con chẳng ngớt tôn vinh Ngài.",
+    "psalmText": "Đáp: Miệng chứa chan lời tán tụng Chúa, suốt ngày con chẳng ngớt tôn vinh Ngài.\n1. Lạy Chúa, xin Ngài nên như núi đá cho con trú ẩn, như thành trì để cứu độ con, núi đá và thành trì bảo vệ con, chính là Ngài. Lạy Thiên Chúa, xin giải thoát con khỏi bàn tay kẻ dữ.\n2. Vì lạy Chúa, chính Ngài là Đấng con trông đợi, lạy Thiên Chúa, chính Ngài là Đấng con tin tưởng ngay từ độ thanh xuân. Từ thuở sơ sinh, con nương tựa vào Ngài, Ngài đã kéo con ra khỏi lòng mẹ.\n3. Con thuật lại bao chiến công của Chúa, nhắc nhở rằng: chỉ mình Ngài chính trực công minh. Từ độ thanh xuân, lạy Thiên Chúa, con đã được Ngài thương dạy dỗ. Tới giờ này, con vẫn truyền rao vĩ nghiệp của Ngài.",
+    "gospelAcclamationText": "Ha-lê-lui-a. Ha-lê-lui-a. Lạy Đức Ki-tô là mầm non từ gốc tổ Gie-sê, Ngài chiêu tập muôn dân dưới hiệu kỳ. Xin đến mà giải thoát, đừng trì hoãn làm chi. Ha-lê-lui-a.",
+    "gospel": "Lc 1,5-25"
+  },
+  "sourceLink": "https://ktcgkpv.org/readings/mass-reading",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-720",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/12-19.json"
+}

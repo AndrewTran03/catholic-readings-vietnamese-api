@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-15",
+  "monthDay": "12/15",
+  "season": "Advent",
+  "source": "ktcgkpv",
+  "readings": {
+    "firstReading": "Xp 3,1-2.9-13",
+    "psalm": "Tv 33,2-3.6-7.16-18.19 và 23 (Đ. c.7a)",
+    "psalmRefrain": "Kẻ nghèo hèn kêu xin, và Chúa đã nhận lời.",
+    "psalmText": "Đáp: Kẻ nghèo hèn kêu xin, và Chúa đã nhận lời.\n1. Tôi sẽ không ngừng chúc tụng Chúa, câu hát mừng Người chẳng ngớt trên môi. Linh hồn tôi hãnh diện vì Chúa xin các bạn nghèo nghe tôi nói mà vui lên.\n2. Ai nhìn lên Chúa sẽ vui tươi hớn hở, không bao giờ bẽ mặt hổ ngươi. Kẻ nghèo này kêu lên và Chúa đã nhận lời, cứu cho khỏi mọi cơn nguy khốn.\n3. Chúa đối đầu với quân gian ác, xoá nhoà tên tuổi chúng trên đời, nhưng để mắt nhìn người chính trực và lắng tai nghe tiếng họ kêu. Họ kêu xin, và Chúa đã nhận lời, giải thoát khỏi mọi cơn nguy khốn.\n4. Chúa gần gũi những tấm lòng tan vỡ, cứu những tâm thần thất vọng ê chề. Chúa cứu mạng các người tôi tớ, ai ẩn thân bên Chúa không bị phạt bao giờ.",
+    "gospelAcclamationText": "Ha-lê-lui-a. Ha-lê-lui-a. Lạy Chúa, xin ngự đến; xin đừng trì hoãn, xin tha thứ lầm lỗi cho dân Ngài. Ha-lê-lui-a.",
+    "gospel": "Mt 21,28-32"
+  },
+  "sourceLink": "https://ktcgkpv.org/readings/mass-reading",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-716",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/12-15.json"
+}

@@ -1,0 +1,18 @@
+{
+  "date": "2026-02-14",
+  "monthDay": "2/14",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "1 V 12, 26-32; 13, 33-34",
+    "psalm": "Tv 105, 6-7a. 19-20. 21-22.",
+    "psalmRefrain": "Lạy Chúa, xin nhớ chúng con khi gia ân huệ cho dân Ngài (c. 4a).",
+    "psalmText": "Đáp: Lạy Chúa, xin nhớ chúng con khi gia ân huệ cho dân Ngài (c. 4a).\n1. Chúng tôi đã phạm tội cũng như tổ phụ chúng tôi, chúng tôi đã làm điều gian ác và ăn ở bất nhân. Tổ phụ chúng tôi, khi còn ở bên Ai-cập, đã không suy xét những việc lạ lùng của Chúa.\n2. Dân chúng đã đúc con bò tại Horéb, và lễ bái thần tượng đã đúc bằng vàng. Họ đem vinh quang của mình đánh đổi lấy hình tượng con bò ăn cỏ.\n3. Họ đã quên Thiên Chúa là Đấng cứu độ mình, Đấng đã làm những điều trọng đại bên Ai-cập, Đấng đã làm những điều kỳ diệu trên lãnh thổ họ Cam, và những điều kinh ngạc nơi Biển Đỏ.",
+    "gospelAcclamation": "Mt 4:4b",
+    "gospelAcclamationText": "Alleluia – Alleluia – Người ta sống không chỉ nhờ cơm bánh, nhưng còn nhờ mọi lời miệng Thiên Chúa phán ra. – Alleluia.",
+    "gospel": "Mc 8,1-10"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-412",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-412",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/02-14.json"
+}

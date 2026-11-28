@@ -1,0 +1,18 @@
+{
+  "date": "2026-10-24",
+  "monthDay": "10/24",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Ep 4, 7-16",
+    "psalm": "Tv 121, 1-2. 3-4a. 4b-5",
+    "psalmRefrain": "Tôi vui mừng khi người ta nói với tôi:\"Chúng ta sẽ tiến vào nhà Chúa\"(c. 1).",
+    "psalmText": "Đáp: Tôi vui mừng khi người ta nói với tôi:\"Chúng ta sẽ tiến vào nhà Chúa\"(c. 1).\n1. Tôi vui mừng khi người ta nói với tôi:\"Chúng tôi sẽ tiến vào nhà Chúa\". Hỡi Giêrusalem, chân chúng tôi đang đứng nơi cửa thành rồi.\n2. Giêrusalem được kiến thiết như thành trì, được cấu tạo kiên cố trong toàn thể. Nơi đây các bộ lạc, các bộ lạc của Chúa tiến lên.\n3. Theo luật pháp của Israel, để ngợi khen danh Chúa. Tại đây đã đặt ngai toà thẩm phán, ngai toà của nhà Đavít.",
+    "gospelAcclamation": "Ed 33:11",
+    "gospelAcclamationText": "Alleluia. Alleluia. Đức Chúa phán: Ta chẳng vui gì khi kẻ gian ác phải chết, những vui khi nó thay đổi đường lối để được sống. Alleluia.",
+    "gospel": "Lc 13, 1-9"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-664",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-664",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/10-24.json"
+}

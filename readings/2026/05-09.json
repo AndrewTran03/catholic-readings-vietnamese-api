@@ -1,0 +1,18 @@
+{
+  "date": "2026-05-09",
+  "monthDay": "5/9",
+  "season": "Easter",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Cv 16, 1-10",
+    "psalm": "Tv 99, 2. 3. 5",
+    "psalmRefrain": "Toàn thể địa cầu, hãy reo mừng Chúa! (c. 2a)",
+    "psalmText": "Đáp: Toàn thể địa cầu, hãy reo mừng Chúa! (c. 2a)\n1. Toàn thể địa cầu, hãy reo mừng Chúa! Hãy phụng sự Chúa với niềm vui vẻ; hãy vào trước thiên nhan với lòng hân hoan khoái trá.\n2. Hãy biết rằng Chúa là Thiên Chúa, chính Người đã tạo tác thân ta, và ta thuộc quyền sở hữu của Người.\n3. Vì Thiên Chúa, Người thiện hảo, lòng từ bi Người tồn tại muôn đời, và lòng trung tín còn tới muôn muôn thế hệ.",
+    "gospelAcclamation": "Cl 3:1",
+    "gospelAcclamationText": "Alleluia, alleluia! - Anh em đã được trỗi dậy cùng với Đức Kitô, nên hãy tìm kiếm những gì thuộc thượng giới, nơi Đức Kitô đang ngự bên hữu Thiên Chúa. - Alleluia.",
+    "gospel": "Ga 15, 18-21"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-496",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-496",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/05-09.json"
+}

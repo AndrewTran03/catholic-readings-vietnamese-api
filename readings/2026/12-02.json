@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-02",
+  "monthDay": "12/2",
+  "season": "Advent",
+  "source": "ktcgkpv",
+  "readings": {
+    "firstReading": "Is 25,6-10a",
+    "psalm": "Tv 22,1-3a.3b-4.5.6 (Đ. c.6cd)",
+    "psalmRefrain": "Này tôi được ở đền Người những ngày tháng, những năm dài triền miên.",
+    "psalmText": "Đáp: Này tôi được ở đền Người những ngày tháng, những năm dài triền miên.\n1. Chúa là mục tử chăn dắt tôi, tôi chẳng thiếu thốn gì. Trong đồng cỏ xanh tươi, Người cho tôi nằm nghỉ. Người đưa tôi tới dòng nước trong lành và bổ sức cho tôi.\n2. Người dẫn tôi trên đường ngay nẻo chính vì danh dự của Người. Lạy Chúa, dầu qua lũng âm u con sợ gì nguy khốn, vì có Chúa ở cùng. Côn trượng Ngài bảo vệ, con vững dạ an tâm.\n3. Chúa dọn sẵn cho con bữa tiệc ngay trước mặt quân thù. Đầu con, Chúa xức đượm dầu thơm, ly rượu con đầy tràn chan chứa.\n4. Lòng nhân hậu và tình thương Chúa ấp ủ tôi suốt cả cuộc đời, và tôi được ở đền Người những ngày tháng, những năm dài triền miên.",
+    "gospelAcclamationText": "Ha-lê-lui-a. Ha-lê-lui-a. Kìa Chúa đến cứu độ dân Người; phúc thay ai sẵn sàng nghênh đón Chúa. Ha-lê-lui-a.",
+    "gospel": "Mt 15,29-37"
+  },
+  "sourceLink": "https://ktcgkpv.org/readings/mass-reading",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-703",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/12-02.json"
+}

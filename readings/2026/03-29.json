@@ -1,0 +1,19 @@
+{
+  "date": "2026-03-29",
+  "monthDay": "3/29",
+  "season": "Holy Week",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Is 50, 4-7",
+    "psalm": "Tv 21, 8-9. 17-18a. 19-20. 23-24",
+    "psalmRefrain": "Ôi Thiên Chúa! Ôi Thiên Chúa! sao Chúa đã bỏ con?",
+    "psalmText": "Đáp: Ôi Thiên Chúa! Ôi Thiên Chúa! sao Chúa đã bỏ con?\n1. Bao người thấy con đều mỉa mai con, họ bĩu môi, họ lắc đầu: “Hắn tin cậy Chúa, xin Ngài cứu hắn, xin Ngài giải gỡ hắn, nếu Ngài yêu thương”.\n2. Đứng quanh con là đàn ưng khuyển, một lũ côn đồ bao bọc lấy con. Chân tay con chúng đều chọc thủng, con có thể đếm được mọi đốt xương con.\n3. Phần chúng thì nhìn xem con và vui vẻ, đem y phục của con chia sẻ với nhau, còn tấm áo dài, thì chúng rút thăm… Phần Ngài, lạy Chúa, xin chớ đứng xa con, ôi Đấng phù trợ con, xin kíp ra tay nâng đỡ.\n4. Con sẽ tường thuật danh Chúa cho các anh em, giữa nơi công hội, con sẽ ngợi khen Người. “Chư quân là người tôn sợ Chúa, xin hãy ca khen Chúa, toàn thể miêu duệ nhà Giacóp, hãy chúc tụng Người, hãy tôn sợ Người, hết thảy dòng giống Israel!”",
+    "secondReading": "Pl 2, 6-11",
+    "gospelAcclamation": "Pl 2:8-9",
+    "gospelAcclamationText": "Chúa Kitô vì chúng ta, đã vâng lời cho đến chết, và chết trên thập giá. Vì thế, Thiên Chúa đã tôn vinh Người, và ban cho Người một danh hiệu vượt trên mọi danh hiệu.",
+    "gospel": "Mt 26, 14 – 27, 66 (bài dài)"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-455",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-455",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/03-29.json"
+}

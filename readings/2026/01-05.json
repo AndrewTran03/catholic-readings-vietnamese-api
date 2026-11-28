@@ -1,0 +1,18 @@
+{
+  "date": "2026-01-05",
+  "monthDay": "1/5",
+  "season": "Christmas",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "1 Ga 3, 22 - 4, 6",
+    "psalm": "Tv 2, 7-8. 10-11",
+    "psalmRefrain": "Cha sẽ cho Con được chư dân làm phần sản nghiệp (c. 8a).",
+    "psalmText": "Đáp: Cha sẽ cho Con được chư dân làm phần sản nghiệp (c. 8a).\n1. Ta sẽ tuyên rao thánh chỉ của Chúa: Chúa đã phán bảo cùng Ta:\"Con là thái tử của Cha, hôm nay Cha đã sinh thành ra Con. Hãy xin Cha và Cha sẽ cho Con được chư dân làm phần sản nghiệp, và cùng kiệt cõi đất làm gia tài\".\n2. Giờ đây, hỡi các vua, hãy nên hiểu biết; quân vương mặt đất nên giác ngộ. Hãy kính sợ làm tôi Chúa và hân hoan mừng Ngài; hãy khiếp run tỏ bày sự vâng phục Chúa.",
+    "gospelAcclamation": "Mt 4,23",
+    "gospelAcclamationText": "Alleluia, alleluia! Đức Giêsu rao giảng Tin Mừng Nước Trời, và chữa hết mọi kẻ bệnh hoạn tật nguyền trong dân. - Alleluia.",
+    "gospel": "Mt 4, 12-17. 23-25"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-372",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-372",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/01-05.json"
+}

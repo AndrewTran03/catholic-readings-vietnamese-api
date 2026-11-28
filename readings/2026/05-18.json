@@ -1,0 +1,18 @@
+{
+  "date": "2026-05-18",
+  "monthDay": "5/18",
+  "season": "Easter",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Cv 19, 1-8",
+    "psalm": "Tv 67, 2-3. 4-5ac. 6-7ab",
+    "psalmRefrain": "Chư quốc trần ai, hãy ca khen Thiên Chúa (c. 33a).",
+    "psalmText": "Đáp: Chư quốc trần ai, hãy ca khen Thiên Chúa (c. 33a).\n1. Thiên Chúa đứng lên, quân thù của Người tan rã, và những kẻ ghét Người chạy trốn khỏi long nhan. Như làn khói toả, chúng rã tan, như mẩu sáp ong gần lửa chảy ra, những đứa ác nhân tiêu vong trước nhan Thiên Chúa.\n2. Những người hiền đức mừng rỡ hỉ hoan, trước nhan Thiên Chúa họ mừng vui sung sướng. Hãy hát mừng Thiên Chúa, hãy đàn ca danh Người, danh hiệu Người là Chúa, hãy mừng rỡ hân hoan trước nhan Người.\n3. Là Cha kẻ mồ côi, là Đấng bênh vực người quả phụ, Thiên Chúa ngự trong thánh điện của Người. Thiên Chúa tạo nhà cửa cho những người bị bỏ rơi, dẫn đưa những người tù tội ra nơi thịnh đạt.",
+    "gospelAcclamation": "Cl 3:1",
+    "gospelAcclamationText": "Alleluia, alleluia! - Anh em đã được trỗi dậy cùng với Đức Kitô, nên hãy tìm kiếm những gì thuộc thượng giới, nơi Đức Kitô đang ngự bên hữu Thiên Chúa. - Alleluia.",
+    "gospel": "Ga 16, 29-33"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-505",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-505",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/05-18.json"
+}

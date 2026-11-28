@@ -1,0 +1,18 @@
+{
+  "date": "2027-03-03",
+  "monthDay": "3/3",
+  "season": "Lent",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Đnl 4, 1. 5-9",
+    "psalm": "Tv 147, 12-13. 15-16. 19-20",
+    "psalmRefrain": "Giê-ru-sa-lem hỡi, hãy ngợi khen Chúa.",
+    "psalmText": "Đáp: Giê-ru-sa-lem hỡi, hãy ngợi khen Chúa.\n1. Giê-ru-sa-lem hỡi, hãy ngợi khen Chúa. Hãy ngợi khen Thiên Chúa của ngươi, hỡi Si-on! vì Người giữ chặt các chốt cửa thành ngươi; Người đã chúc phúc cho con cái ngươi trong thành nội.\n2. Người đã sai lời Người xuống cõi trần ai, và lời Người lanh chai chạy rảo. Người khiến tuyết rơi như thể lông cừu, Người gieo rắc sương đông như tro bụi trắng.\n3. Người đã loan truyền lời Người cho Gia-cóp, những thánh chỉ và huấn lệnh Người cho Ít-ra-en. Người đã không làm cho dân tộc nào như thế, Người đã không công bố cho họ các huấn lệnh của Người.",
+    "gospelAcclamation": "x. Ga 6,63c.68c",
+    "gospelAcclamationText": "Lạy CHÚA, Lời CHÚA là thần khí và là sự sống. CHÚA mới có những lời đem lại sự sống đời đời.",
+    "gospel": "Mt 5, 17-19"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-795",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-795",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2027/03-03.json"
+}

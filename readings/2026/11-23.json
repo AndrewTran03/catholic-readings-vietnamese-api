@@ -1,0 +1,18 @@
+{
+  "date": "2026-11-23",
+  "monthDay": "11/23",
+  "season": "Ordinary Time",
+  "source": "ktcgkpv",
+  "readings": {
+    "firstReading": "Kh 14,1-3.4b-5",
+    "psalm": "Tv 23,1-2.3-4ab.5-6 (Đ. x. c.6)",
+    "psalmRefrain": "Lạy Chúa, đây chính là dòng dõi những kẻ tìm kiếm thánh nhan Ngài.",
+    "psalmText": "Đáp: Lạy Chúa, đây chính là dòng dõi những kẻ tìm kiếm thánh nhan Ngài.\n1. Chúa làm chủ trái đất cùng muôn vật muôn loài, làm chủ hoàn cầu với toàn thể dân cư. Nền trái đất, Người dựng trên biển cả, đặt vững vàng trên làn nước mênh mông.\n2. Ai được lên núi Chúa? Ai được ở trong đền thánh của Người? Đó là kẻ tay sạch lòng thanh, chẳng mê theo ngẫu tượng.\n3. Người ấy sẽ được Chúa ban phúc lành, được Thiên Chúa cứu độ thưởng công xứng đáng. Đây chính là dòng dõi những kẻ kiếm tìm Người, tìm thánh nhan Thiên Chúa nhà Gia-cóp.",
+    "gospelAcclamation": "Mt 24,42a.44",
+    "gospelAcclamationText": "Ha-lê-lui-a. Ha-lê-lui-a. Anh em hãy canh thức và hãy sẵn sàng, vì chính giờ phút anh em không ngờ, thì Con Người sẽ đến. Ha-lê-lui-a.",
+    "gospel": "Lc 21,1-4"
+  },
+  "sourceLink": "https://ktcgkpv.org/readings/mass-reading",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-694",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/11-23.json"
+}

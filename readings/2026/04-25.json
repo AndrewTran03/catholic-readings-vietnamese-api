@@ -1,0 +1,18 @@
+{
+  "date": "2026-04-25",
+  "monthDay": "4/25",
+  "season": "Easter",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "1 Pr 5, 5b-14",
+    "psalm": "Tv 88, 2-3. 6-7. 16-17",
+    "psalmRefrain": "Lạy Chúa, con sẽ ca ngợi tình thương của Chúa tới muôn đời (c. 2a).",
+    "psalmText": "Đáp: Lạy Chúa, con sẽ ca ngợi tình thương của Chúa tới muôn đời (c. 2a).\n1. Con sẽ ca ngợi tình thương của Chúa tới muôn đời. Qua mọi thế hệ, miệng con loan truyền lòng trung thành Chúa. Vì Ngài đã phán:\"Tình thương của Ta đứng vững muôn đời\"; trên cõi trời cao, Ngài thiết lập lòng trung tín.\n2. Lạy Chúa, trời xanh ca tụng những kỳ công của Chúa, và lòng trung thành Chúa trong công hội thánh nhân. Vì trên cõi nước mây, ai bằng được Chúa, trong các con Thiên Chúa, ai giống như Ngài?\n3. Phúc thay dân tộc biết hân hoan, lạy Chúa, họ tiến thân trong ánh sáng nhan Ngài. Họ luôn luôn mừng rỡ vì danh Chúa, và tự hào vì đức công minh Ngài.",
+    "gospelAcclamation": "1 Cr 1, 23. 24",
+    "gospelAcclamationText": "Alleluia, alleluia! - Chúng tôi rao giảng Đức Kitô chịu đóng đinh, Ngài là quyền năng và khôn ngoan của Thiên Chúa. - Alleluia.",
+    "gospel": "Mc 16, 15-20"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-482",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-482",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/04-25.json"
+}

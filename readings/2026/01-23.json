@@ -1,0 +1,18 @@
+{
+  "date": "2026-01-23",
+  "monthDay": "1/23",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "1 Sm 24, 3-21",
+    "psalm": "Tv 56, 2. 3-4. 6 và 11",
+    "psalmRefrain": "Nguyện xót thương con, lạy Chúa, nguyện xót thương con (c. 2a).",
+    "psalmText": "Đáp: Nguyện xót thương con, lạy Chúa, nguyện xót thương con (c. 2a).\n1. Nguyện xót thương con, lạy Chúa, nguyện xót thương con, vì linh hồn con tìm đến nương tựa Ngài. Con nương nhờ bóng cánh của Ngài, cho tới khi cơn hoạn nạn qua đi.\n2. Con kêu lên Thiên Chúa Tối Cao, Thiên Chúa thực hiện cho con điều lành. Nguyện Chúa tự trời thi ân và cứu độ con, làm cho những người bách hại con phải nhục nhã, nguyện Chúa tỏ ra ân sủng và lòng trung tín của Ngài.\n3. Lạy Chúa, xin Ngài hiện ra cao cả trên trời, xin tỏ vinh quang Ngài ra trên toàn cõi đất, vì đức từ bi Chúa cao tới cõi trời, và lòng trung tín Ngài chạm ngàn mây.",
+    "gospelAcclamation": "2 Cr 5,19",
+    "gospelAcclamationText": "Alleluia, alleluia! - Trong Đức Kitô, Thiên Chúa đã cho thế gian được hòa giải với Người, và giao cho chúng con công bố lời hòa giải. - Alleluia.",
+    "gospel": "Mc 3, 13-19"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-388",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-388",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/01-23.json"
+}

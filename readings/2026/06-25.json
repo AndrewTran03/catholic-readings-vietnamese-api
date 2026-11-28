@@ -1,0 +1,18 @@
+{
+  "date": "2026-06-25",
+  "monthDay": "6/25",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "2 V 24, 8-17",
+    "psalm": "Tv 78, 1-2. 3-5. 8. 9",
+    "psalmRefrain": "Lạy Chúa, xin giải thoát chúng con vì vinh quang danh Chúa (c. 9bc).",
+    "psalmText": "Đáp: Lạy Chúa, xin giải thoát chúng con vì vinh quang danh Chúa (c. 9bc).\n1. Ôi Thiên Chúa, ngoại bang đã xông vào gia nghiệp Chúa, họ làm ô uế thánh điện của Ngài, họ biến Giêrusalem thành nơi đổ nát! Họ ném tử thi thần dân Chúa làm mồi nuôi chim trời, và huyết nhục tín đồ Ngài cho muông thú đồng hoang.\n2. Họ đổ máu chư vị đó dường như nước lã quanh Giêrusalem mà không có kẻ chôn vùi. Chúng con bị bêu ra cho láng giềng phỉ nhổ, cho lân bang chế diễu nhạo cười! Tới ngày nào, lạy Chúa, Chúa còn giận mãi? Và lòng ghen hận Chúa còn như lửa nấu nung?\n3. Xin đừng nhớ lỗi tiền nhân để trị chúng con; xin kíp mở lòng từ bi đón nhận chúng con, vì chúng con lầm than quá đỗi!\n4. Ôi Thiên Chúa, Đấng cứu độ chúng con, xin phù trợ chúng con vì vinh quang danh Chúa; xin giải thoát và tha tội chúng con vì danh Ngài.",
+    "gospelAcclamation": "Ga 14:23",
+    "gospelAcclamationText": "Alleluia, alleluia! - Chúa nói: Ai yêu mến Thầy, thì sẽ giữ lời Thầy. Cha Thầy sẽ yêu mến người ấy. Cha Thầy và Thầy sẽ đến với người ấy. - Alleluia.",
+    "gospel": "Mt 7, 21-29"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-543",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-543",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/06-25.json"
+}

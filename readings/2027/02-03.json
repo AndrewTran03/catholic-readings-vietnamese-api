@@ -1,0 +1,18 @@
+{
+  "date": "2027-02-03",
+  "monthDay": "2/3",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Hr 12, 4-7. 11-15",
+    "psalm": "Tv 102, 1-2, 13-14, 17-18a",
+    "psalmRefrain": "Lòng yêu thương của Chúa vẫn tồn tại từ thuở nầy tới thuở kia cho những ai kính sợ Ngài. (17)",
+    "psalmText": "Đáp: Lòng yêu thương của Chúa vẫn tồn tại từ thuở nầy tới thuở kia cho những ai kính sợ Ngài. (17)\n1. Linh hồn tôi ơi, hãy chúc tụng Chúa, toàn thể trong người tôi, hãy chúc tụng thánh danh Ngài. Linh hồn tôi ơi, hãy chúc tụng Chúa, và chớ khá quên mọi ân huệ của Ngài.\n2. Cũng như người cha yêu thương con cái, Chúa yêu thương những ai kính sợ Ngài. Ngài biết chúng tôi được luyện bằng chất gì, Ngài nhớ rằng tro bụi là chính chúng tôi!\n3. Nhưng lòng yêu thương của Chúa vẫn còn tồn tại từ thuở nọ tới thuở kia cho những ai kính sợ Ngài, và đức công minh Chúa còn dành để cho con cháu họ, cho những ai giữ lời minh ước của Ngài.",
+    "gospelAcclamation": "Ga 10,27",
+    "gospelAcclamationText": "Alleluia, Alleluia. - CHÚA nói: Chiên của tôi thì nghe tiếng tôi; tôi biết chúng, và chúng theo tôi. - Alleluia.",
+    "gospel": "Mc 6,1-6"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-768",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-768",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2027/02-03.json"
+}

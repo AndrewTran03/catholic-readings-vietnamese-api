@@ -1,0 +1,18 @@
+{
+  "date": "2026-09-18",
+  "monthDay": "9/18",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "1 Cr 15, 12-20",
+    "psalm": "Tv 16, 1. 6-7. 8b và 15",
+    "psalmRefrain": "Lạy Chúa, khi thức giấc, con no thoả nhìn chân dung Chúa (c. 15b).",
+    "psalmText": "Đáp: Lạy Chúa, khi thức giấc, con no thoả nhìn chân dung Chúa (c. 15b).\n1. Lạy Chúa, xin nghe điều chính nghĩa của con, xin để ý đến lời con kêu cứu, lắng tai nghe tiếng con thốt ra từ cặp môi chân thành!\n2. Con kêu van Ngài, bởi Ngài nhậm lời con, lạy Chúa, xin ghé tai về bên con, xin nghe rõ tiếng con. Xin tỏ ra đức từ bi lạ lùng của Chúa, là Đấng giải thoát khỏi bọn đối phương, những ai tìm nương tựa tay hữu của Ngài.\n3. Xin che chở con trong bóng cánh tay Ngài. Phần con, nhờ công chính, sẽ được thấy thiên nhan, khi thức giấc, con no thoả nhìn chân dung Chúa.",
+    "gospelAcclamation": "x. Mt 11:25",
+    "gospelAcclamationText": "Alleluia. Alleluia. Lạy Cha là Chúa Tể trời đất, con xin ngợi khen Cha, vì Cha đã mặc khải mầu nhiệm Nước Trời cho những người bé mọn. Alleluia.",
+    "gospel": "Lc 8, 1-3"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-628",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-628",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/09-18.json"
+}

@@ -1,0 +1,18 @@
+{
+  "date": "2026-05-30",
+  "monthDay": "5/30",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Gđ 17, 20b-25",
+    "psalm": "Tv 62, 2. 3-4. 5-6",
+    "psalmRefrain": "Lạy Chúa, Chúa là Thiên Chúa của con, linh hồn con khao khát Chúa (c. 2b).",
+    "psalmText": "Đáp: Lạy Chúa, Chúa là Thiên Chúa của con, linh hồn con khao khát Chúa (c. 2b).\n1. Ôi lạy Chúa, Chúa là Thiên Chúa của con, con thao thức chạy kiếm Ngài. Linh hồn con khát khao, thể xác con mong đợi Chúa con, như đất héo khô, khát mong mà không gặp nước.\n2. Con cũng mong được chiêm ngưỡng thiên nhan ở thánh đài, để nhìn thấy quyền năng và vinh quang của Chúa. Vì ân tình của Ngài đáng chuộng hơn mạng sống, miệng con sẽ xướng ca ngợi khen Ngài.\n3. Con sẽ chúc tụng Ngài như thế trọn đời con, con sẽ giơ tay kêu cầu danh Chúa. Hồn con được no thoả dường như bởi mỹ vị cao lương, và miệng con ca ngợi Chúa với cặp môi hoan hỉ.",
+    "gospelAcclamation": "x. Cl 3:16a, 17c",
+    "gospelAcclamationText": "Alleluia, alleluia! - Ước chi Lời Đức Kitô ngự giữa anh em thật dồi dào phong phú, anh em hãy cảm tạ Thiên Chúa Cha, nhờ Đức Kitô. - Alleluia.",
+    "gospel": "Mc 11, 27-33"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-517",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-517",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/05-30.json"
+}

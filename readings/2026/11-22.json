@@ -1,0 +1,19 @@
+{
+  "date": "2026-11-22",
+  "monthDay": "11/22",
+  "season": "Ordinary Time",
+  "source": "ktcgkpv",
+  "readings": {
+    "firstReading": "Ed 34,11-12.15-17",
+    "psalm": "Tv 22,1-2a.2b-3.5.6 (Đ. c.1)",
+    "psalmRefrain": "Chúa là mục tử chăn dắt tôi, tôi chẳng thiếu thốn gì.",
+    "psalmText": "Đáp: Chúa là mục tử chăn dắt tôi, tôi chẳng thiếu thốn gì.\n1. Chúa là mục tử chăn dắt tôi, tôi chẳng thiếu thốn gì. Trong đồng cỏ xanh tươi, Người cho tôi nằm nghỉ.\n2. Người đưa tôi tới dòng nước trong lành và bổ sức cho tôi. Người dẫn tôi trên đường ngay nẻo chính vì danh dự của Người.\n3. Chúa dọn sẵn cho con bữa tiệc ngay trước mặt quân thù. Đầu con, Chúa xức đượm dầu thơm, ly rượu con đầy tràn chan chứa.\n4. Lòng nhân hậu và tình thương Chúa ấp ủ tôi suốt cả cuộc đời, và tôi được ở đền Người những ngày tháng, những năm dài triền miên.",
+    "secondReading": "1 Cr 15,20-26.28",
+    "gospelAcclamation": "Mc 11,9.10",
+    "gospelAcclamationText": "Ha-lê-lui-a. Ha-lê-lui-a. Chúc tụng Đấng ngự đến nhân danh Đức Chúa! Chúc tụng triều đại đang tới, triều đại vua Đa-vít tổ phụ chúng ta. Ha-lê-lui-a.",
+    "gospel": "Mt 25,31-46"
+  },
+  "sourceLink": "https://ktcgkpv.org/readings/mass-reading",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-693",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/11-22.json"
+}

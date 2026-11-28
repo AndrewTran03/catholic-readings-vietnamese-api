@@ -1,0 +1,18 @@
+{
+  "date": "2026-09-23",
+  "monthDay": "9/23",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Cn 30, 5-9",
+    "psalm": "Tv 118, 29. 72. 89. 101. 104. 163",
+    "psalmRefrain": "Lời Chúa là đèn soi tỏ dưới bước chân con (c. 105a).",
+    "psalmText": "Đáp: Lời Chúa là đèn soi tỏ dưới bước chân con (c. 105a).\n1. Xin đưa con xa cách con đường gian dối, và rộng tay ban luật pháp của Ngài cho con.\n2. Đối với con, luật pháp do miệng Chúa đáng chuộng hơn vàng bạc châu báu muôn ngàn.\n3. Thân lạy Chúa, cho tới đời đời kiếp kiếp, lời Chúa vẫn còn đó như cõi trời cao.\n4. Con kiềm hãm con xa mọi điều gian ác, để giữ trọn những lời răn dạy của Ngài.\n5. Nhờ huấn lệnh Ngài con trở nên minh mẫn, bởi thế con ghét mọi đường lối gian tà.\n6. Con ghét và ghê tởm điều gian dối, con yêu chuộng luật pháp của Ngài.",
+    "gospelAcclamation": "Mc 1:15",
+    "gospelAcclamationText": "Alleluia. Alleluia. Chúa nói: Triều đại Thiên Chúa đã đến gần. Anh em hãy sám hối và tin vào Tin Mừng. Alleluia.",
+    "gospel": "Lc 9, 1-6"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-633",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-633",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/09-23.json"
+}

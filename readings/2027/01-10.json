@@ -1,0 +1,19 @@
+{
+  "date": "2027-01-10",
+  "monthDay": "1/10",
+  "season": "Christmas",
+  "source": "ktcgkpv",
+  "readings": {
+    "firstReading": "Is 42,1-4.6-7",
+    "psalm": "Tv 28,1a và 2.3ac-4.3b và 9b-10 (Đ. c.11b)",
+    "psalmRefrain": "Xin Chúa tuôn đổ phúc lành cho dân hưởng bình an.",
+    "psalmText": "Đáp: Xin Chúa tuôn đổ phúc lành cho dân hưởng bình an.\n1. Hãy dâng Chúa, hỡi chư thần chư thánh, Hãy dâng Chúa vinh quang xứng danh Người, và thờ lạy Chúa uy nghiêm thánh thiện.\n2. Tiếng Chúa rền vang trên sóng nước, Chúa ngự trên nước lũ mênh mông. Tiếng Chúa thật hùng mạnh! Tiếng Chúa thật uy nghiêm!\n3. Thiên Chúa hiển vinh cho sấm nổ ầm ầm, còn trong thánh điện Người, tất cả cùng hô: “Vinh danh Chúa!” Chúa ngự trị trên cơn hồng thuỷ, Chúa là Vua ngự trị muôn đời.",
+    "secondReading": "Cv 10,34-38",
+    "gospelAcclamation": "x. Ga 1,29",
+    "gospelAcclamationText": "Ha-lê-lui-a. Ha-lê-lui-a. Ông Gio-an thấy Đức Giê-su tiến về phía mình, liền nói: Đây là Chiên Thiên Chúa, đây Đấng xoá bỏ tội trần gian. Ha-lê-lui-a.",
+    "gospel": "Mc 1,7-11"
+  },
+  "sourceLink": "https://ktcgkpv.org/readings/mass-reading",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-743",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2027/01-10.json"
+}

@@ -1,0 +1,19 @@
+{
+  "date": "2026-11-15",
+  "monthDay": "11/15",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Cn 31, 10-13, 19-20. 30-31",
+    "psalm": "Tv 127, 1-2. 3. 4-5",
+    "psalmRefrain": "Phúc thay những bạn nào tôn sợ Thiên Chúa (x. c. 1a).",
+    "psalmText": "Đáp: Phúc thay những bạn nào tôn sợ Thiên Chúa (x. c. 1a).\n1. Phúc thay những bạn nào tôn sợ Thiên Chúa, bạn nào ăn ở theo đường lối của Người. Công quả tay bạn làm ra bạn được an hưởng, bạn được hạnh phúc và sẽ gặp may.\n2. Hiền thê bạn như cây nho đầy hoa trái, trong gia thất nội cung nhà bạn, con cái bạn như những chồi non của khóm ô liu, ở chung quanh bàn ăn của bạn.\n3. Đó là phúc lộc dành để cho người biết tôn sợ Thiên Chúa. Nguyện Thiên Chúa từ Sion chúc phúc cho bạn, để bạn nhìn thấy cảnh thịnh đạt của Giêrusalem, hết mọi ngày trong đời sống bạn.",
+    "secondReading": "1 Tx 5, 1-6",
+    "gospelAcclamation": "Ga 15:4a, 5b",
+    "gospelAcclamationText": "Alleluia. Alleluia. Chúa nói: Hãy ở lại trong Thầy, như Thầy ở lại trong anh em. Ai ở lại trong Thầy, thì sinh nhiều hoa trái. Alleluia.",
+    "gospel": "Mt 25, 14-30"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-686",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-686",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/11-15.json"
+}

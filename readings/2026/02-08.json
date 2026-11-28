@@ -1,0 +1,19 @@
+{
+  "date": "2026-02-08",
+  "monthDay": "2/8",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Is 58, 7-10",
+    "psalm": "Tv 111, 4-5. 6-7. 8a và 9",
+    "psalmRefrain": "Trong u tối người xuất hiện như sự sáng soi kẻ lòng ngay (c. 4a).",
+    "psalmText": "Đáp: Trong u tối người xuất hiện như sự sáng soi kẻ lòng ngay (c. 4a).\n1. Trong u tối, người xuất hiện như sự sáng soi kẻ lòng ngay, người nhân hậu, từ bi và công chính. Phước đức cho người biết xót thương và cho vay, biết quản lý tài sản mình theo đức công bình.\n2. Cho tới đời đời người sẽ không nao núng: người hiền đức sẽ được ghi nhớ muôn đời. Người không kinh hãi vì nghe tin buồn thảm, lòng người vững vàng cậy trông vào Chúa.\n3. Lòng người kiên nghị, người không kinh hãi, người ban phát và bố thí cho những kẻ nghèo, lòng quảng đại của người muôn đời còn mãi, sừng người được ngẩng lên trong vinh quang.",
+    "secondReading": "1 Cr 2, 1-5",
+    "gospelAcclamation": "Ga 8, 12",
+    "gospelAcclamationText": "Alleluia, alleluia! – Chúa phán: “Ta là ánh sáng thế gian; ai theo Ta sẽ được ánh sáng ban sự sống”. – Alleluia.",
+    "gospel": "Mt 5, 13-16"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-406",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-406",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/02-08.json"
+}

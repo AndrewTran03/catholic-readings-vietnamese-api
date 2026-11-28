@@ -1,0 +1,18 @@
+{
+  "date": "2026-09-09",
+  "monthDay": "9/9",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "1 Cr 7, 25-31",
+    "psalm": "Tv 44, 11-12. 14-15. 16-17",
+    "psalmRefrain": "Xin hãy nghe, thưa nương tử, hãy coi và hãy lắng tai (c. 11a).",
+    "psalmText": "Đáp: Xin hãy nghe, thưa nương tử, hãy coi và hãy lắng tai (c. 11a).\n1. Xin hãy nghe, thưa nương tử, hãy coi và hãy lắng tai, hãy quên dân tộc và nhà thân phụ, để Đức Vua Người sủng ái dong nhan: chính Người là Chúa của cô nương, hãy phục vụ Người.\n2. Tất cả huy hoàng là nàng công chúa đi vào cung nội, áo nàng dệt bằng những sợi chỉ vàng. Bận áo gấm sặc sỡ, nàng được dẫn tiến Đức Vua, theo sau nàng là những cô trinh nữ bạn bè, họ cũng được bệ kiến long nhan.\n3. Họ bước đi trong niềm hân hoan vui vẻ, tiến vào trong cung điện Đức Vua. Người sẽ có con nối gót tiên vương liệt vị, và phong họ làm quan trên cả sơn hà.",
+    "gospelAcclamation": "Lc 6:23ab",
+    "gospelAcclamationText": "Alleluia. Alleluia. Chúa nói, anh em hãy vui mừng nhảy múa, vì này đây phần thưởng dành cho anh em ở trên trời thật lớn lao. Alleluia.",
+    "gospel": "Lc 6, 20-26"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-619",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-619",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/09-09.json"
+}

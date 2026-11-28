@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-11",
+  "monthDay": "12/11",
+  "season": "Advent",
+  "source": "ktcgkpv",
+  "readings": {
+    "firstReading": "Is 48,17-19",
+    "psalm": "Tv 1,1-2.3.4 và 6 (Đ. x. Ga 8,12)",
+    "psalmRefrain": "Lạy Chúa, ai theo Ngài sẽ nhận được ánh sáng ban sự sống.",
+    "psalmText": "Đáp: Lạy Chúa, ai theo Ngài sẽ nhận được ánh sáng ban sự sống.\n1. Phúc thay người chẳng nghe theo lời bọn ác nhân, chẳng bước vào đường quân tội lỗi, không nhập bọn với phường ngạo mạn kiêu căng, nhưng vui thú với lề luật Chúa, nhẩm đi nhẩm lại suốt đêm ngày.\n2. Người ấy tựa cây trồng bên dòng nước, cứ đúng mùa là hoa quả trổ sinh, cành lá chẳng khi nào tàn tạ. Người như thế làm chi cũng sẽ thành.\n3. Ác nhân đâu được vậy: chúng khác nào vỏ trấu gió thổi bay. Vì Chúa hằng che chở nẻo đường người công chính, còn đường lối ác nhân đưa tới chỗ diệt vong.",
+    "gospelAcclamationText": "Ha-lê-lui-a. Ha-lê-lui-a. Chúa ngự đến, anh em hãy ra nghênh đón Người; chính Người là hoàng tử ban bình an. Ha-lê-lui-a.",
+    "gospel": "Mt 11,16-19"
+  },
+  "sourceLink": "https://ktcgkpv.org/readings/mass-reading",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-712",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/12-11.json"
+}

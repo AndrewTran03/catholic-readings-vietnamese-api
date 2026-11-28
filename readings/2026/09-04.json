@@ -1,0 +1,18 @@
+{
+  "date": "2026-09-04",
+  "monthDay": "9/4",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "1 Cr 4, 1-5",
+    "psalm": "Tv 36, 3-4. 5-6. 27-28. 39-40",
+    "psalmRefrain": "Người hiền được Chúa ban ơn cứu độ (c. 39a).",
+    "psalmText": "Đáp: Người hiền được Chúa ban ơn cứu độ (c. 39a).\n1. Hãy trông cậy vào Chúa và hãy làm lành, để được cư ngụ trong đất nước, thọ hưởng an ninh. Hãy hân hoan tin tưởng vào Chúa, Người sẽ ban cho sự lòng bạn thỉnh cầu.\n2. Bạn hãy phó thác đường lối mình cho Chúa, hãy trông cậy vào Người và để chính Người hành động. Người sẽ làm cho chính nghĩa bạn sáng như bình minh, và quyền lợi bạn tỏ như giờ ngọ.\n3. Hãy tránh ác và hãy làm lành, hầu được an cư tới ngàn thu; bởi vì Chúa yêu điều chân lý, và không bỏ rơi những tôi tớ trung thành.\n4. Người hiền được Chúa ban ơn cứu độ, trong cơn khốn khó, Người là chỗ họ dung thân. Chúa bang trợ và giải thoát họ, Người giải thoát và cứu họ khỏi lũ ác nhân, vì họ đã nương tựa vào Người.",
+    "gospelAcclamation": "Ga 8:12",
+    "gospelAcclamationText": "Alleluia. Alleluia. Chúa nói: Tôi là ánh sáng thế gian. Ai theo tôi, sẽ nhận được ánh sáng đem lại sự sống. Alleluia.",
+    "gospel": "Lc 5, 33-39"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-614",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-614",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/09-04.json"
+}

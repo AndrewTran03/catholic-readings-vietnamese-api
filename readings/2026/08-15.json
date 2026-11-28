@@ -1,0 +1,18 @@
+{
+  "date": "2026-08-15",
+  "monthDay": "8/15",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Kh 11, 19a; 12, 1-6a, 10ab",
+    "psalm": "Tv 44, 10bc. 11. 12ab. 16",
+    "psalmRefrain": "Hoàng Hậu đứng bên hữu Đức Vua, mặc đồ trang điểm vàng ròng (c. 10b).",
+    "psalmText": "Đáp: Hoàng Hậu đứng bên hữu Đức Vua, mặc đồ trang điểm vàng ròng (c. 10b).\n1. Hoàng Hậu đứng bên hữu Đức Vua, mặc đồ trang điểm vàng ròng lộng lẫy.\n2. Xin hãy nghe, thưa Nương Tử, hãy coi và hãy lắng tai, hãy quên dân tộc và nhà thân phụ.\n3. Để Đức Vua Người sủng ái dong nhan: chính Người là Chúa của Cô Nương, hãy phục vụ Người.\n4. Họ bước đi trong niềm hân hoan vui vẻ, tiến vào trong cung điện Đức Vua.",
+    "secondReading": "1 Cr 15, 20-26",
+    "gospelAcclamationText": "Alleluia, alleluia! - Đức Maria được mời gọi lên trời; đạo binh các thiên thần mừng rỡ hân hoan. - Alleluia.",
+    "gospel": "Lc 1, 39-56"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-594",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-594",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/08-15.json"
+}

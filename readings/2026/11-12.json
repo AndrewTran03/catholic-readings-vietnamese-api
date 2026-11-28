@@ -1,0 +1,18 @@
+{
+  "date": "2026-11-12",
+  "monthDay": "11/12",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Plm 7-20",
+    "psalm": "Tv 145, 7. 8-9a. 9bc-10",
+    "psalmRefrain": "Phúc thay con người được Thiên Chúa nhà Giacóp phù trợ (c. 5a).",
+    "psalmText": "Đáp: Phúc thay con người được Thiên Chúa nhà Giacóp phù trợ (c. 5a).\n1. Thiên Chúa trả lại quyền lợi cho người bị áp bức, và ban cho những kẻ đói được cơm ăn. Thiên Chúa cứu gỡ những người tù tội.\n2. Thiên Chúa mở mắt những kẻ đui mù, Thiên Chúa giải thoát những kẻ bị khòm lưng khuất phục, Thiên Chúa yêu quý các bậc hiền nhân, Thiên Chúa che chở những khách kiều cư. - Đáp.\n3. Thiên Chúa nâng đỡ những người mồ côi quả phụ, và làm rối loạn đường nẻo đứa ác nhân. Thiên Chúa sẽ làm vua tới muôn đời. Sion hỡi, Đức Thiên Chúa của người sẽ làm vua tự đời này sang đời khác.",
+    "gospelAcclamation": "Ga 15:5",
+    "gospelAcclamationText": "Alleluia. Alleluia. Chúa nói: Thầy là cây nho, anh em là cành. Ai ở lại trong Thầy, và Thầy ở lại trong người ấy, thì người ấy sinh nhiều hoa trái. Alleluia.",
+    "gospel": "Lc 17, 20-25"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-683",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-683",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/11-12.json"
+}

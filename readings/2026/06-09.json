@@ -1,0 +1,18 @@
+{
+  "date": "2026-06-09",
+  "monthDay": "6/9",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "1 V 17, 7-16",
+    "psalm": "Tv 4, 2-3. 4-5. 7-8",
+    "psalmRefrain": "Lạy Chúa, xin chiếu sáng thiên nhan Chúa trên mình chúng con (c. 7b).",
+    "psalmText": "Đáp: Lạy Chúa, xin chiếu sáng thiên nhan Chúa trên mình chúng con (c. 7b).\n1. Khi con cầu, nguyện Chúa nghe, lạy Chúa công bình của con, Chúa đã giải thoát con trong cơn khốn khó, nguyện xót thương và nghe tiếng con cầu. Người quyền thế, các ông cứng lòng tới bao giờ nữa? Tại sao say đắm bả phù hoa và kiếm chuyện sai ngoa?\n2. Nên biết rằng Chúa biệt đãi thánh nhân Ngài, Chúa sẽ nghe tôi khi tôi cầu khẩn Chúa. Hãy run lên và thôi phạm tội, hãy hồi tâm nghĩ lại trên giường nằm, và hãy lặng thinh.\n3. Nhiều người nói:\"Ai chỉ cho ta thấy điều thiện hảo?\"Lạy Chúa, xin chiếu sáng thiên nhan Chúa trên mình chúng con. Chúa đã gieo vào lòng con niềm vui, vui hơn tụi kia khi chúng tràn đầy lúa rượu.",
+    "gospelAcclamation": "Mt 5:16",
+    "gospelAcclamationText": "Alleluia, alleluia! - Ánh sáng của anh em phải chiếu giãi trước mặt thiên hạ, để họ thấy những công việc tốt đẹp anh em làm, mà tôn vinh Cha của anh em. - Alleluia.",
+    "gospel": "Mt 5, 13-16"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-527",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-527",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/06-09.json"
+}

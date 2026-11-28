@@ -1,0 +1,18 @@
+{
+  "date": "2026-02-07",
+  "monthDay": "2/7",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "1 V 3, 4-13",
+    "psalm": "Tv 118, 9. 10. 11. 12. 13. 14.",
+    "psalmRefrain": "Lạy Chúa, xin dạy con các thánh chỉ của Chúa",
+    "psalmText": "Đáp: Lạy Chúa, xin dạy con các thánh chỉ của Chúa\n1. Tuổi trẻ lấy chi giữ cho thanh khiết đường đời? Bằng cách noi theo lời vàng của Chúa.\n2. Với tất cả tâm can con tìm Chúa, xin chớ để con lạc xa chỉ thị Ngài.\n3. Con chôn cất trong lòng lời răn của Chúa, để con không phạm tội phản nghịch Ngài.\n4. Thân lạy Chúa, Ngài muôn phước đức, xin dạy con các thánh chỉ của Ngài.\n5. Con kể được ra nơi đầu môi, tất cả những huấn dụ bởi miệng Ngài.\n6. Con vui vì đường lối lời Ngài nghiêm huấn, dường như được mọi thứ giàu sang.",
+    "gospelAcclamation": "Ga 10, 27",
+    "gospelAcclamationText": "Alleluia, alleluia! – Chúa phán: “Con chiên Ta thì nghe tiếng Ta; Ta biết chúng và chúng biết Ta”. – Alleluia.",
+    "gospel": "Mc 6, 30-34"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-405",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-405",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/02-07.json"
+}

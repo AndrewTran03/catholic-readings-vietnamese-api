@@ -1,0 +1,18 @@
+{
+  "date": "2026-08-31",
+  "monthDay": "8/31",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "1 Cr 2, 1-5",
+    "psalm": "Tv 118, 97. 99. 100. 101. 102",
+    "psalmRefrain": "Lạy Chúa, con yêu chuộng luật pháp Chúa biết bao (c. 97a).",
+    "psalmText": "Đáp: Lạy Chúa, con yêu chuộng luật pháp Chúa biết bao (c. 97a).\n1. Lạy Chúa, con yêu chuộng luật pháp Chúa biết bao, suốt ngày con mải suy gẫm về luật đó.\n2. Chỉ thị Chúa khiến con thành khôn ngoan hơn quân thù, vì muôn đời chỉ thị đó vẫn theo con.\n3. Con khôn ngoan hơn những bậc tôn sư, nhờ suy gẫm về những lời nghiêm huấn của Ngài.\n4. Con am hiểu hơn những bậc lão thành, vì huấn lệnh của Ngài con tuân giữ.\n5. Con kìm hãm chân con xa mọi đường gian ác, để con giữ trọn lời dạy của Ngài.\n6. Con không bước trật đường thánh dụ của Ngài, bởi vì chính Ngài đã dạy bảo con.",
+    "gospelAcclamation": "Lc 4:18",
+    "gospelAcclamationText": "Alleluia, alleluia! - Thần Khí Chúa ngự trên tôi, sai tôi đi loan báo Tin Mừng cho kẻ nghèo hèn. - Alleluia.",
+    "gospel": "Lc 4, 16-30"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-610",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-610",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/08-31.json"
+}

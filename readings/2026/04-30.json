@@ -1,0 +1,18 @@
+{
+  "date": "2026-04-30",
+  "monthDay": "4/30",
+  "season": "Easter",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Cv 13, 13-25",
+    "psalm": "Tv 88, 2-3. 21- 22. 25 và 27",
+    "psalmRefrain": "Lạy Chúa, con sẽ ca ngợi tình thương của Chúa tới muôn đời (c. 2a).",
+    "psalmText": "Đáp: Lạy Chúa, con sẽ ca ngợi tình thương của Chúa tới muôn đời (c. 2a).\n1. Con sẽ ca ngợi tình thương của Chúa tới muôn đời; qua mọi thế hệ, miệng con loan truyền lòng trung thành Chúa. Vì Ngài đã phán:\"Tình thương của Ta đứng vững muôn đời\", trên cõi trời cao, Ngài thiết lập lòng trung tín.\n2. Ta đã gặp Đavít là tôi tớ của Ta. Ta đã xức dầu thánh của Ta cho người, để tay Ta bang trợ người luôn mãi, và cánh tay Ta củng cố thân danh người.\n3. Thành tín và ân sủng của Ta hằng ở với người, và nhân danh Ta, sức mạnh người tăng thêm mãi. Chính người sẽ thưa cùng Ta:\"Chúa là Cha con, là Thiên Chúa và Tảng Đá cứu độ của con\".",
+    "gospelAcclamation": "x. Kh 1:5ab",
+    "gospelAcclamationText": "Alleluia, alleluia! - Lạy Chúa Giêsu Kitô là vị chứng nhân trung thành, là Trưởng Tử trong số những người từ cõi chết trỗi dậy, Chúa đã yêu mến chúng con, và đã lấy máu mình rửa sạch tội lỗi chúng con. - Alleluia.",
+    "gospel": "Ga 13, 16-20"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-487",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-487",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/04-30.json"
+}

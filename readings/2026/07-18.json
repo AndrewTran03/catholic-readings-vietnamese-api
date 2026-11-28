@@ -1,0 +1,18 @@
+{
+  "date": "2026-07-18",
+  "monthDay": "7/18",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Mk 2, 1-5",
+    "psalm": "Tv 10, 1-2. 3-4. 7-8. 14",
+    "psalmRefrain": "Lạy Chúa, xin đừng quên những kẻ cơ bần (c. 12b).",
+    "psalmText": "Đáp: Lạy Chúa, xin đừng quên những kẻ cơ bần (c. 12b).\n1. Lạy Chúa, tại sao Ngài xa cách, tại sao Ngài ẩn mặt trong lúc gian truân, đang khi đứa ác kiêu căng, người nghèo bị hại, bị trúng mưu gian nó đã bày ra?\n2. Bởi đứa tội nhân đang hãnh diện vì lòng tham; tên kẻ cắp đang lộng ngôn, khinh nhờn Chúa. Đứa ác nhân ngạo nghễ thốt lời:\"Ngài không báo ứng, không có Chúa Trời!\"Đó là tất cả điều nó suy tư.\n3. Miệng nó đầy lời chửi rủa, gian ngoan và xảo kế, dưới lưỡi nó chứa sự tân toan và sách nhiễu. Nó ngồi núp gần những nơi thôn xóm, trong chỗ khuất tịch nó giết người hiền lương, mắt nó rình xem kẻ cơ bần.\n4. Nhưng Ngài thấy, Ngài nhìn nỗi tân toan sầu khổ, để rồi Ngài đỡ lấy trong tay. Kẻ cơ bần đem thân phó thác cho Ngài, Ngài là Đấng phù trợ kẻ mồ côi.",
+    "gospelAcclamation": "2 Cr 5:19",
+    "gospelAcclamationText": "Alleluia, alleluia! - Trong Đức Kitô, Thiên Chúa đã cho thế gian được hòa giải với Người, và giao cho chúng tôi công bố lời hòa giải. - Alleluia.",
+    "gospel": "Mt 12, 14-21"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-566",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-566",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/07-18.json"
+}

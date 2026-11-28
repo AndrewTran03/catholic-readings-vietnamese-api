@@ -1,0 +1,18 @@
+{
+  "date": "2026-04-28",
+  "monthDay": "4/28",
+  "season": "Easter",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Cv 11, 19-26",
+    "psalm": "Tv 86, 1-3. 4-5. 6-7",
+    "psalmRefrain": "Hỡi muôn dân, hãy ngợi khen Chúa (Tv 116, 1a).",
+    "psalmText": "Đáp: Hỡi muôn dân, hãy ngợi khen Chúa (Tv 116, 1a).\n1. Chúa yêu cơ sở Ngài thiết lập trên núi thánh; Ngài yêu cửa nhà Sion hơn mọi cư xá nhà Giacóp. Hỡi thành trì của Thiên Chúa, thiên hạ đang nói những điều hiển hách về ngươi.\n2. Ta sẽ kể Rahab và Babel vào số người thờ phượng Ta, kìa Philitinh, Tyrô và dân Êthiôpi: những người này đã sinh ra tại đó. Và thiên hạ sẽ nói về Sion rằng:\"Riêng từng người và hết mọi người đã sinh tại đó, chính Đấng Tối Cao đã củng cố thành này\".\n3. Chúa sẽ ghi chép vào sổ sách của chư dân rằng:\"Những người này đã sinh ra tại đó\". Và khi ca vũ, người ta sẽ ca rằng:\"Mọi nguồn vui thú của tôi đều ở nơi ngươi\".",
+    "gospelAcclamation": "Ga 10:27",
+    "gospelAcclamationText": "Alleluia, alleluia! - Chúa nói:\"Chiên của Tôi thì nghe tiếng Tôi; Tôi biết chúng và chúng theo Tôi.\"- Alleluia.",
+    "gospel": "Ga 10, 22-30"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-485",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-485",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/04-28.json"
+}

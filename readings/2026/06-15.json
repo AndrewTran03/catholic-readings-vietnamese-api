@@ -1,0 +1,18 @@
+{
+  "date": "2026-06-15",
+  "monthDay": "6/15",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "1 V 21, 1-16",
+    "psalm": "Tv 5, 2-3. 5-6. 7",
+    "psalmRefrain": "Lạy Chúa, xin lưu tâm đến tiếng con than thở (c. 2b).",
+    "psalmText": "Đáp: Lạy Chúa, xin lưu tâm đến tiếng con than thở (c. 2b).\n1. Xin lắng tai nghe lời con, thân lạy Chúa, xin lưu tâm đến tiếng con than thở. Xin để ý nghe tiếng con cầu khẩn, ôi Đại Vương và Thiên Chúa của con!\n2. Ngài không phải là Chúa tể ưa điều gian ác; kẻ độc dữ không được cư trú nhà Ngài; đứa bất nhân không thể đứng trước thiên nhan; Chúa ghét những kẻ làm điều gian ác.\n3. Ngài tiêu diệt những đứa nói man; người độc ác và gian xảo thì Chúa ghê tởm không nhìn.",
+    "gospelAcclamation": "Tv 119:105",
+    "gospelAcclamationText": "Alleluia, alleluia! - Lời Chúa là ngọn đèn soi cho con bước, là ánh sáng chỉ đường con đi. - Alleluia.",
+    "gospel": "Mt 5, 38-42"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-533",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-533",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/06-15.json"
+}

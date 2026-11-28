@@ -1,0 +1,18 @@
+{
+  "date": "2026-09-03",
+  "monthDay": "9/3",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "1 Cr 3, 18-23",
+    "psalm": "Tv 23, 1-2. 3-4ab. 5-6",
+    "psalmRefrain": "Chúa là chủ trái đất và mọi vật làm sung mãn nó (c. 1a).",
+    "psalmText": "Đáp: Chúa là chủ trái đất và mọi vật làm sung mãn nó (c. 1a).\n1. Chúa là chủ trái đất và mọi vật làm sung mãn nó, chủ địa cầu và muôn loài cư trú ở trong. Vì chính Ngài xây dựng nó trên biển cả, và Ngài giữ vững nó trên chỗ nước nguồn.\n2. Ai khá trèo lên cao sơn của Chúa, ai được đứng trong nơi thánh của Ngài? Người tay vô tội và lòng thanh khiết, người không để lòng xu hướng bả phù hoa.\n3. Người đó sẽ được Chúa chúc phúc cho, và được Thiên chúa là Đấng cứu độ ban ân thưởng. Đó là dòng dõi người tìm kiếm Chúa, người tìm long nhan Thiên Chúa nhà Giacob.",
+    "gospelAcclamation": "Mt 4:19",
+    "gospelAcclamationText": "Alleluia. Alleluia. Chúa nói: Các anh hãy theo tôi, tôi sẽ làm cho các anh thành những kẻ lưới người như lưới cá. Alleluia.",
+    "gospel": "Lc 5, 1-11"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-613",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-613",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/09-03.json"
+}

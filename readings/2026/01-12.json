@@ -1,0 +1,18 @@
+{
+  "date": "2026-01-12",
+  "monthDay": "1/12",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "1 Sm 1, 1-8",
+    "psalm": "Tv 115, 12-13. 14 và 17. 18-19",
+    "psalmRefrain": "Lạy Chúa, con sẽ hiến dâng Chúa lời ca ngợi làm sinh lễ (c. 17a).",
+    "psalmText": "Đáp: Lạy Chúa, con sẽ hiến dâng Chúa lời ca ngợi làm sinh lễ (c. 17a).\n1. Con lấy gì dâng lại cho Chúa, để đền đáp những điều Ngài ban tặng cho con? Con sẽ lãnh chén cứu độ, và con sẽ kêu cầu danh Chúa.\n2. Con sẽ giữ trọn lời khấn xin cùng Chúa, trước mặt toàn thể dân Ngài. Con sẽ hiến dâng Chúa lời ca ngợi làm sinh lễ, và con sẽ kêu cầu danh Chúa.\n3. Con sẽ giữ trọn lời khấn xin cùng Chúa, trước mặt toàn thể dân Ngài, trong nơi hành lang nhà Chúa, ở giữa lòng ngươi, Giêrusalem hỡi!",
+    "gospelAcclamation": "Mc 1:15",
+    "gospelAcclamationText": "Alleluia, alleluia! - Chúa nói: triều đại Thiên Chúa đã đến gần. Anh em hãy sám hối và tin vào Tin Mừng. - Alleluia.",
+    "gospel": "Mc 1, 14-20"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-378",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-378",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/01-12.json"
+}

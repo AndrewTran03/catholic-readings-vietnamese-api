@@ -1,0 +1,19 @@
+{
+  "date": "2026-10-25",
+  "monthDay": "10/25",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Xh 22, 21-27",
+    "psalm": "Tv 17, 2-3a. 3bc-4. 47 và 51ab",
+    "psalmRefrain": "Lạy Chúa là dũng lực con, con yêu mến Chúa (c. 2).",
+    "psalmText": "Đáp: Lạy Chúa là dũng lực con, con yêu mến Chúa (c. 2).\n1. Lạy Chúa là dũng lực con, con yêu mến Chúa, lạy Chúa là Đá Tảng, chiến luỹ, cứu tinh.\n2. Lạy Chúa là Thiên Chúa, là sơn động chỗ con nương mình, là khiên thuẫn, là uy quyền cứu độ, là sức hộ phù con. Con xướng ca ngợi khen cầu cứu Chúa, và con sẽ được cứu thoát khỏi tay quân thù.\n3. Chúa hằng sống, chúc tụng Đá Tảng của con, tán tụng Thiên Chúa là Đấng cứu độ con. Ngài đã ban cho vương nhi Ngài đại thắng, đã tỏ lòng từ bi với Đấng được xức dầu của Ngài.",
+    "secondReading": "1 Tx 1, 5c-10",
+    "gospelAcclamation": "Ga 14, 23",
+    "gospelAcclamationText": "Alleluia, alleluia! - Nếu ai yêu mến Thầy, thì sẽ giữ lời Thầy, và Cha Thầy sẽ yêu thương người ấy, và Chúng Ta sẽ đến và ở trong người ấy. - Alleluia.",
+    "gospel": "Mt 22, 34-40"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-665",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-665",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/10-25.json"
+}

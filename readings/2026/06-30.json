@@ -1,0 +1,18 @@
+{
+  "date": "2026-06-30",
+  "monthDay": "6/30",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Am 3, 1-8; 4, 11-12",
+    "psalm": "Tv 5, 5-6. 7. 8",
+    "psalmRefrain": "Lạy Chúa, xin dẫn con trong đức công minh (c. 9a).",
+    "psalmText": "Đáp: Lạy Chúa, xin dẫn con trong đức công minh (c. 9a).\n1. Chúa không phải là Chúa tể ưa điều gian ác; kẻ độc dữ không được cư trú nhà Ngài; đứa bất nhân không thể đứng trước thiên nhan; Chúa ghét những kẻ làm điều gian ác.\n2. Ngài tiêu diệt những đứa nói man; người độc ác và gian giảo thì Chúa ghê tởm không nhìn.\n3. Phần con, bởi gội nhuần sủng ái, con sẽ vào tới hoàng đài của Chúa; con sấp mình gần bên thánh điện với lòng tôn sợ Ngài, thân lạy Chúa.",
+    "gospelAcclamation": "Tv 130:5",
+    "gospelAcclamationText": "Alleluia, alleluia! - Mong đợi Chúa, tôi hết lòng mong đợi, cậy trông ở Lời Người. - Alleluia.",
+    "gospel": "Mt 8, 23-27"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-548",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-548",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/06-30.json"
+}

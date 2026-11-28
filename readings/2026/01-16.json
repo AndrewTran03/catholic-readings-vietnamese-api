@@ -1,0 +1,18 @@
+{
+  "date": "2026-01-16",
+  "monthDay": "1/16",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "1 Sm 8,4-7.10-22a",
+    "psalm": "Tv 88, 16-17. 18-19",
+    "psalmRefrain": "Tôi sẽ ca ngợi tình thương của Chúa tới muôn đời (c. 2a).",
+    "psalmText": "Đáp: Tôi sẽ ca ngợi tình thương của Chúa tới muôn đời (c. 2a).\n1. Phúc thay dân tộc biết hân hoan, lạy Chúa, họ tiến thân trong ánh sáng nhan Ngài. Họ luôn luôn mừng rỡ vì danh Chúa, và tự hào vì đức công minh Ngài.\n2. Vì Chúa là vinh quang, quyền năng của họ, nhờ ân huệ Chúa, uy quyền của chúng tôi được suy tôn. Bởi chưng khiên thuẫn chúng tôi là của Chúa, và vua chúng tôi thuộc về Đấng Thánh của Israel.",
+    "gospelAcclamation": "Lc 7,16",
+    "gospelAcclamationText": "Alleluia, alleluia! - Vị ngôn sứ vĩ đại đã xuất hiện giữa chúng ta, và Thiên Chúa đã viếng thăm dân Người. - Alleluia.",
+    "gospel": "Mc 2, 1-12"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-381",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-381",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/01-16.json"
+}

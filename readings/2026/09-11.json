@@ -1,0 +1,18 @@
+{
+  "date": "2026-09-11",
+  "monthDay": "9/11",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "1 Cr 9, 16-19. 22b-27",
+    "psalm": "Tv 83, 3. 4. 5-6. 12",
+    "psalmRefrain": "Ôi Chúa thiên binh, khả ái thay cung điện của Ngài (c. 2).",
+    "psalmText": "Đáp: Ôi Chúa thiên binh, khả ái thay cung điện của Ngài (c. 2).\n1. Linh hồn tôi khát khao và mòn mỏi, mong vào hành lang nhà Thiên Chúa. Tâm thần và thể xác tôi hoan hỉ tìm đến cùng Thiên Chúa trường sinh.\n2. Đến như chim sẻ còn kiếm được nhà, và chim nhạn tìm ra tổ ấm, để làm nơi ấp ủ con mình, cạnh bạn thờ Chúa. Ôi Chúa là Thiên Chúa thiên binh, ôi Đại Vương và Thiên Chúa của con.\n3. Ôi Thiên Chúa, phúc đức ai ngụ nơi nhà Chúa: họ sẽ khen ngợi Chúa tới muôn đời. Phúc thay người được Chúa nâng đỡ, họ tiến lên ngày càng thêm hăng hái.\n4. Vì Thiên Chúa là thuẫn khiên, thành lũy. Thiên Chúa rộng ban ân sủng với vinh quang. Ngài không từ chối ơn lành với những ai sống sạch trong vô tội.",
+    "gospelAcclamation": "x. Ga 17:17b, 17a",
+    "gospelAcclamationText": "Alleluia. Alleluia. Lạy Chúa, Lời Chúa là sự thật. Xin Chúa lấy sự thật mà thánh hiến chúng con. Alleluia.",
+    "gospel": "Lc 6, 39-42"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-621",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-621",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/09-11.json"
+}

@@ -1,0 +1,18 @@
+{
+  "date": "2027-01-21",
+  "monthDay": "1/21",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Hr 7, 25 – 8, 6",
+    "psalm": "Tv 39, 7-8a. 8b-9. 10. 17",
+    "psalmRefrain": "Lạy Chúa, này con xin đến, để thực thi ý Chúa (c. 8a và 9a).",
+    "psalmText": "Đáp: Lạy Chúa, này con xin đến, để thực thi ý Chúa (c. 8a và 9a).\n1. Hy sinh và lễ vật thì Chúa chẳng ưng, nhưng Ngài đã mở rộng tai con. Chúa không đòi hỏi lễ toàn thiêu và lễ đền tội, bấy giờ con đã thưa: “Này con xin đến”.\n2. Như trong quyển vàng đã chép về con: lạy Chúa, con sung sướng thực thi ý Chúa, và pháp luật của Chúa ghi tận đáy lòng con.\n3.Con đã loan truyền đức công minh Chúa trong Đại hội, thực con đã chẳng ngậm môi, lạy Chúa, Chúa biết rồi.\n4. Hãy mừng vui hoan hỉ trong Chúa, bao nhiêu kẻ tìm Chúa, và luôn luôn nói: Chúa thực là cao cả! bao nhiêu kẻ mong ơn phù trợ của Ngài.",
+    "gospelAcclamation": "2 Tm 1:10",
+    "gospelAcclamationText": "Alleluia, alleluia! –Đấng Cứu Độ chúng ta là Đức Giê-su Ki-tô đã tiêu diệt thần chết, và đã dùng Tin Mừng mà làm sáng tỏ phúc trường sinh. – Alleluia.",
+    "gospel": "Mc 3, 7-12"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-754",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-754",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2027/01-21.json"
+}

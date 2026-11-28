@@ -1,0 +1,19 @@
+{
+  "date": "2026-01-04",
+  "monthDay": "1/4",
+  "season": "Christmas",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Is 60, 1-6",
+    "psalm": "Tv 71, 2. 7-8. 10-11a. 12-13",
+    "psalmRefrain": "Lạy Chúa, mọi dân tộc trên địa cầu đều thờ lạy Chúa (x. c. 11b).",
+    "psalmText": "Đáp: Lạy Chúa, mọi dân tộc trên địa cầu đều thờ lạy Chúa (x. c. 11b).\n1. Lạy Chúa, xin ban quyền xét đoán khôn ngoan cho đức vua, và ban sự công chính cho hoàng tử, để người đoán xét dân Chúa cách công minh, và phân xử người nghèo khó cách chính trực.\n2. Sự công chính và nền hoà bình viên mãn sẽ triển nở trong triều đại người, cho đến khi mặt trăng không còn chiếu sáng. Và người sẽ thống trị từ biển nọ đến biển kia, từ sông cái đến tận cùng trái đất.\n3. Vì người sẽ giải thoát kẻ nghèo khó khỏi tay kẻ quyền thế, và sẽ cứu người bất hạnh không ai giúp đỡ. Người sẽ thương xót kẻ yếu đuối và người thiếu thốn, và cứu thoát mạng sống kẻ cùng khổ.\n4) Chúc tụng danh người đến muôn đời, danh người còn tồn tại lâu dài như mặt trời. Vì người, các chi họ đất hứa sẽ được chúc phúc, và các dân nước sẽ ca ngợi người.",
+    "secondReading": "Ep 3, 2-3a. 5-6",
+    "gospelAcclamation": "Mt 2, 2",
+    "gospelAcclamationText": "Alleluia, alleluia! - Chúng tôi đã nhận thấy ngôi sao của Người ở Đông phương, và chúng tôi đã đến để triều bái Người. - Alleluia.",
+    "gospel": "Mt 2, 1-12"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-371",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-371",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/01-04.json"
+}

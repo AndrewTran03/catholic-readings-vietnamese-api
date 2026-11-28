@@ -1,0 +1,18 @@
+{
+  "date": "2026-08-03",
+  "monthDay": "8/3",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Gr 28, 1-17",
+    "psalm": "Tv 118, 29. 43. 79. 80. 95. 102",
+    "psalmRefrain": "Lạy Chúa, xin dạy bảo con những thánh chỉ của Chúa (c. 68b).",
+    "psalmText": "Đáp: Lạy Chúa, xin dạy bảo con những thánh chỉ của Chúa (c. 68b).\n1. Xin đưa con xa cách con đường gian dối, và rộng tay ban luật pháp của Ngài cho con.\n2. Xin Chúa đừng rút lời chân lý khỏi miệng con, vì con trông cậy vào sắc dụ của Ngài.\n3. Tâm hồn chúng như mỡ đặc, vô cảm giác; phần con biết sướng vui do luật pháp của Ngài.\n4. Nguyện cho lòng con trọn vẹn hướng về thánh chỉ, để con không bị xấu hổ thẹn thùng.\n5. Những tên ác nhân đợi chờ để thủ tiêu con, nhưng con vẫn quan tâm đến lời Ngài nghiêm huấn.\n6. Con không bước trật đường thánh dụ của Ngài, bởi vì chính Ngài dạy bảo con.",
+    "gospelAcclamation": "Ga 1:49b",
+    "gospelAcclamationText": "Alleluia, alleluia! - Thưa Thầy, chính Thầy là Con Thiên Chúa, chính Thầy là Vua Ít-ra-en. - Alleluia.",
+    "gospel": "Mt 14, 22-36"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-582",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-582",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/08-03.json"
+}

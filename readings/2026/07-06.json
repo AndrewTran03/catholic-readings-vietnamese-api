@@ -1,0 +1,18 @@
+{
+  "date": "2026-07-06",
+  "monthDay": "7/6",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Hs 2, 14. 15-16. 19-20",
+    "psalm": "Tv 144, 2-3. 4-5. 6-7. 8-9",
+    "psalmRefrain": "Chúa nhân ái và từ bi (c. 8a).",
+    "psalmText": "Đáp: Chúa nhân ái và từ bi (c. 8a).\n1. Hằng ngày con sẽ chúc tụng Chúa và con sẽ khen ngợi danh Chúa tới muôn đời. Chúa vĩ đại và rất đáng ngợi khen, sự vĩ đại của Chúa không thể đo lường được.\n2. Thế hệ này rao giảng cho thế hệ kia hay công việc Chúa, và thiên hạ loan tin quyền năng của Ngài. Người ta nói đến vinh quang cao cả oai nghiêm, và phổ biến những điều kỳ diệu của Chúa.\n3. Người ta nói tới quyền năng trong những việc đáng sợ, và kể ra sự vĩ đại của Ngài. Người ta lớn tiếng khen ngợi lòng nhân hậu bao la, và hân hoan vì đức công minh của Chúa.\n4. Chúa nhân ái và từ bi, chậm bất bình và giầu ân sủng. Chúa hảo tâm với hết mọi loài, và từ bi với mọi công cuộc của Chúa.",
+    "gospelAcclamation": "x. 2 Tm 1:10",
+    "gospelAcclamationText": "Alleluia, alleluia! - Đấng Cứu Độ chúng ta là Đức Giêsu Kitô đã tiêu diệt thần chết, và đã dùng Tin Mừng mà làm sáng tỏ phúc trường sinh. - Alleluia.",
+    "gospel": "Mt 9, 18-26"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-554",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-554",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/07-06.json"
+}

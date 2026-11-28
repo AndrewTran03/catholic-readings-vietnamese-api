@@ -1,0 +1,18 @@
+{
+  "date": "2026-08-01",
+  "monthDay": "8/1",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Gr 26, 11-16. 24",
+    "psalm": "Tv 68, 15-16. 30-31. 33-34",
+    "psalmRefrain": "Ôi Thiên Chúa, đây là lúc biểu lộ tình thương, xin nhậm lời con (c. 14).",
+    "psalmText": "Đáp: Ôi Thiên Chúa, đây là lúc biểu lộ tình thương, xin nhậm lời con (c. 14).\n1. Nguyện cứu con thoát nơi bùn nhơ kẻo bị chìm; xin giải thoát con khỏi tay những người ghen ghét, và thoát khỏi những đầm nước thẳm sâu. Xin đừng để cho ba đào lôi cuốn; xin đừng để cho vực thẳm nuốt trửng, cũng đừng để cho giếng ngậm miệng nhốt con.\n2. Phần con, con đau khổ cơ hàn, lạy Chúa, xin gia ân phù trợ, bảo toàn con. Con sẽ xướng bài ca ngợi khen danh Chúa, và con sẽ chúc tụng Ngài với bài tri ân.\n3. Các bạn khiêm cung, hãy nhìn coi và hoan hỉ; các bạn tìm kiếm Chúa, lòng các bạn hãy hồi sinh: vì Chúa nghe những người cơ khổ, và không chê bỏ con dân của Người bị bắt cầm tù.",
+    "gospelAcclamation": "Mt 5:10",
+    "gospelAcclamationText": "Alleluia, alleluia! - Phúc thay ai bị bách hại vì sống công chính, vì Nước Trời là của họ. - Alleluia.",
+    "gospel": "Mt 14, 1-12"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-580",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-580",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/08-01.json"
+}

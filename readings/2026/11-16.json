@@ -1,0 +1,18 @@
+{
+  "date": "2026-11-16",
+  "monthDay": "11/16",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Kh 1, 1-4; 2, 1-5a",
+    "psalm": "Tv 1, 1-2. 3. 4 và 6",
+    "psalmRefrain": "Ta sẽ cho kẻ thắng trận ăn trái cây sự sống (Kh 2, 7b).",
+    "psalmText": "Đáp: Ta sẽ cho kẻ thắng trận ăn trái cây sự sống (Kh 2, 7b).\n1. Phúc cho ai không theo mưu toan kẻ gian ác, không đứng trong đường lối những tội nhân, không ngồi chung với những quân nhạo báng, nhưng vui thoả trong lề luật Chúa, và suy ngắm luật Chúa đêm ngày.\n2. Họ như cây trồng bên suối nước, trổ sinh hoa trái đúng mùa: lá cây không bao giờ tàn úa. Tất cả công việc họ làm đều thịnh đạt.\n3. Kẻ gian ác không được như vậy: họ như vỏ trấu bị gió cuốn đi, vì Chúa canh giữ đường người công chính, và đường kẻ gian ác dẫn tới diệt vong.",
+    "gospelAcclamation": "Ga 8:12",
+    "gospelAcclamationText": "Alleluia. Alleluia. Chúa nói: Tôi là ánh sáng thế gian. Ai theo tôi, sẽ nhận được ánh sáng đem lại sự sống. Alleluia.",
+    "gospel": "Lc 18, 35-43"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-687",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-687",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/11-16.json"
+}

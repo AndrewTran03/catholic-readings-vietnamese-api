@@ -1,0 +1,18 @@
+{
+  "date": "2026-07-21",
+  "monthDay": "7/21",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Mk 7, 14-15. 18-20",
+    "psalm": "Tv 84, 2-4. 5-6. 7-8",
+    "psalmRefrain": "Lạy Chúa, xin cho chúng con được nhìn thấy tình thương của Chúa (c. 8a).",
+    "psalmText": "Đáp: Lạy Chúa, xin cho chúng con được nhìn thấy tình thương của Chúa (c. 8a).\n1. Lạy Chúa, Chúa đã phù trợ đất nước của Ngài, đã tài tình thay đổi số phận nhà Giacóp. Chúa đã tha thứ lỗi lầm của dân Ngài, và che đậy mọi điều tội ác của họ. Chúa đã cầm hãm tất cả sự bất bình, và tự nguôi đi lòng phẫn nộ.\n2. Lạy Chúa là Đấng cứu độ, xin thương hồi phục chúng con, và từ bỏ lòng xung giận chúng con. Phải chăng Chúa giận chúng con muôn đời ngàn kiếp, hay là kéo dài lòng căm hận tới muôn đời?\n3. Há không phải chính Ngài cho chúng con hồi sinh, để dân tộc Ngài được hoan hỉ ở nơi Ngài? Lạy Chúa, xin cho chúng con nhìn thấy tình thương của Chúa, và ban cho chúng con được ơn Ngài cứu độ.",
+    "gospelAcclamation": "Ga 14:23",
+    "gospelAcclamationText": "Alleluia, alleluia! - Chúa nói: Ai yêu mến Thầy, thì sẽ giữ Lời thầy. Cha Thầy sẽ yêu mến người ấy. Cha Thầy và Thầy sẽ đến với người ấy. - Alleluia.",
+    "gospel": "Mt 12, 46-50"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-569",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-569",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/07-21.json"
+}

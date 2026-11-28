@@ -1,0 +1,18 @@
+{
+  "date": "2026-06-20",
+  "monthDay": "6/20",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "2 Sb 24, 17-25",
+    "psalm": "Tv 88, 4-5. 29-30. 31-32. 33-34",
+    "psalmRefrain": "Đời đời Ta sẽ dành cho người lòng sủng ái (c. 29a).",
+    "psalmText": "Đáp: Đời đời Ta sẽ dành cho người lòng sủng ái (c. 29a).\n1. Ta đã ký minh ước cùng người Ta tuyển lựa, Ta đã thề cùng Đavít là tôi tớ của Ta rằng:\"Cho tới muôn đời Ta bảo tồn miêu duệ của ngươi, và Ta thiết lập ngai báu ngươi qua muôn thế hệ\".\n2. Đời đời Ta sẽ dành cho người lòng sủng ái, và lời ước Ta ký với người sẽ được mãi mãi duy trì. Ta sẽ gìn giữ miêu duệ người tới muôn đời, và ngai báu người như những ngày của cõi cao xanh.\n3. Nếu con cháu người bỏ không tuân luật pháp, và không ăn ở theo huấn lệnh của Ta, nếu chúng vi phạm những thánh chỉ, và không vâng giữ các chỉ thị của Ta.\n4. Ta sẽ dùng roi để phạt tội chúng, và Ta sẽ đánh đòn để sửa lỗi, nhưng Ta sẽ không rút lại tình thương đối với người, vì Ta cũng không phản bội lòng trung tín của Ta.",
+    "gospelAcclamation": "2 Cr 8:9",
+    "gospelAcclamationText": "Alleluia, alleluia! - Đức Giêsu Kitô vốn giàu sang phú quí, nhưng đã trở nên khó nghèo, để lấy cái nghèo của mình mà làm cho anh em trở nên giàu có. - Alleluia.",
+    "gospel": "Mt 6, 24-34"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-538",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-538",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/06-20.json"
+}

@@ -1,0 +1,18 @@
+{
+  "date": "2026-01-20",
+  "monthDay": "1/20",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "1 Sm 16, 1-13",
+    "psalm": "Tv 88, 20. 21-22. 27-28",
+    "psalmRefrain": "Ta đã gặp Đavít là tôi tớ của Ta (c. 21a).",
+    "psalmText": "Đáp: Ta đã gặp Đavít là tôi tớ của Ta (c. 21a).\n1. Xưa trong cuộc thị kiến, Chúa đã phán cùng bầy tôi Chúa:\"Ta đội mão triều thiên cho vị anh hùng, Ta cất nhắc người được kén chọn tự trong dân.\n2. Ta đã gặp Đavít là tôi tớ của Ta. Ta đã xức dầu thánh của Ta cho người, để tay Ta bang trợ người luôn mãi, và cánh tay Ta củng cố thân danh người.\n3. Chính người sẽ thưa cùng Ta:\"Chúa là Cha tôi, là Thiên Chúa và Tảng Đá cứu độ của tôi\". Và Ta sẽ đặt người làm trưởng tử, cao sang hơn các vua chúa ở trần gian.",
+    "gospelAcclamation": "x. Ep 1,17-18",
+    "gospelAcclamationText": "Alleluia, alleluia! - Xin Thân Phụ Đức Giêsu Kitô, Chúa chúng ta, soi trí mở lòng cho chúng ta thấy rõ, đâu là niềm hy vọng, mà ơn Người kêu gọi đem lại cho chúng ta.- Alleluia.",
+    "gospel": "Mc 2, 23-28"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-385",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-385",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/01-20.json"
+}

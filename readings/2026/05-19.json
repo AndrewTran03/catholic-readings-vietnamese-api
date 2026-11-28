@@ -1,0 +1,18 @@
+{
+  "date": "2026-05-19",
+  "monthDay": "5/19",
+  "season": "Easter",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Cv 20, 17-27",
+    "psalm": "Tv 67, 10-11. 20-21",
+    "psalmRefrain": "Chư quốc trần ai, hãy ca khen Thiên Chúa (c. 33a).",
+    "psalmText": "Đáp: Chư quốc trần ai, hãy ca khen Thiên Chúa (c. 33a).\n1. Ôi Thiên Chúa, Ngài làm mưa ân huệ xuống cho dân Ngài, và khi họ mệt mỏi, Ngài đã bổ dưỡng cho. Ôi Thiên Chúa, đoàn chiên Ngài định cư trong xứ sở, mà do lòng nhân hậu, Ngài chuẩn bị cho kẻ cơ bần.\n2. Chúc tụng Chúa ngày nọ qua ngày kia. Thiên Chúa là Đấng cứu độ, Ngài vác đỡ gánh nặng chúng ta. Thiên Chúa chúng ta là Thiên Chúa cứu độ, Chúa là Thiên Chúa ban ơn giải thoát khỏi tay tử thần.",
+    "gospelAcclamation": "Ga 14:16",
+    "gospelAcclamationText": "Alleluia, alleluia! - Thầy sẽ xin Chúa Cha, và Người sẽ ban cho anh em một Đấng Bảo Trợ khác, đến ở với anh em luôn mãi. - Alleluia.",
+    "gospel": "Ga 17, 1-11a"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-506",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-506",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/05-19.json"
+}

@@ -1,0 +1,18 @@
+{
+  "date": "2026-06-16",
+  "monthDay": "6/16",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "1 V 21, 17-29",
+    "psalm": "Tv 50, 3-4. 5-6a. 11 và 16",
+    "psalmRefrain": "Xin xót thương, lạy Chúa, vì chúng con đã phạm tội.",
+    "psalmText": "Đáp: Xin xót thương, lạy Chúa, vì chúng con đã phạm tội.",
+    "gospelAcclamation": "Ga 13:34",
+    "gospelAcclamationText": "Alleluia, alleluia! -Chúa nói: Thầy ban cho anh em một điều răn mới, là anh em hãy yêu thương nhau, như Thầy đã yêu thương anh em. - Alleluia.",
+    "gospel": "Mt 5, 43-48"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-534",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-534",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/06-16.json"
+}

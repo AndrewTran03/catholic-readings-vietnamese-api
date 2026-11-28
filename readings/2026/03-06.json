@@ -1,0 +1,18 @@
+{
+  "date": "2026-03-06",
+  "monthDay": "3/6",
+  "season": "Lent",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "St 37, 3-4. 12-13a. 17b-28",
+    "psalm": "Tv 104, 16-17. 18-19. 20-21",
+    "psalmRefrain": "Các ngươi hãy nhớ lại những điều kỳ diệu Chúa đã làm",
+    "psalmText": "Đáp: Các ngươi hãy nhớ lại những điều kỳ diệu Chúa đã làm\n1. Chúa đã gọi cảnh cơ hàn về trên đất nước, và rút đi mọi sự nâng đỡ bằng cơm bánh. Ngài đã sai một người đi trước họ: Giuse đã bị bán để làm nô lệ.\n2. Thiên hạ đã lấy xiềng để trói chân người, và cổ người bị cột bằng xích sắt, cho tới khi ứng nghiệm lời tiên đoán của người, lời của Chúa đã biện minh cho người.\n3. Vua đã sai cởi trói cho người, Chúa của chư dân cũng đã giải phóng người. Vua đã tôn người làm chủ của mình, và làm chúa trên toàn diện lãnh thổ.",
+    "gospelAcclamation": "Ga 3:16",
+    "gospelAcclamationText": "Thiên Chúa yêu thế gian đến nỗi đã ban Con Một, để ai tin vào Con của Người thì được sống muôn đời.",
+    "gospel": "Mt 21, 33-43. 45-46"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-432",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-432",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/03-06.json"
+}

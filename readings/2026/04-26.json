@@ -1,0 +1,19 @@
+{
+  "date": "2026-04-26",
+  "monthDay": "4/26",
+  "season": "Easter",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Cv 2, 14a. 36-41",
+    "psalm": "Tv 22, 1-3a. 3b-4. 5. 6",
+    "psalmRefrain": "Chúa chăn nuôi tôi, tôi chẳng thiếu thốn chi (c. 1).",
+    "psalmText": "Đáp: Chúa chăn nuôi tôi, tôi chẳng thiếu thốn chi (c. 1).\n1. Chúa chăn nuôi tôi, tôi chẳng thiếu thốn chi; trên đồng cỏ xanh rì, Người thả tôi nằm nghỉ. Tới nguồn nước, chỗ nghỉ ngơi, Người hướng dẫn tôi; tâm hồn tôi, Người lo bồi dưỡng.\n2. Người dẫn tôi qua những con đường đoan chính, sở dĩ vì uy danh Người. (Lạy Chúa), dù bước đi trong thung lũng tối, con không lo mắc nạn, vì Chúa ở cùng con. Cây roi và cái gậy của Ngài, đó là điều an ủi lòng con.\n3. Chúa dọn ra cho con mâm cỗ ngay trước mặt những kẻ đối phương; đầu con thì Chúa xức dầu thơm, chén rượu con đầy tràn chan chứa.\n4. Lòng nhân từ và ân sủng Chúa theo tôi hết mọi ngày trong đời sống; và trong nhà Chúa, tôi sẽ định cư cho tới thời gian rất ư lâu dài.",
+    "secondReading": "1 Pr 2, 20b-25",
+    "gospelAcclamation": "Ga 10, 14",
+    "gospelAcclamationText": "Alleluia, alleluia! - Chúa phán:\"Ta là mục tử tốt lành, Ta biết các chiên Ta, và các chiên Ta biết Ta\". - Alleluia.",
+    "gospel": "Ga 10, 1-10"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-483",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-483",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/04-26.json"
+}

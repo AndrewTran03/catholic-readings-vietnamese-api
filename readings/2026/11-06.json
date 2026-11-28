@@ -1,0 +1,18 @@
+{
+  "date": "2026-11-06",
+  "monthDay": "11/6",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Pl 3, 17 - 4, 1",
+    "psalm": "Tv 121, 1-2. 3-4a. 4b-5",
+    "psalmRefrain": "Tôi vui mừng khi người ta nói với tôi:\"Chúng ta sẽ tiến vào nhà Chúa\"(c. 1).",
+    "psalmText": "Đáp: Tôi vui mừng khi người ta nói với tôi:\"Chúng ta sẽ tiến vào nhà Chúa\"(c. 1).\n1. Tôi vui mừng khi người ta nói với tôi:\"Chúng ta sẽ tiến vào nhà Chúa\". Hỡi Giêrusalem, chân chúng tôi đang đứng nơi cửa thành rồi.\n2. Giêrusalem được kiến thiết như thành trì, được cấu tạo kiên cố trong toàn thể. Nơi đây các bộ lạc, các bộ lạc của Chúa tiến lên.\n3. Theo luật pháp của Israel, để ngợi khen danh Chúa. Tại đây đã đặt ngai toà thẩm phán, ngai toà của nhà Đavit.",
+    "gospelAcclamation": "1 Ga 2, 5",
+    "gospelAcclamationText": "Alleluia. Alleluia. Ai giữ lời Đức Kitô dạy, thì nơi kẻ ấy, tình yêu Thiên Chúa đã thực sự nên hoàn hảo. Alleluia.",
+    "gospel": "Lc 16, 1-8"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-677",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-677",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/11-06.json"
+}

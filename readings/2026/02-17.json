@@ -1,0 +1,18 @@
+{
+  "date": "2026-02-17",
+  "monthDay": "2/17",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Gc 1, 12-18",
+    "psalm": "Tv 93, 12-13a. 14-15. 18-19",
+    "psalmRefrain": "Lạy Chúa, phúc thay người được Ngài dạy bảo (c. 12a).",
+    "psalmText": "Đáp: Lạy Chúa, phúc thay người được Ngài dạy bảo (c. 12a).\n1. Lạy Chúa, phúc thay người được Ngài dạy bảo, và giáo hoá theo luật pháp của Ngài, hầu cho họ được thảnh thơi trong những ngày gian khổ.\n2. Vì Chúa sẽ không loại trừ dân tộc, và không bỏ rơi gia nghiệp của Ngài. Nhưng sự xét xử sẽ trở lại đường công chính, và mọi người lòng ngay sẽ thuận tình theo.\n3. Đang lúc con nghĩ rằng chân con xiêu té, thì, lạy Chúa, ân sủng Ngài nâng đỡ thân con. Khi lòng con vướng thêm nhiều điều lo lắng, thì ơn Chúa ủi an làm vui sướng hồn con.",
+    "gospelAcclamation": "Ga 14:23",
+    "gospelAcclamationText": "Alleluia, alleluia! – Chúa nói: Ai yêu mến Thầy, thì sẽ giữ lời Thầy. Cha Thầy sẽ yêu mến người ấy. Cha Thầy và Thầy sẽ đến với người ấy. – Alleluia",
+    "gospel": "Mc 8, 14-21"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-415",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-415",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/02-17.json"
+}

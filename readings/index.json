@@ -1,0 +1,39 @@
+{
+  "primarySource": "https://ktcgkpv.org/readings/mass-reading",
+  "backupSource": "https://thanhlinh.net/",
+  "apiBaseUrl": "https://andrewtran03.github.io/catholic-readings-vietnamese-api",
+  "bookMappingsEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/mappings/bible_books.json",
+  "maxKnownThanhlinhSlug": 805,
+  "years": {
+    "2026": {
+      "count": 365,
+      "expectedDays": 365,
+      "missingCount": 0,
+      "complete": true,
+      "firstDate": "2026-01-01",
+      "lastDate": "2026-12-31",
+      "sources": {
+        "ktcgkpv": 38,
+        "thanhlinh": 327
+      },
+      "minThanhlinhSlug": 368,
+      "maxThanhlinhSlug": 732,
+      "gapDates": []
+    },
+    "2027": {
+      "count": 72,
+      "expectedDays": 365,
+      "missingCount": 293,
+      "complete": false,
+      "firstDate": "2027-01-01",
+      "lastDate": "2027-03-13",
+      "sources": {
+        "ktcgkpv": 12,
+        "thanhlinh": 60
+      },
+      "minThanhlinhSlug": 733,
+      "maxThanhlinhSlug": 805,
+      "gapDates": []
+    }
+  }
+}

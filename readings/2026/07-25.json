@@ -1,0 +1,18 @@
+{
+  "date": "2026-07-25",
+  "monthDay": "7/25",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "2 Cr 4, 7-15",
+    "psalm": "Tv 125, 1-2ab. 2cd-3. 4-5. 6",
+    "psalmRefrain": "Ai gieo trong lệ sầu, sẽ gặt trong hân hoan (c. 5).",
+    "psalmText": "Đáp: Ai gieo trong lệ sầu, sẽ gặt trong hân hoan (c. 5).\n1. Khi Chúa đem những người Sion bị bắt trở về, chúng tôi dường như người đang mơ; bấy giờ miệng chúng tôi vui cười, lưỡi chúng tôi thốt lên những tiếng hân hoan.\n2. Bấy giờ dân thiên hạ nói với nhau rằng:\"Chúa đã đối xử với họ cách đại lượng\". Chúa đã đối xử đại lượng với chúng tôi, nên chúng tôi mừng rỡ hân hoan.\n3. Lạy Chúa, xin hãy đổi số phận chúng con, như những dòng suối ở miền nam. Ai gieo trong lệ sầu, sẽ gặt trong hân hoan.\n4. Thiên hạ vừa đi vừa khóc, tay mang thóc đi gieo; họ trở về trong hân hoan, vai mang những bó lúa.",
+    "gospelAcclamation": "Ga 15, 16",
+    "gospelAcclamationText": "Alleluia, alleluia! - Chúa phán:\"Thầy đã chọn các con ra khỏi thế gian, để các con đi và mang lại hoa trái, và để hoa trái các con tồn tại\". - Alleluia.",
+    "gospel": "Mt 20, 20-28"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-573",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-573",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/07-25.json"
+}

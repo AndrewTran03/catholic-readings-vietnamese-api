@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-04",
+  "monthDay": "12/4",
+  "season": "Advent",
+  "source": "ktcgkpv",
+  "readings": {
+    "firstReading": "Is 29,17-24",
+    "psalm": "Tv 26,1.4.13-14 (Đ. c.1a)",
+    "psalmRefrain": "Chúa là nguồn ánh sáng và ơn cứu độ của tôi.",
+    "psalmText": "Đáp: Chúa là nguồn ánh sáng và ơn cứu độ của tôi.\n1. Chúa là nguồn ánh sáng và ơn cứu độ của tôi, tôi còn sợ người nào? Chúa là thành luỹ bảo vệ đời tôi, tôi khiếp gì ai nữa?\n2. Một điều tôi kiếm tôi xin, là luôn được ở trong đền Chúa tôi mọi ngày trong suốt cuộc đời, để chiêm ngưỡng Chúa tuyệt vời cao sang, ngắm xem thánh điện huy hoàng.\n3. Tôi vững vàng tin tưởng sẽ được thấy ân lộc Chúa ban trong cõi đất dành cho kẻ sống. Hãy cậy trông vào Chúa, mạnh bạo lên, can đảm lên nào! Hãy cậy trông vào Chúa.",
+    "gospelAcclamationText": "Ha-lê-lui-a. Ha-lê-lui-a. Kìa Chúa chúng ta ngự đến uy quyền, sẽ chiếu toả ánh quang cho tôi tớ Người rạng ngời đôi mắt. Ha-lê-lui-a.",
+    "gospel": "Mt 9,27-31"
+  },
+  "sourceLink": "https://ktcgkpv.org/readings/mass-reading",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-705",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/12-04.json"
+}

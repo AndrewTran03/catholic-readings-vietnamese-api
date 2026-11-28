@@ -1,0 +1,18 @@
+{
+  "date": "2026-08-13",
+  "monthDay": "8/13",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Ed 12, 1-12",
+    "psalm": "Tv 77, 56-57. 58-59. 61-62",
+    "psalmRefrain": "Các ngươi đừng quên lãng những kỳ công của Chúa (c. 7c).",
+    "psalmText": "Đáp: Các ngươi đừng quên lãng những kỳ công của Chúa (c. 7c).\n1. Họ đã thử thách và phản nghịch Thiên Chúa Tối Cao, và họ không tuân giữ các huấn lệnh của Người. Họ lùi bước và bội tín cũng như tổ tiên họ, họ lầm lạc như cánh cung trật đường giây.\n2. Họ chọc giận Người vì những nơi\"thờ tự\"trên cao, họ khiêu khích lòng ghen Người vì bao thần tượng. Thiên Chúa nghe biết và bừng cơn thịnh nộ, Người đã từ bỏ Israel một cách đắng cay.\n3. Người trao nạp sức mạnh mình cho thiên hạ bắt bớ, và vinh quang mình trong tay kẻ nghịch thù. Người bỏ mặc dân tộc Người cho cảnh gươm đao, và Người đã xung giận phần gia nghiệp của Người.",
+    "gospelAcclamation": "Tv 119:135",
+    "gospelAcclamationText": "Alleluia, alleluia! - Xin tỏa ánh tôn nhan rạng ngời trên tôi tớ Chúa, thánh chỉ Ngài, xin dạy bề tôi. - Alleluia.",
+    "gospel": "Mt 18, 21 - 19, 1"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-592",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-592",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/08-13.json"
+}

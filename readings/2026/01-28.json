@@ -1,0 +1,17 @@
+{
+  "date": "2026-01-28",
+  "monthDay": "1/28",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "2 Sm 7, 4-17",
+    "psalm": "Tv 88, 4-5. 27-28. 29-30",
+    "psalmRefrain": "Đời đời Ta sẽ dành cho người lòng sủng ái (c. 29).",
+    "psalmText": "Đáp: Đời đời Ta sẽ dành cho người lòng sủng ái (c. 29).\n1. Ta đã ký minh ước cùng người Ta tuyển lựa. Ta đã thề cùng Đavít là tôi tớ của Ta rằng:\"Cho tới muôn đời Ta bảo tồn miêu duệ của ngươi, và Ta thiết lập ngai báu ngươi qua muôn thế hệ\".\n2. Chính người sẽ thưa cùng Ta:\"Chúa là Cha con, là Thiên Chúa và Đá Tảng cứu độ của con\". Và Ta sẽ đặt người làm trưởng tử, cao sang hơn các vua chúa ở trần gian.\n3. Đời đời Ta sẽ dành cho người lòng sủng ái, và lời ước Ta ký với người sẽ được mãi mãi duy trì. Ta sẽ gìn giữ miêu duệ người tới muôn đời, và ngai báu người như những ngày của cõi cao xanh. -",
+    "gospelAcclamationText": "Alleluia, Alleluia. Hạt giống là Lời Thiên Chúa, người gieo giống là Đức Kitô. Ai tuân giữ lời Người, sẽ muôn đời tồn tại. - Alleluia.",
+    "gospel": "Mc 4,1-20"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-393",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-393",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/01-28.json"
+}

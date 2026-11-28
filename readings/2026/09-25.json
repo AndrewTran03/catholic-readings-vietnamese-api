@@ -1,0 +1,18 @@
+{
+  "date": "2026-09-25",
+  "monthDay": "9/25",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Gv 3, 1-11",
+    "psalm": "Tv 143, 1a và 2abc. 3-4",
+    "psalmRefrain": "Ôi Đá Tảng của con, chúc tụng Chúa! (c. 1a)",
+    "psalmText": "Đáp: Ôi Đá Tảng của con, chúc tụng Chúa! (c. 1a)\n1. Ôi Đá Tảng của con, chúc tụng Chúa! Chúa là Tình Thương và là chiến lũy, là Đấng phù trợ và giải phóng con. Chúa là khiên thuẫn, là chỗ con nương náu.\n2. Lạy Chúa, nhân loại là chi mà Chúa chăm nom, con người là chi mà Chúa thương nghĩ tới? Con người ta như hơi gió thoảng, đời người ta như bóng thoáng qua.",
+    "gospelAcclamation": "Mc 10:45",
+    "gospelAcclamationText": "Alleluia. Alleluia. Con Người đến để phục vụ, và hiến mạng sống làm giá chuộc muôn người. Alleluia.",
+    "gospel": "Lc 9, 18-22"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-635",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-635",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/09-25.json"
+}

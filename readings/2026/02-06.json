@@ -1,0 +1,18 @@
+{
+  "date": "2026-02-06",
+  "monthDay": "2/6",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Hc 47, 2-13",
+    "psalm": "Tv 17, 31. 47 và 50. 51.",
+    "psalmRefrain": "Tán tụng Thiên Chúa là Đấng cứu độ tôi (c. 47b).",
+    "psalmText": "Đáp: Tán tụng Thiên Chúa là Đấng cứu độ tôi (c. 47b).\n1. Đường lối Thiên Chúa là đường thanh khiết, lời của Chúa được luyện trong lửa đỏ, chính Người là khiên thuẫn che kẻ nương nhờ Người.\n2. Chúa hằng sống, chúc tụng Đá Tảng của tôi, tán tụng Thiên Chúa là Đấng cứu độ tôi! – Bởi vậy, con sẽ ca tụng Ngài giữa chư dân, lạy Chúa, và con sẽ xướng ca khen ngợi danh Ngài.\n3. Ngài đã ban cho vương nhi Ngài đại thắng, đã tỏ lòng từ bi với Đấng được xức dầu của Ngài, với Đavít và miêu duệ ông cho tới muôn đời.",
+    "gospelAcclamation": "x. Lc 8:15",
+    "gospelAcclamationText": "Alleluia, alleluia! – Hạnh phúc thay người thành tâm thiện chí, hằng ấp ủ lời Chúa trong lòng, nhờ kiên nhẫn mà sinh hoa kết quả. – Alleluia.",
+    "gospel": "Mc 6, 14-29"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-404",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-404",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/02-06.json"
+}

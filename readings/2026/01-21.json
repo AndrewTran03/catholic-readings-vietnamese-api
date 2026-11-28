@@ -1,0 +1,18 @@
+{
+  "date": "2026-01-21",
+  "monthDay": "1/21",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "1 Sm 17, 32-33. 37. 40-51",
+    "psalm": "Tv 143, 1. 2. 9-10",
+    "psalmRefrain": "Ôi Đá Tảng của con, chúc tụng Chúa! (c. 1a)",
+    "psalmText": "Đáp: Ôi Đá Tảng của con, chúc tụng Chúa! (c. 1a)\n1. Ôi Đá Tảng của con, chúc tụng Chúa, là Đấng rèn luyện cho tay con biết đấu tranh, cho các ngón tay con thiện nghề chinh chiến.\n2. Chúa là Tình thương và là chiến luỹ, là Đấng phù trợ và giải phóng con. Chúa là khiên thuẫn, là chỗ con nương náu, Ngài bắt chư dân phải khuất phục con.\n3. Ôi Thiên Chúa, con sẽ hát mừng Ngài bài ca mới, với cây đàn mười dây, con sẽ ca mừng Ngài, vì Ngài đã ban cho các vua chiến thắng, đã giải phóng Đavít là tôi tớ của Ngài.",
+    "gospelAcclamation": "x. Mt 4:23",
+    "gospelAcclamationText": "Alleluia, alleluia! - Đức Giêsu rao giảng Tin Mừng Nước Trời, và chữa hết mọi kẻ bệnh hoạn tật nguyền trong dân. - Alleluia.",
+    "gospel": "Mc 3, 1-6"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-386",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-386",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/01-21.json"
+}

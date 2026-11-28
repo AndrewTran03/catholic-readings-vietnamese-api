@@ -1,0 +1,18 @@
+{
+  "date": "2027-01-19",
+  "monthDay": "1/19",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Hr 6, 10-20",
+    "psalm": "Tv 110, 1-2. 4-5. 9 và 10c",
+    "psalmRefrain": "Cho tới muôn đời Chúa vẫn nhớ lời minh ước (c. 5b).",
+    "psalmText": "Đáp: Cho tới muôn đời Chúa vẫn nhớ lời minh ước (c. 5b).\n1. Tôi sẽ ca tụng Chúa hết lòng, trong nhóm hiền nhân và trong Công hội. Vĩ đại thay công cuộc của Chúa tôi, thực đáng cho những người mến yêu quan tâm học hỏi.\n2. Chúa đã làm những điều lạ lùng đáng nhớ, Người thật là Đấng nhân hậu từ bi. Chúa đã ban lương thực cho những ai tôn sợ Người, cho tới muôn đời Người vẫn nhớ lời minh ước.\n3. Chúa đã gởi tặng ơn giải phóng cho dân Người, đã thiết lập lời minh ước tới muôn đời, danh Người thực là thánh thiện và khả uý. Lời khen ngợi Chúa còn tồn tại đến muôn đời.",
+    "gospelAcclamation": "x. Ep 1,17-18",
+    "gospelAcclamationText": "Alleluia, alleluia! – Xin Thân Phụ Đức Giê-su Ki-tô, CHÚA chúng ta, soi trí mở lòng cho chúng ta thấy rõ, đâu là niềm hy vọng, mà ơn Người kêu gọi đem lại cho chúng ta. – Alleluia.",
+    "gospel": "Mc 2, 23-28"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-752",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-752",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2027/01-19.json"
+}

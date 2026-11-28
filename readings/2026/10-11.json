@@ -1,0 +1,19 @@
+{
+  "date": "2026-10-11",
+  "monthDay": "10/11",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Is 25, 6-10a",
+    "psalm": "Tv 22, 1-3a. 3b-4. 5. 6",
+    "psalmRefrain": "Trong nhà Chúa, tôi sẽ định cư cho tới thời gian rất ư lâu dài (c. 6cd).",
+    "psalmText": "Đáp: Trong nhà Chúa, tôi sẽ định cư cho tới thời gian rất ư lâu dài (c. 6cd).\n1. Chúa chăn dắt tôi, tôi chẳng thiếu thốn chi; trên đồng cỏ xanh rì, Người thả tôi nằm nghỉ. Tới nguồn nước, chỗ nghỉ ngơi, Người hướng dẫn tôi; tâm hồn tôi, Người lo bồi dưỡng.\n2. Người dẫn tôi qua những con đường đoan chính, sở dĩ vì uy danh Người. - (Lạy Chúa,) dù bước đi trong thung lũng tối, con không lo mắc nạn, vì Chúa ở cùng con. Cây roi và cái gậy của Người, đó là điều an ủi lòng con.\n3. Chúa dọn ra cho con mâm cỗ, ngay trước mặt những kẻ đối phương; đầu con thì Chúa xức dầu thơm, chén rượu con đầy tràn chan chứa.\n4. Lòng nhân từ và ân sủng Chúa theo con hết mọi ngày trong đời sống; và trong nhà Chúa, con sẽ định cư cho tới thời gian rất ư lâu dài.",
+    "secondReading": "Pl 4, 12-14. 19-20",
+    "gospelAcclamation": "x. Ep 1:17-18",
+    "gospelAcclamationText": "Alleluia. Alleluia. Xin Thân Phụ Đức Giêsu Kitô, Chúa chúng ta, soi trí mở lòng cho chúng ta thấy rõ, đâu là niềm hy vọng, mà ơn Người kêu gọi đem lại cho chúng ta. Alleluia..",
+    "gospel": "Mt 22, 1-10 {hoặc 1-14}"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-651",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-651",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/10-11.json"
+}

@@ -1,0 +1,18 @@
+{
+  "date": "2027-01-29",
+  "monthDay": "1/29",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Hr 10, 32-39",
+    "psalm": "Tv 36, 3-4. 5-6. 23-24. 39-40",
+    "psalmRefrain": "Người hiền được Chúa ban ơn cứu độ (c. 39a).",
+    "psalmText": "Đáp: Người hiền được Chúa ban ơn cứu độ (c. 39a).\n1. Hãy trông cậy Chúa và hãy làm lành, để được cư ngụ trong đất nước, thọ hưởng an ninh. Hãy hân hoan tin tưởng vào Chúa, Người sẽ ban cho sự lòng bạn thỉnh cầu.\n2. Bạn hãy phó thác đường lối mình cho Chúa, hãy trông cậy vào Người và để chính Người hành động, Người sẽ làm cho chính nghĩa bạn sáng như bình minh, và quyền lợi bạn tỏ như giờ ngọ.\n3. Nhờ ơn Chúa mà hiền nhân vững bước, và Người yểm hộ đường lối họ đi. Dầu có ngã, họ sẽ không nằm gục, vì Chúa sẽ nâng đỡ tay họ.\n4. Người hiền được Chúa ban ơn cứu độ, trong cơn khốn khó, Người là chỗ họ dung thân. Chúa bang trợ và giải thoát họ, Người giải thoát và cứu họ khỏi lũ ác nhân, vì họ đã nương tựa vào Người.",
+    "gospelAcclamation": "x. Mt 11,25",
+    "gospelAcclamationText": "Alleluia, alleluia! –Lạy Cha là CHÚA Tể trời đất, con xin ngợi khen Cha, vì Cha đã mặc khải mầu nhiệm Nước Trời cho những người bé mọn. – Alleluia.",
+    "gospel": "Mc 4, 26-34"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-762",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-762",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2027/01-29.json"
+}

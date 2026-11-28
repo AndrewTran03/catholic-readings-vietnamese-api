@@ -1,0 +1,17 @@
+{
+  "date": "2026-10-28",
+  "monthDay": "10/28",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Ep 2, 19-22",
+    "psalm": "Tv 18, 2-3. 4-5",
+    "psalmRefrain": "Tiếng chúng đã vang cùng trái đất (c. 5a).",
+    "psalmText": "Đáp: Tiếng chúng đã vang cùng trái đất (c. 5a).\n1. Trời xanh tường thuật vinh quang Thiên Chúa, thanh không kể ra sự nghiệp của Người. Ngày này nhắc nhủ cho ngày khác, đêm này truyện tụng cho đêm kia.\n2. Đây không phải lời cũng không phải tiếng, mà âm thanh chúng không thể lọt tai. Nhưng tiếng chúng đã vang cùng trái đất, và lời chúng truyền ra khắp cõi địa cầu.",
+    "gospelAcclamationText": "Alleluia, alleluia! - Chúng con ca ngợi Chúa là Thiên Chúa; chúng con tuyên xưng Chúa là Chúa tể; lạy Chúa, ca đoàn vinh quang các tông đồ ca ngợi Chúa. - Alleluia.",
+    "gospel": "Lc 6, 12-19"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-668",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-668",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/10-28.json"
+}

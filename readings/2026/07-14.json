@@ -1,0 +1,18 @@
+{
+  "date": "2026-07-14",
+  "monthDay": "7/14",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Is 7, 1-9",
+    "psalm": "Tv 47, 2-3a. 3b-4. 5-6. 7-8",
+    "psalmRefrain": "Thiên Chúa kiên thủ thành trì của Người tới muôn đời (c. 9d).",
+    "psalmText": "Đáp: Thiên Chúa kiên thủ thành trì của Người tới muôn đời (c. 9d).\n1. Chúa vĩ đại và rất đáng ngợi khen trong thành trì của Thiên Chúa chúng ta. Núi thánh của Người là ngọn đồi duyên dáng, là niềm hoan lạc của khắp cả địa cầu.\n2. Núi Sion là cùng kiệt phương Bắc, là thành trì của Đức Đại Đế. Thiên Chúa ngự trong thành quách của Người, tự chứng tỏ Người là an toàn chiến lũy.\n3. Bởi chưng, kìa các vua chúa đã họp nhau, họ đã nhất tề xung phong tác chiến. Nhưng thoạt nhìn thấy, họ đã ngẩn người ra, họ đã thất kinh và chạy trốn.\n4. Chính tại đây, họ đã khiếp run sợ hãi, đau đớn như người phụ nữ lúc lâm bồn, và lúc Chúa dùng ngọn gió Đông đánh cho những chiến thuyền Tác-xi tan vỡ.",
+    "gospelAcclamation": "Tv 95:8",
+    "gospelAcclamationText": "Alleluia, alleluia! - Ngày hôm nay, anh em chớ cứng lòng, nhưng hãy nghe tiếng Chúa. - Alleluia.",
+    "gospel": "Mt 11, 20-24"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-562",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-562",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/07-14.json"
+}

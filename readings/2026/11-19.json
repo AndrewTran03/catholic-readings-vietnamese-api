@@ -1,0 +1,18 @@
+{
+  "date": "2026-11-19",
+  "monthDay": "11/19",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Kh 5, 1-10",
+    "psalm": "Tv 149, 1-2. 3-4. 5-6a và 9b",
+    "psalmRefrain": "Ngài đã làm cho chúng tôi trở thành vương quốc và tư tế cho Thiên Chúa (Kh 5, 10).",
+    "psalmText": "Đáp: Ngài đã làm cho chúng tôi trở thành vương quốc và tư tế cho Thiên Chúa (Kh 5, 10).\n1. Hãy ca mừng Chúa một bài ca mới; hãy vang lên lời khen ngợi trong công hội các tín đồ. Israel hãy mừng vui vì Đấng tạo tác bản thân; con cái Sion hãy hân hoan vì vua của họ.\n2. Họ hãy hoà nhạc để ngợi khen Người; hãy hát mừng Người với cây đàn cầm, với trống con: bởi vì Chúa yêu thương dân Người, và ban cho kẻ khiêm nhường chiến thắng vẻ vang.\n3. Các tín đồ hãy mừng rỡ trong vinh quang, hãy hoan hỉ trong những nơi khu phố. Miệng họ hãy reo lên lời hoan hô Thiên Chúa. Đó là vinh quang cho mọi tín đồ của Chúa.",
+    "gospelAcclamation": "Tv 95:8",
+    "gospelAcclamationText": "Alleluia. Alleluia. Ngày hôm nay, anh em chớ cứng lòng, nhưng hãy nghe tiếng Chúa. Alleluia.",
+    "gospel": "Lc 19, 41-44"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-690",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-690",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/11-19.json"
+}

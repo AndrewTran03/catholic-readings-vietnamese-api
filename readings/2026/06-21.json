@@ -1,0 +1,19 @@
+{
+  "date": "2026-06-21",
+  "monthDay": "6/21",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Gr 20, 10-13",
+    "psalm": "Tv 68, 8-10. 14 và 17. 33-35",
+    "psalmRefrain": "Lạy Chúa, xin nhậm lời con theo lượng cả đức từ bi (c. 14c).",
+    "psalmText": "Đáp: Lạy Chúa, xin nhậm lời con theo lượng cả đức từ bi (c. 14c).\n1. Sở dĩ vì Chúa mà con chịu nhục, và thẹn thò làm nhơ nhuốc mặt con. Con bị những người anh em coi như khách lạ, bị những người cùng con một mẹ xem như kẻ ngoại lai. Sự nhiệt tâm lo việc nhà Chúa khiến con mòn mỏi, điều tủi nhục người ta nhục mạ Chúa đổ trên mình con.\n2. Nhưng, lạy Chúa, con dâng lời nguyện cầu lên Chúa, ôi Thiên Chúa, đây là lúc biểu lộ tình thương. Xin nhậm lời con theo lượng cả đức từ bi, theo ơn phù trợ trung thành của Chúa. Lạy Chúa, xin nhậm lời con vì lòng khoan nhân trắc ẩn, theo lượng cả đức từ bi xin nhìn đến tấm thân con.\n3. Các bạn khiêm cung, hãy nhìn coi và hoan hỉ, các bạn tìm kiếm Chúa, lòng các bạn hãy hồi sinh: vì Chúa nghe những người cơ khổ, và không chê bỏ con dân Người bị bắt cầm tù. Hãy ngợi khen Chúa, hỡi trời và đất, biển khơi và muôn vật sống động bên trong.",
+    "secondReading": "Rm 5, 12-15",
+    "gospelAcclamation": "Ga 15:26b, 27a",
+    "gospelAcclamationText": "Alleluia, alleluia! - Chúa nói: Thần Khí sự thật sẽ làm chứng về Thầy. Cả anh em nữa, anh em cũng làm chứng về Thầy. - Alleluia.",
+    "gospel": "Mt 10, 26-33"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-539",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-539",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/06-21.json"
+}

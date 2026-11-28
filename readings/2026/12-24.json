@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-24",
+  "monthDay": "12/24",
+  "season": "Advent",
+  "source": "ktcgkpv",
+  "readings": {
+    "firstReading": "2 Sm 7,1-5.8b-12.14a.16",
+    "psalm": "Tv 88,2-3.4-5.27 và 29 (Đ. x. c.2a)",
+    "psalmRefrain": "Lạy Chúa, tình thương Chúa, đời đời con ca tụng.",
+    "psalmText": "Đáp: Lạy Chúa, tình thương Chúa, đời đời con ca tụng.\n1. Tình thương Chúa, đời đời con ca tụng, qua muôn ngàn thế hệ miệng con rao giảng lòng thành tín của Ngài. Vâng con nói: “Tình thương ấy được xây dựng tới thiên thu, lòng thành tín Chúa được thiết lập trên trời.”\n2. Xưa Chúa phán: “Ta đã giao ước với người Ta tuyển chọn, đã thề cùng Đa-vít, nghĩa bộc Ta, rằng: dòng dõi ngươi, Ta thiết lập cho đến ngàn đời, ngai vàng ngươi, Ta xây dựng qua muôn thế hệ.”\n3. Người sẽ thưa với Ta: “Ngài chính là Thân Phụ, là Thiên Chúa con thờ, là núi đá cho con được cứu độ!” Ta sẽ yêu thương Người đến muôn thuở và thành tín giữ giao ước với Người.",
+    "gospelAcclamationText": "Ha-lê-lui-a. Ha-lê-lui-a. Lạy Đức Ki-tô là vầng đông xuất hiện, là hào quang toả ánh sáng muôn đời, là mặt trời chiếu tỏ đường công chính, xin Ngài thương ngự đến soi sáng những ai ngồi nơi tăm tối và trong bóng tử thần. Ha-lê-lui-a.",
+    "gospel": "Lc 1,67-79"
+  },
+  "sourceLink": "https://ktcgkpv.org/readings/mass-reading",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-725",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/12-24.json",
+  "additionalMasses": [
+    {
+      "name": "LỄ GIÁNG SINH - Thánh lễ Vọng",
+      "readings": {
+        "firstReading": "Is 62,1-5",
+        "psalm": "Tv 88,4-5.16-17.27 và 29 (Đ. x. c.2a)",
+        "psalmRefrain": "Lạy Chúa, tình thương Chúa, đời đời con ca tụng.",
+        "psalmText": "Đáp: Lạy Chúa, tình thương Chúa, đời đời con ca tụng.\n1. Xưa Chúa phán: “Ta đã giao ước với người Ta tuyển chọn, đã thề cùng Đa-vít, nghĩa bộc Ta, rằng: dòng dõi ngươi, Ta thiết lập cho đến ngàn đời, ngai vàng ngươi, Ta xây dựng qua muôn thế hệ.”\n2. Hạnh phúc thay dân nào biết ca ngợi tung hô; nhờ Thánh Nhan soi tỏ, họ tiến lên, lạy Chúa. Nhờ được nghe danh Ngài, họ suốt ngày hớn hở; bởi vì Ngài công chính, nên họ được hiên ngang.\n3. Người sẽ thưa với Ta: “Ngài chính là Thân Phụ, là Thiên Chúa con thờ, là núi đá cho con được cứu độ!” Ta sẽ yêu thương Người đến muôn thuở và thành tín giữ giao ước với Người.",
+        "secondReading": "Cv 13,16-17.22-25",
+        "gospelAcclamationText": "Ha-lê-lui-a. Ha-lê-lui-a. Ngày mai Vị Cứu Tinh sẽ xoá tội đời, và sẽ lên ngôi lãnh đạo chúng ta. Ha-lê-lui-a.",
+        "gospel": "Mt 1,1-25"
+      }
+    },
+    {
+      "name": "LỄ GIÁNG SINH - Thánh lễ Ban Đêm",
+      "readings": {
+        "firstReading": "Is 9,1-6",
+        "psalm": "Tv 95,1-2a.2b-3.11-12a.12b-13 (Đ. Lc 2,11)",
+        "psalmRefrain": "Hôm nay, Đấng Cứu Độ đã sinh ra cho chúng ta; Người là Đấng Ki-tô, là Đức Chúa.",
+        "psalmText": "Đáp: Hôm nay, Đấng Cứu Độ đã sinh ra cho chúng ta; Người là Đấng Ki-tô, là Đức Chúa.\n1. Hát lên mừng Chúa một bài ca mới, hát lên mừng Chúa, hỡi toàn thể địa cầu! Hát lên mừng Chúa, chúc tụng Thánh Danh!\n2. Ngày qua ngày, hãy loan báo ơn Người cứu độ, kể cho muôn dân biết Người thật là vinh hiển, cho mọi nước hay những kỳ công của Người.\n3. Trời vui lên, đất hãy nhảy mừng, biển gầm vang cùng muôn hải vật, ruộng đồng cùng hoa trái, nào hoan hỷ.\n4. Hỡi cây cối rừng xanh, hãy reo mừng trước tôn nhan Chúa, vì Người ngự đến, Người ngự đến xét xử trần gian. Người xét xử địa cầu theo đường công chính, xét xử muôn dân theo chân lý của Người.",
+        "secondReading": "Tt 2,11-14",
+        "gospelAcclamation": "Lc 2,10-11",
+        "gospelAcclamationText": "Ha-lê-lui-a. Ha-lê-lui-a. Này tôi báo cho anh em một tin mừng trọng đại: Hôm nay, Đấng Cứu Độ đã sinh ra cho chúng ta. Người là Đấng Ki-tô, là Đức Chúa. Ha-lê-lui-a.",
+        "gospel": "Lc 2,1-14"
+      }
+    }
+  ]
+}

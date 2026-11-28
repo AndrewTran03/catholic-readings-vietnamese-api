@@ -1,0 +1,18 @@
+{
+  "date": "2026-05-20",
+  "monthDay": "5/20",
+  "season": "Easter",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Cv 20, 28-38",
+    "psalm": "Tv 67, 29-30. 33-35a. 35b-36c",
+    "psalmRefrain": "Chư quốc trần ai, hãy ca khen Thiên Chúa (c. 33a).",
+    "psalmText": "Đáp: Chư quốc trần ai, hãy ca khen Thiên Chúa (c. 33a).\n1. Ôi Thiên Chúa, xin tỏ ra quyền năng của Chúa. Ôi Thiên Chúa, xin củng cố sự việc Chúa đã làm cho chúng con! Vì thánh đài của Chúa ở Giêrusalem, các vua sẽ tiến dâng Ngài lễ vật.\n2. Chư quốc trần ai, hãy ca khen Thiên Chúa, hãy xướng lên bài ca mừng Chúa, mừng Đấng ngự giá qua cõi trời, cõi trời ngàn thu! Kìa Ngài lên tiếng, tiếng nói quyền năng:\"Các ngươi hãy nhìn biết quyền năng Thiên Chúa\".\n3. Oai nghiêm Ngài chiếu giãi trên Israel, và quyền năng Ngài trên cõi nước mây. Từ thánh điện của Ngài, Thiên Chúa đáng tôn sợ. Thiên Chúa của Israel, chính Ngài ban cho dân Ngài được quyền năng và mãnh lực.",
+    "gospelAcclamation": "Ga 17:17b, 17a",
+    "gospelAcclamationText": "Alleluia, alleluia! - Lạy Chúa, Lời Chúa là chân lý. Xin hãy thánh hiến chúng con trong sự thật. - Alleluia.",
+    "gospel": "Ga 17, 11b-19"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-507",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-507",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/05-20.json"
+}

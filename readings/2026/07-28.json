@@ -1,0 +1,17 @@
+{
+  "date": "2026-07-28",
+  "monthDay": "7/28",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Gr 14, 17-22",
+    "psalm": "Tv 78, 8. 9. 11 và 13",
+    "psalmRefrain": "Lạy Chúa, vì vinh quang danh Chúa, xin giải thoát chúng con (c. 9bc).",
+    "psalmText": "Đáp: Lạy Chúa, vì vinh quang danh Chúa, xin giải thoát chúng con (c. 9bc).\n1. Xin đừng nhớ lỗi tiền nhân để trị chúng con; xin kíp mở lòng từ bi đón nhận chúng con, vì chúng con lầm than quá đỗi!\n2. Ôi Thiên Chúa, Đấng cứu độ chúng con, xin phù trợ chúng con vì vinh quang danh Chúa; xin giải thoát và tha tội chúng con vì danh Ngài.\n3. Xin cho tiếng tù binh rên xiết vọng tới thiên nhan; xin ra tay thần lực giải thoát người mang án tử. Phần chúng con là thần dân Chúa, là đoàn chiên Chúa chăn nuôi, chúng con sẽ ca tụng Chúa tới muôn đời, đời nọ sang đời kia, chúng con loan truyền lời ngợi khen Chúa.",
+    "gospelAcclamationText": "Alleluia, alleluia! - Hạt giống là lời Thiên Chúa, người gieo giống là Đức Kitô. Ai tuân giữ lời Người, sẽ muôn đời tồn tại. - Alleluia.",
+    "gospel": "Mt 13, 36-43"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-576",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-576",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/07-28.json"
+}

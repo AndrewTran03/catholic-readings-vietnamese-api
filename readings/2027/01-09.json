@@ -1,0 +1,18 @@
+{
+  "date": "2027-01-09",
+  "monthDay": "1/9",
+  "season": "Christmas",
+  "source": "ktcgkpv",
+  "readings": {
+    "firstReading": "1 Ga 5,14-21",
+    "psalm": "Tv 149,1-2.3-4.5-6a và 9b (Đ. c.4a)",
+    "psalmRefrain": "Chúa mến chuộng dân Người.",
+    "psalmText": "Đáp: Chúa mến chuộng dân Người.\n1. Hát lên mừng Chúa một bài ca mới, ngợi khen Người trong cộng đoàn những kẻ hiếu trung! Hỡi Ít-ra-en, nào hoan hỷ, vì có Chúa là Đấng tạo thành ngươi. Con cái Xi-on, hãy nhảy mừng, vì được Chúa làm Vua hiển trị.\n2. Mừng Thánh Danh, nào dâng điệu vũ, nhịp trống hoạ đàn theo khúc hoan ca. Bởi vì Chúa mến chuộng dân Người, ban cho kẻ nghèo hèn được vẻ vang chiến thắng.\n3. Kẻ hiếu trung hãy vui mừng rạng rỡ, nào phủ phục mà cất tiếng reo hò, miệng vang lời tán dương Thiên Chúa. Đó là niềm vinh dự cho mọi kẻ trung hiếu với Người.",
+    "gospelAcclamation": "Mt 4,16",
+    "gospelAcclamationText": "Ha-lê-lui-a. Ha-lê-lui-a. Đoàn dân đang ngồi trong cảnh tối tăm, đã thấy một ánh sáng huy hoàng, những kẻ đang ngồi trong vùng bóng tối của tử thần, nay được ánh sáng bừng lên chiếu rọi. Ha-lê-lui-a.",
+    "gospel": "Ga 3,22-30"
+  },
+  "sourceLink": "https://ktcgkpv.org/readings/mass-reading",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-742",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2027/01-09.json"
+}

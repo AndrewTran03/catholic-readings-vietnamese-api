@@ -1,0 +1,19 @@
+{
+  "date": "2026-07-19",
+  "monthDay": "7/19",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Kn 12, 13. 16-19",
+    "psalm": "Tv 85, 5-6. 9-10. 15-16a",
+    "psalmRefrain": "Lạy Chúa, Chúa nhân hậu và khoan dung (c. 5a).",
+    "psalmText": "Đáp: Lạy Chúa, Chúa nhân hậu và khoan dung (c. 5a).\n1. Lạy Chúa, vì Chúa nhân hậu và khoan dung, giàu lượng từ bi với những ai kêu cầu Chúa. Lạy Chúa, xin nghe lời con khẩn nguyện, và quan tâm đến tiếng con van nài.\n2. Các dân tộc mà Chúa tạo thành, họ sẽ tới, lạy Chúa, họ sẽ thờ lạy Ngài, và họ sẽ ca tụng danh Ngài. Vì Ngài cao cả và làm những điều kỳ diệu; duy một mình Ngài là Thiên Chúa.\n3. Nhưng lạy Chúa, Ngài là Thiên Chúa từ bi, nhân hậu, chậm bất bình, rất mực khoan dung và thủ tín. Xin đoái nhìn đến con và xót thương con.",
+    "secondReading": "Rm 8, 26-27",
+    "gospelAcclamation": "Mt 11:25",
+    "gospelAcclamationText": "Alleluia, alleluia! - Lạy Cha là Chúa Tể trời đất, con xin ngợi khen Cha, vì Cha đã mặc khải mầu nhiệm Nước Trời cho những người bé mọn. - Alleluia.",
+    "gospel": "Mt 13, 24-30 {hoặc 24-43}"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-567",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-567",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/07-19.json"
+}

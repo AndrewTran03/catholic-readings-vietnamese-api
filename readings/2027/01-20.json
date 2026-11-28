@@ -1,0 +1,18 @@
+{
+  "date": "2027-01-20",
+  "monthDay": "1/20",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Hr 7, 1-3. 15-17",
+    "psalm": "Tv 109, 1. 2. 3. 4",
+    "psalmRefrain": "Con là Thượng tế tới muôn đời theo phẩm hàm Men-ki-xê-đê (c. 4bc).",
+    "psalmText": "Đáp: Con là Thượng tế tới muôn đời theo phẩm hàm Men-ki-xê-đê (c. 4bc).\n1. Thiên Chúa đã tuyên bố cùng Chúa tôi rằng: “Con hãy ngồi bên hữu Ta, cho tới khi Ta bắt quân thù làm bệ kê dưới chân Con”.\n2. Đức Thiên Chúa từ Si-on sẽ phô bày vương trượng quyền bính của Ngài, rằng: “Con hãy thống trị giữa quân thù”.\n3. Các thủ lãnh cùng hiện diện bên Con, ngày Con giáng sinh trong thánh thiện huy hoàng: “Trước rạng đông, tựa hồ sương sa, Ta đã sinh hạ ra Con”.\n4. Đức Thiên Chúa đã thề và không hối hận rằng: “Con là Thượng tế tới muôn đời theo phẩm hàm Men-ki-xê-đê.",
+    "gospelAcclamation": "x. Mt 4,23",
+    "gospelAcclamationText": "Alleluia, alleluia! – Đức Giê-su rao giảng Tin Mừng Nước Trời, và chữa hết mọi kẻ bệnh hoạn tật nguyền trong dân. – Alleluia.",
+    "gospel": "Mc 3, 1-6"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-753",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-753",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2027/01-20.json"
+}

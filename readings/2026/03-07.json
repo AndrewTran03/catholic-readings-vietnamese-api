@@ -1,0 +1,18 @@
+{
+  "date": "2026-03-07",
+  "monthDay": "3/7",
+  "season": "Lent",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Mk 7, 14-15. 18-20",
+    "psalm": "Tv 102, 1-2. 3-4. 9-10. 11-12",
+    "psalmRefrain": "Chúa là Đấng từ bi và hay thương xót",
+    "psalmText": "Đáp: Chúa là Đấng từ bi và hay thương xót\n1. Linh hồn tôi ơi, hãy chúc tụng Chúa, toàn thể con người tôi, hãy chúc tụng thánh danh Người. Linh hồn tôi ơi, hãy chúc tụng Chúa, và chớ khá quên mọi ân huệ của Người.\n2. Người đã tha thứ cho mọi điều sai lỗi, và chữa ngươi khỏi mọi tật nguyền. Người chuộc mạng ngươi khỏi chỗ vong thân; Người đội đầu ngươi bằng mão từ bi, ân sủng.\n3. Người không chấp tranh triệt để, cũng không đời đời giữ thế căm hờn. Người không xử với chúng tôi như chúng tôi đắc tội, và không trả đũa điều oan trái chúng tôi.\n4. Cũng như trời xanh cao vượt trên trái đất, lòng nhân Người còn siêu việt hơn thế trên kẻ kính sợ Người. Cũng như từ đông sang tây xa vời vợi, Người đã ném tội lỗi xa khỏi chúng tôi.",
+    "gospelAcclamation": "Lc 15:18",
+    "gospelAcclamationText": "Tôi sẽ trỗi dậy, trở về với Cha tôi và thưa Người rằng:\"Thưa Cha, con thật đắc tội với Trời và với Cha.\"",
+    "gospel": "Lc 15, 1-3. 11-32"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-433",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-433",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/03-07.json"
+}

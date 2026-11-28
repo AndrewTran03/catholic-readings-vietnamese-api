@@ -1,0 +1,19 @@
+{
+  "date": "2026-06-07",
+  "monthDay": "6/7",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Đnl 8, 2-3. 14b-16a",
+    "psalm": "Tv 147, 12-13. 14-15. 19-20.",
+    "psalmRefrain": "Giêrusalem hỡi, hãy ngợi khen Chúa",
+    "psalmText": "Đáp: Giêrusalem hỡi, hãy ngợi khen Chúa\n1. Giêrusalem hỡi, hãy ngợi khen Chúa. Hãy ngợi khen Thiên Chúa của ngươi, hỡi Sion! vì Người giữ chặt các then cửa ngươi, Người chúc phúc cho con cái ngươi trong thành nội.\n2. Người đã sai lời Người xuống cõi trần ai, và lời Người lanh chai chạy rảo. Người khiến tuyết rơi như thể lông cừu, Người gieo rắc sương đông như tro bụi trắng.\n3. Người đã loan truyền lời Người cho Giacóp, những thánh chỉ và huấn lệnh Người cho Israel. Người đã không làm cho dân tộc nào như thế, Người đã không công bố cho họ các huấn lệnh của Người.",
+    "secondReading": "1 Cr 10, 16-17",
+    "gospelAcclamation": "Ga 6, 51-52",
+    "gospelAcclamationText": "Alleluia, alleluia! – Chúa phán: “Ta là bánh hằng sống từ trời xuống; ai ăn bánh này, thì sẽ sống đời đời”. – Alleluia.",
+    "gospel": "Ga 6, 51-59"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-525",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-525",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/06-07.json"
+}

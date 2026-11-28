@@ -1,0 +1,1472 @@
+{
+  "version": "1.0",
+  "description": "Canonical 73-book Catholic Bible crosswalk across USCCB (NABRE), ktcgkpv.org (KT2011), and thanhlinh.net.",
+  "books": [
+    {
+      "code": "GEN",
+      "enumKey": "GENESIS",
+      "testament": "OT",
+      "usccb": {
+        "name": "Genesis",
+        "aliases": ["Genesis", "Gn", "Gen"],
+        "jsonFilename": "Genesis.json"
+      },
+      "ktcgkpv": {
+        "bookId": "2",
+        "name": "Sáng Thế",
+        "abbr": "St",
+        "jsonFilename": "SangThe.json"
+      },
+      "thanhlinh": {
+        "abbr": "St",
+        "aliases": ["St"]
+      }
+    },
+    {
+      "code": "EXO",
+      "enumKey": "EXODUS",
+      "testament": "OT",
+      "usccb": {
+        "name": "Exodus",
+        "aliases": ["Exodus", "Ex", "Exod"],
+        "jsonFilename": "Exodus.json"
+      },
+      "ktcgkpv": {
+        "bookId": "3",
+        "name": "Xuất Hành",
+        "abbr": "Xh",
+        "jsonFilename": "XuatHanh.json"
+      },
+      "thanhlinh": {
+        "abbr": "Xh",
+        "aliases": ["Xh"]
+      }
+    },
+    {
+      "code": "LEV",
+      "enumKey": "LEVITICUS",
+      "testament": "OT",
+      "usccb": {
+        "name": "Leviticus",
+        "aliases": ["Leviticus", "Lv", "Lev"],
+        "jsonFilename": "Leviticus.json"
+      },
+      "ktcgkpv": {
+        "bookId": "4",
+        "name": "Lê-vi",
+        "abbr": "Lv",
+        "jsonFilename": "Levi.json"
+      },
+      "thanhlinh": {
+        "abbr": "Lv",
+        "aliases": ["Lv"]
+      }
+    },
+    {
+      "code": "NUM",
+      "enumKey": "NUMBERS",
+      "testament": "OT",
+      "usccb": {
+        "name": "Numbers",
+        "aliases": ["Numbers", "Nm", "Num"],
+        "jsonFilename": "Numbers.json"
+      },
+      "ktcgkpv": {
+        "bookId": "5",
+        "name": "Dân Số",
+        "abbr": "Ds",
+        "jsonFilename": "DanSo.json"
+      },
+      "thanhlinh": {
+        "abbr": "Ds",
+        "aliases": ["Ds"]
+      }
+    },
+    {
+      "code": "DEU",
+      "enumKey": "DEUTERONOMY",
+      "testament": "OT",
+      "usccb": {
+        "name": "Deuteronomy",
+        "aliases": ["Deuteronomy", "Dt", "Deut"],
+        "jsonFilename": "Deuteronomy.json"
+      },
+      "ktcgkpv": {
+        "bookId": "6",
+        "name": "Đệ Nhị Luật",
+        "abbr": "Đnl",
+        "jsonFilename": "DeNhiLuat.json"
+      },
+      "thanhlinh": {
+        "abbr": "Đnl",
+        "aliases": ["Đnl", "Ðnl"]
+      }
+    },
+    {
+      "code": "JOS",
+      "enumKey": "JOSHUA",
+      "testament": "OT",
+      "usccb": {
+        "name": "Joshua",
+        "aliases": ["Joshua", "Jos", "Josh"],
+        "jsonFilename": "Joshua.json"
+      },
+      "ktcgkpv": {
+        "bookId": "8",
+        "name": "Giô-suê",
+        "abbr": "Gs",
+        "jsonFilename": "Giosue.json"
+      },
+      "thanhlinh": {
+        "abbr": "Gs",
+        "aliases": ["Gs"]
+      }
+    },
+    {
+      "code": "JDG",
+      "enumKey": "JUDGES",
+      "testament": "OT",
+      "usccb": {
+        "name": "Judges",
+        "aliases": ["Judges", "Jgs", "Judg"],
+        "jsonFilename": "Judges.json"
+      },
+      "ktcgkpv": {
+        "bookId": "9",
+        "name": "Thủ Lãnh",
+        "abbr": "Tl",
+        "jsonFilename": "ThuLanh.json"
+      },
+      "thanhlinh": {
+        "abbr": "Tl",
+        "aliases": ["Tl", "Judic"]
+      }
+    },
+    {
+      "code": "RUT",
+      "enumKey": "RUTH",
+      "testament": "OT",
+      "usccb": {
+        "name": "Ruth",
+        "aliases": ["Ruth", "Ru"],
+        "jsonFilename": "Ruth.json"
+      },
+      "ktcgkpv": {
+        "bookId": "10",
+        "name": "Rút",
+        "abbr": "R",
+        "jsonFilename": "Rut.json"
+      },
+      "thanhlinh": {
+        "abbr": "R",
+        "aliases": ["R", "Rt"]
+      }
+    },
+    {
+      "code": "1SA",
+      "enumKey": "FIRST_SAMUEL",
+      "testament": "OT",
+      "usccb": {
+        "name": "1 Samuel",
+        "aliases": ["1 Samuel", "1 Sm", "1 Sam"],
+        "jsonFilename": "1Samuel.json"
+      },
+      "ktcgkpv": {
+        "bookId": "11",
+        "name": "1 Sa-mu-en",
+        "abbr": "1 Sm",
+        "jsonFilename": "1Samuen.json"
+      },
+      "thanhlinh": {
+        "abbr": "1 Sm",
+        "aliases": ["1 Sm", "1Sm"]
+      }
+    },
+    {
+      "code": "2SA",
+      "enumKey": "SECOND_SAMUEL",
+      "testament": "OT",
+      "usccb": {
+        "name": "2 Samuel",
+        "aliases": ["2 Samuel", "2 Sm", "2 Sam"],
+        "jsonFilename": "2Samuel.json"
+      },
+      "ktcgkpv": {
+        "bookId": "12",
+        "name": "2 Sa-mu-en",
+        "abbr": "2 Sm",
+        "jsonFilename": "2Samuen.json"
+      },
+      "thanhlinh": {
+        "abbr": "2 Sm",
+        "aliases": ["2 Sm", "2Sm"]
+      }
+    },
+    {
+      "code": "1KI",
+      "enumKey": "FIRST_KINGS",
+      "testament": "OT",
+      "usccb": {
+        "name": "1 Kings",
+        "aliases": ["1 Kings", "1 Kgs"],
+        "jsonFilename": "1Kings.json"
+      },
+      "ktcgkpv": {
+        "bookId": "13",
+        "name": "1 Các Vua",
+        "abbr": "1 V",
+        "jsonFilename": "1CacVua.json"
+      },
+      "thanhlinh": {
+        "abbr": "1 V",
+        "aliases": ["1 V", "1V"]
+      }
+    },
+    {
+      "code": "2KI",
+      "enumKey": "SECOND_KINGS",
+      "testament": "OT",
+      "usccb": {
+        "name": "2 Kings",
+        "aliases": ["2 Kings", "2 Kgs"],
+        "jsonFilename": "2Kings.json"
+      },
+      "ktcgkpv": {
+        "bookId": "14",
+        "name": "2 Các Vua",
+        "abbr": "2 V",
+        "jsonFilename": "2CacVua.json"
+      },
+      "thanhlinh": {
+        "abbr": "2 V",
+        "aliases": ["2 V", "2V"]
+      }
+    },
+    {
+      "code": "1CH",
+      "enumKey": "FIRST_CHRONICLES",
+      "testament": "OT",
+      "usccb": {
+        "name": "1 Chronicles",
+        "aliases": ["1 Chronicles", "1 Chr"],
+        "jsonFilename": "1Chronicles.json"
+      },
+      "ktcgkpv": {
+        "bookId": "15",
+        "name": "1 Sử Biên Niên",
+        "abbr": "1 Sb",
+        "jsonFilename": "1SuBienNien.json"
+      },
+      "thanhlinh": {
+        "abbr": "1 Sb",
+        "aliases": ["1 Sb", "1Sb"]
+      }
+    },
+    {
+      "code": "2CH",
+      "enumKey": "SECOND_CHRONICLES",
+      "testament": "OT",
+      "usccb": {
+        "name": "2 Chronicles",
+        "aliases": ["2 Chronicles", "2 Chr"],
+        "jsonFilename": "2Chronicles.json"
+      },
+      "ktcgkpv": {
+        "bookId": "16",
+        "name": "2 Sử Biên Niên",
+        "abbr": "2 Sb",
+        "jsonFilename": "2SuBienNien.json"
+      },
+      "thanhlinh": {
+        "abbr": "2 Sb",
+        "aliases": ["2 Sb", "2Sb"]
+      }
+    },
+    {
+      "code": "EZR",
+      "enumKey": "EZRA",
+      "testament": "OT",
+      "usccb": {
+        "name": "Ezra",
+        "aliases": ["Ezra", "Ezr"],
+        "jsonFilename": "Ezra.json"
+      },
+      "ktcgkpv": {
+        "bookId": "17",
+        "name": "Ét-ra",
+        "abbr": "Er",
+        "jsonFilename": "Etra.json"
+      },
+      "thanhlinh": {
+        "abbr": "Er",
+        "aliases": ["Er"]
+      }
+    },
+    {
+      "code": "NEH",
+      "enumKey": "NEHEMIAH",
+      "testament": "OT",
+      "usccb": {
+        "name": "Nehemiah",
+        "aliases": ["Nehemiah", "Neh"],
+        "jsonFilename": "Nehemiah.json"
+      },
+      "ktcgkpv": {
+        "bookId": "18",
+        "name": "Nơ-khe-mi-a",
+        "abbr": "Nkm",
+        "jsonFilename": "Nokhemia.json"
+      },
+      "thanhlinh": {
+        "abbr": "Nkm",
+        "aliases": ["Nkm", "Nhm"]
+      }
+    },
+    {
+      "code": "TOB",
+      "enumKey": "TOBIT",
+      "testament": "OT",
+      "usccb": {
+        "name": "Tobit",
+        "aliases": ["Tobit", "Tb", "Tob"],
+        "jsonFilename": "Tobit.json"
+      },
+      "ktcgkpv": {
+        "bookId": "19",
+        "name": "Tô-bi-a",
+        "abbr": "Tb",
+        "jsonFilename": "Tobia.json"
+      },
+      "thanhlinh": {
+        "abbr": "Tb",
+        "aliases": ["Tb"]
+      }
+    },
+    {
+      "code": "JDT",
+      "enumKey": "JUDITH",
+      "testament": "OT",
+      "usccb": {
+        "name": "Judith",
+        "aliases": ["Judith", "Jdt"],
+        "jsonFilename": "Judith.json"
+      },
+      "ktcgkpv": {
+        "bookId": "20",
+        "name": "Giu-đi-tha",
+        "abbr": "Gđt",
+        "jsonFilename": "Giuditha.json"
+      },
+      "thanhlinh": {
+        "abbr": "Gđt",
+        "aliases": ["Gđt", "Gðt"]
+      }
+    },
+    {
+      "code": "EST",
+      "enumKey": "ESTHER",
+      "testament": "OT",
+      "usccb": {
+        "name": "Esther",
+        "aliases": ["Esther", "Est"],
+        "jsonFilename": "Esther.json"
+      },
+      "ktcgkpv": {
+        "bookId": "21",
+        "name": "Ét-te",
+        "abbr": "Et",
+        "jsonFilename": "Ette.json"
+      },
+      "thanhlinh": {
+        "abbr": "Est",
+        "aliases": ["Est", "Et"]
+      }
+    },
+    {
+      "code": "1MA",
+      "enumKey": "FIRST_MACCABEES",
+      "testament": "OT",
+      "usccb": {
+        "name": "1 Maccabees",
+        "aliases": ["1 Maccabees", "1 Mc", "1 Macc"],
+        "jsonFilename": "1Maccabees.json"
+      },
+      "ktcgkpv": {
+        "bookId": "22",
+        "name": "1 Ma-ca-bê",
+        "abbr": "1 Mcb",
+        "jsonFilename": "1Macabe.json"
+      },
+      "thanhlinh": {
+        "abbr": "1 Mcb",
+        "aliases": ["1 Mcb", "1Mcb"]
+      }
+    },
+    {
+      "code": "2MA",
+      "enumKey": "SECOND_MACCABEES",
+      "testament": "OT",
+      "usccb": {
+        "name": "2 Maccabees",
+        "aliases": ["2 Maccabees", "2 Mc", "2 Macc"],
+        "jsonFilename": "2Maccabees.json"
+      },
+      "ktcgkpv": {
+        "bookId": "23",
+        "name": "2 Ma-ca-bê",
+        "abbr": "2 Mcb",
+        "jsonFilename": "2Macabe.json"
+      },
+      "thanhlinh": {
+        "abbr": "2 Mcb",
+        "aliases": ["2 Mcb", "2Mcb"]
+      }
+    },
+    {
+      "code": "JOB",
+      "enumKey": "JOB",
+      "testament": "OT",
+      "usccb": {
+        "name": "Job",
+        "aliases": ["Job", "Jb"],
+        "jsonFilename": "Job.json"
+      },
+      "ktcgkpv": {
+        "bookId": "25",
+        "name": "Gióp",
+        "abbr": "G",
+        "jsonFilename": "Giop.json"
+      },
+      "thanhlinh": {
+        "abbr": "G",
+        "aliases": ["G"]
+      }
+    },
+    {
+      "code": "PSA",
+      "enumKey": "PSALMS",
+      "testament": "OT",
+      "numberingSystem": {
+        "usccb": "hebrew",
+        "ktcgkpv": "lxx",
+        "thanhlinh": "lxx",
+        "note": "USCCB (NABRE) uses Hebrew/Masoretic Psalm numbering (e.g. Psalm 67), whereas ktcgkpv.org and thanhlinh.net follow Septuagint/Vulgate (LXX) liturgical numbering (e.g. Tv 66)."
+      },
+      "usccb": {
+        "name": "Psalms",
+        "aliases": ["Psalms", "Psalm", "Ps"],
+        "jsonFilename": "Psalms.json"
+      },
+      "ktcgkpv": {
+        "bookId": "26",
+        "name": "Thánh Vịnh",
+        "abbr": "Tv",
+        "jsonFilename": "ThanhVinh.json"
+      },
+      "thanhlinh": {
+        "abbr": "Tv",
+        "aliases": ["Tv", "Ps"]
+      }
+    },
+    {
+      "code": "PRO",
+      "enumKey": "PROVERBS",
+      "testament": "OT",
+      "usccb": {
+        "name": "Proverbs",
+        "aliases": ["Proverbs", "Prv", "Prov"],
+        "jsonFilename": "Proverbs.json"
+      },
+      "ktcgkpv": {
+        "bookId": "27",
+        "name": "Châm Ngôn",
+        "abbr": "Cn",
+        "jsonFilename": "ChamNgon.json"
+      },
+      "thanhlinh": {
+        "abbr": "Cn",
+        "aliases": ["Cn"]
+      }
+    },
+    {
+      "code": "ECC",
+      "enumKey": "ECCLESIASTES",
+      "testament": "OT",
+      "usccb": {
+        "name": "Ecclesiastes",
+        "aliases": ["Ecclesiastes", "Eccl", "Qoheleth"],
+        "jsonFilename": "Ecclesiastes.json"
+      },
+      "ktcgkpv": {
+        "bookId": "28",
+        "name": "Giảng Viên",
+        "abbr": "Gv",
+        "jsonFilename": "GiangVien.json"
+      },
+      "thanhlinh": {
+        "abbr": "Gv",
+        "aliases": ["Gv"]
+      }
+    },
+    {
+      "code": "SNG",
+      "enumKey": "SONG_OF_SONGS",
+      "testament": "OT",
+      "usccb": {
+        "name": "Song of Songs",
+        "aliases": ["Song of Songs", "Song of Solomon", "Sg", "Song"],
+        "jsonFilename": "SongofSongs.json"
+      },
+      "ktcgkpv": {
+        "bookId": "29",
+        "name": "Diễm Ca",
+        "abbr": "Dc",
+        "jsonFilename": "DiemCa.json"
+      },
+      "thanhlinh": {
+        "abbr": "Dc",
+        "aliases": ["Dc"]
+      }
+    },
+    {
+      "code": "WIS",
+      "enumKey": "WISDOM",
+      "testament": "OT",
+      "usccb": {
+        "name": "Wisdom",
+        "aliases": ["Wisdom", "Wisdom of Solomon", "Wis"],
+        "jsonFilename": "Wisdom.json"
+      },
+      "ktcgkpv": {
+        "bookId": "30",
+        "name": "Khôn Ngoan",
+        "abbr": "Kn",
+        "jsonFilename": "KhonNgoan.json"
+      },
+      "thanhlinh": {
+        "abbr": "Kn",
+        "aliases": ["Kn"]
+      }
+    },
+    {
+      "code": "SIR",
+      "enumKey": "SIRACH",
+      "testament": "OT",
+      "usccb": {
+        "name": "Sirach",
+        "aliases": ["Sirach", "Ecclesiasticus", "Sir"],
+        "jsonFilename": "Sirach.json"
+      },
+      "ktcgkpv": {
+        "bookId": "31",
+        "name": "Huấn Ca",
+        "abbr": "Hc",
+        "jsonFilename": "HuanCa.json"
+      },
+      "thanhlinh": {
+        "abbr": "Hc",
+        "aliases": ["Hc"]
+      }
+    },
+    {
+      "code": "ISA",
+      "enumKey": "ISAIAH",
+      "testament": "OT",
+      "usccb": {
+        "name": "Isaiah",
+        "aliases": ["Isaiah", "Is", "Isa"],
+        "jsonFilename": "Isaiah.json"
+      },
+      "ktcgkpv": {
+        "bookId": "33",
+        "name": "I-sai-a",
+        "abbr": "Is",
+        "jsonFilename": "Isaia.json"
+      },
+      "thanhlinh": {
+        "abbr": "Is",
+        "aliases": ["Is"]
+      }
+    },
+    {
+      "code": "JER",
+      "enumKey": "JEREMIAH",
+      "testament": "OT",
+      "usccb": {
+        "name": "Jeremiah",
+        "aliases": ["Jeremiah", "Jer"],
+        "jsonFilename": "Jeremiah.json"
+      },
+      "ktcgkpv": {
+        "bookId": "34",
+        "name": "Giê-rê-mi-a",
+        "abbr": "Gr",
+        "jsonFilename": "Gieremia.json"
+      },
+      "thanhlinh": {
+        "abbr": "Gr",
+        "aliases": ["Gr"]
+      }
+    },
+    {
+      "code": "LAM",
+      "enumKey": "LAMENTATIONS",
+      "testament": "OT",
+      "usccb": {
+        "name": "Lamentations",
+        "aliases": ["Lamentations", "Lam"],
+        "jsonFilename": "Lamentations.json"
+      },
+      "ktcgkpv": {
+        "bookId": "35",
+        "name": "Ai Ca",
+        "abbr": "Ac",
+        "jsonFilename": "AiCa.json"
+      },
+      "thanhlinh": {
+        "abbr": "Ac",
+        "aliases": ["Ac"]
+      }
+    },
+    {
+      "code": "BAR",
+      "enumKey": "BARUCH",
+      "testament": "OT",
+      "usccb": {
+        "name": "Baruch",
+        "aliases": ["Baruch", "Bar"],
+        "jsonFilename": "Baruch.json"
+      },
+      "ktcgkpv": {
+        "bookId": "36",
+        "name": "Ba-rúc",
+        "abbr": "Br",
+        "jsonFilename": "Baruc.json"
+      },
+      "thanhlinh": {
+        "abbr": "Br",
+        "aliases": ["Br"]
+      }
+    },
+    {
+      "code": "EZK",
+      "enumKey": "EZEKIEL",
+      "testament": "OT",
+      "usccb": {
+        "name": "Ezekiel",
+        "aliases": ["Ezekiel", "Ez", "Ezek"],
+        "jsonFilename": "Ezekiel.json"
+      },
+      "ktcgkpv": {
+        "bookId": "37",
+        "name": "Ê-dê-ki-en",
+        "abbr": "Ed",
+        "jsonFilename": "Edekien.json"
+      },
+      "thanhlinh": {
+        "abbr": "Ed",
+        "aliases": ["Ed"]
+      }
+    },
+    {
+      "code": "DAN",
+      "enumKey": "DANIEL",
+      "testament": "OT",
+      "usccb": {
+        "name": "Daniel",
+        "aliases": ["Daniel", "Dn", "Dan"],
+        "jsonFilename": "Daniel.json"
+      },
+      "ktcgkpv": {
+        "bookId": "38",
+        "name": "Đa-ni-en",
+        "abbr": "Đn",
+        "jsonFilename": "Danien.json"
+      },
+      "thanhlinh": {
+        "abbr": "Đn",
+        "aliases": ["Đn", "Ðn"]
+      }
+    },
+    {
+      "code": "HOS",
+      "enumKey": "HOSEA",
+      "testament": "OT",
+      "usccb": {
+        "name": "Hosea",
+        "aliases": ["Hosea", "Hos"],
+        "jsonFilename": "Hosea.json"
+      },
+      "ktcgkpv": {
+        "bookId": "39",
+        "name": "Hô-sê",
+        "abbr": "Hs",
+        "jsonFilename": "Hose.json"
+      },
+      "thanhlinh": {
+        "abbr": "Hs",
+        "aliases": ["Hs"]
+      }
+    },
+    {
+      "code": "JOL",
+      "enumKey": "JOEL",
+      "testament": "OT",
+      "usccb": {
+        "name": "Joel",
+        "aliases": ["Joel", "Jl"],
+        "jsonFilename": "Joel.json"
+      },
+      "ktcgkpv": {
+        "bookId": "40",
+        "name": "Giô-en",
+        "abbr": "Ge",
+        "jsonFilename": "Gioen.json"
+      },
+      "thanhlinh": {
+        "abbr": "Ge",
+        "aliases": ["Ge"]
+      }
+    },
+    {
+      "code": "AMO",
+      "enumKey": "AMOS",
+      "testament": "OT",
+      "usccb": {
+        "name": "Amos",
+        "aliases": ["Amos", "Am"],
+        "jsonFilename": "Amos.json"
+      },
+      "ktcgkpv": {
+        "bookId": "41",
+        "name": "A-mốt",
+        "abbr": "Am",
+        "jsonFilename": "Amot.json"
+      },
+      "thanhlinh": {
+        "abbr": "Am",
+        "aliases": ["Am"]
+      }
+    },
+    {
+      "code": "OBA",
+      "enumKey": "OBADIAH",
+      "testament": "OT",
+      "usccb": {
+        "name": "Obadiah",
+        "aliases": ["Obadiah", "Ob"],
+        "jsonFilename": "Obadiah.json"
+      },
+      "ktcgkpv": {
+        "bookId": "42",
+        "name": "Ô-va-đi-a",
+        "abbr": "Ôv",
+        "jsonFilename": "Ovadia.json"
+      },
+      "thanhlinh": {
+        "abbr": "Ôv",
+        "aliases": ["Ôv", "Ov"]
+      }
+    },
+    {
+      "code": "JON",
+      "enumKey": "JONAH",
+      "testament": "OT",
+      "usccb": {
+        "name": "Jonah",
+        "aliases": ["Jonah", "Jon"],
+        "jsonFilename": "Jonah.json"
+      },
+      "ktcgkpv": {
+        "bookId": "43",
+        "name": "Giô-na",
+        "abbr": "Gn",
+        "jsonFilename": "Giona.json"
+      },
+      "thanhlinh": {
+        "abbr": "Gn",
+        "aliases": ["Gn"]
+      }
+    },
+    {
+      "code": "MIC",
+      "enumKey": "MICAH",
+      "testament": "OT",
+      "usccb": {
+        "name": "Micah",
+        "aliases": ["Micah", "Mi", "Mic"],
+        "jsonFilename": "Micah.json"
+      },
+      "ktcgkpv": {
+        "bookId": "44",
+        "name": "Mi-kha",
+        "abbr": "Mk",
+        "jsonFilename": "Mikha.json"
+      },
+      "thanhlinh": {
+        "abbr": "Mk",
+        "aliases": ["Mk"]
+      }
+    },
+    {
+      "code": "NAM",
+      "enumKey": "NAHUM",
+      "testament": "OT",
+      "usccb": {
+        "name": "Nahum",
+        "aliases": ["Nahum", "Na", "Nah"],
+        "jsonFilename": "Nahum.json"
+      },
+      "ktcgkpv": {
+        "bookId": "45",
+        "name": "Na-khum",
+        "abbr": "Nk",
+        "jsonFilename": "Nakhum.json"
+      },
+      "thanhlinh": {
+        "abbr": "Nk",
+        "aliases": ["Nk"]
+      }
+    },
+    {
+      "code": "HAB",
+      "enumKey": "HABAKKUK",
+      "testament": "OT",
+      "usccb": {
+        "name": "Habakkuk",
+        "aliases": ["Habakkuk", "Hb", "Hab"],
+        "jsonFilename": "Habakkuk.json"
+      },
+      "ktcgkpv": {
+        "bookId": "46",
+        "name": "Kha-ba-cúc",
+        "abbr": "Kb",
+        "jsonFilename": "Khabacuc.json"
+      },
+      "thanhlinh": {
+        "abbr": "Kb",
+        "aliases": ["Kb"]
+      }
+    },
+    {
+      "code": "ZEP",
+      "enumKey": "ZEPHANIAH",
+      "testament": "OT",
+      "usccb": {
+        "name": "Zephaniah",
+        "aliases": ["Zephaniah", "Zep", "Zeph"],
+        "jsonFilename": "Zephaniah.json"
+      },
+      "ktcgkpv": {
+        "bookId": "47",
+        "name": "Xô-phô-ni-a",
+        "abbr": "Xp",
+        "jsonFilename": "Xophonia.json"
+      },
+      "thanhlinh": {
+        "abbr": "Xp",
+        "aliases": ["Xp"]
+      }
+    },
+    {
+      "code": "HAG",
+      "enumKey": "HAGGAI",
+      "testament": "OT",
+      "usccb": {
+        "name": "Haggai",
+        "aliases": ["Haggai", "Hg", "Hag"],
+        "jsonFilename": "Haggai.json"
+      },
+      "ktcgkpv": {
+        "bookId": "48",
+        "name": "Khác-gai",
+        "abbr": "Kg",
+        "jsonFilename": "Khacgai.json"
+      },
+      "thanhlinh": {
+        "abbr": "Kg",
+        "aliases": ["Kg"]
+      }
+    },
+    {
+      "code": "ZEC",
+      "enumKey": "ZECHARIAH",
+      "testament": "OT",
+      "usccb": {
+        "name": "Zechariah",
+        "aliases": ["Zechariah", "Zec", "Zech"],
+        "jsonFilename": "Zechariah.json"
+      },
+      "ktcgkpv": {
+        "bookId": "49",
+        "name": "Da-ca-ri-a",
+        "abbr": "Dcr",
+        "jsonFilename": "Dacaria.json"
+      },
+      "thanhlinh": {
+        "abbr": "Dcr",
+        "aliases": ["Dcr"]
+      }
+    },
+    {
+      "code": "MAL",
+      "enumKey": "MALACHI",
+      "testament": "OT",
+      "usccb": {
+        "name": "Malachi",
+        "aliases": ["Malachi", "Mal"],
+        "jsonFilename": "Malachi.json"
+      },
+      "ktcgkpv": {
+        "bookId": "50",
+        "name": "Ma-la-khi",
+        "abbr": "Ml",
+        "jsonFilename": "Malakhi.json"
+      },
+      "thanhlinh": {
+        "abbr": "Ml",
+        "aliases": ["Ml"]
+      }
+    },
+    {
+      "code": "MAT",
+      "enumKey": "MATTHEW",
+      "testament": "NT",
+      "usccb": {
+        "name": "Matthew",
+        "aliases": ["Matthew", "Mt", "Matt"],
+        "jsonFilename": "Matthew.json"
+      },
+      "ktcgkpv": {
+        "bookId": "53",
+        "name": "Mát-thêu",
+        "abbr": "Mt",
+        "jsonFilename": "Mattheu.json"
+      },
+      "thanhlinh": {
+        "abbr": "Mt",
+        "aliases": ["Mt"]
+      }
+    },
+    {
+      "code": "MRK",
+      "enumKey": "MARK",
+      "testament": "NT",
+      "usccb": {
+        "name": "Mark",
+        "aliases": ["Mark", "Mk"],
+        "jsonFilename": "Mark.json"
+      },
+      "ktcgkpv": {
+        "bookId": "54",
+        "name": "Mác-cô",
+        "abbr": "Mc",
+        "jsonFilename": "Macco.json"
+      },
+      "thanhlinh": {
+        "abbr": "Mc",
+        "aliases": ["Mc", "Mark"]
+      }
+    },
+    {
+      "code": "LUK",
+      "enumKey": "LUKE",
+      "testament": "NT",
+      "usccb": {
+        "name": "Luke",
+        "aliases": ["Luke", "Lk"],
+        "jsonFilename": "Luke.json"
+      },
+      "ktcgkpv": {
+        "bookId": "55",
+        "name": "Lu-ca",
+        "abbr": "Lc",
+        "jsonFilename": "Luca.json"
+      },
+      "thanhlinh": {
+        "abbr": "Lc",
+        "aliases": ["Lc", "Luke"]
+      }
+    },
+    {
+      "code": "JHN",
+      "enumKey": "JOHN",
+      "testament": "NT",
+      "usccb": {
+        "name": "John",
+        "aliases": ["John", "Jn"],
+        "jsonFilename": "John.json"
+      },
+      "ktcgkpv": {
+        "bookId": "56",
+        "name": "Gio-an",
+        "abbr": "Ga",
+        "jsonFilename": "Gioan.json"
+      },
+      "thanhlinh": {
+        "abbr": "Ga",
+        "aliases": ["Ga", "John"]
+      }
+    },
+    {
+      "code": "ACT",
+      "enumKey": "ACTS",
+      "testament": "NT",
+      "usccb": {
+        "name": "Acts",
+        "aliases": ["Acts", "Acts of the Apostles"],
+        "jsonFilename": "Acts.json"
+      },
+      "ktcgkpv": {
+        "bookId": "57",
+        "name": "Công Vụ Tông Đồ",
+        "abbr": "Cv",
+        "jsonFilename": "CongVuTongDo.json"
+      },
+      "thanhlinh": {
+        "abbr": "Cv",
+        "aliases": ["Cv"]
+      }
+    },
+    {
+      "code": "ROM",
+      "enumKey": "ROMANS",
+      "testament": "NT",
+      "usccb": {
+        "name": "Romans",
+        "aliases": ["Romans", "Rom"],
+        "jsonFilename": "Romans.json"
+      },
+      "ktcgkpv": {
+        "bookId": "59",
+        "name": "Rô-ma",
+        "abbr": "Rm",
+        "jsonFilename": "Roma.json"
+      },
+      "thanhlinh": {
+        "abbr": "Rm",
+        "aliases": ["Rm"]
+      }
+    },
+    {
+      "code": "1CO",
+      "enumKey": "FIRST_CORINTHIANS",
+      "testament": "NT",
+      "usccb": {
+        "name": "1 Corinthians",
+        "aliases": ["1 Corinthians", "1 Cor"],
+        "jsonFilename": "1Corinthians.json"
+      },
+      "ktcgkpv": {
+        "bookId": "60",
+        "name": "1 Cô-rinh-tô",
+        "abbr": "1 Cr",
+        "jsonFilename": "1Corinhto.json"
+      },
+      "thanhlinh": {
+        "abbr": "1 Cr",
+        "aliases": ["1 Cr", "1Cr", "1 Cor", "1Cor"]
+      }
+    },
+    {
+      "code": "2CO",
+      "enumKey": "SECOND_CORINTHIANS",
+      "testament": "NT",
+      "usccb": {
+        "name": "2 Corinthians",
+        "aliases": ["2 Corinthians", "2 Cor"],
+        "jsonFilename": "2Corinthians.json"
+      },
+      "ktcgkpv": {
+        "bookId": "61",
+        "name": "2 Cô-rinh-tô",
+        "abbr": "2 Cr",
+        "jsonFilename": "2Corinhto.json"
+      },
+      "thanhlinh": {
+        "abbr": "2 Cr",
+        "aliases": ["2 Cr", "2Cr", "2 Cor", "2Cor"]
+      }
+    },
+    {
+      "code": "GAL",
+      "enumKey": "GALATIANS",
+      "testament": "NT",
+      "usccb": {
+        "name": "Galatians",
+        "aliases": ["Galatians", "Gal"],
+        "jsonFilename": "Galatians.json"
+      },
+      "ktcgkpv": {
+        "bookId": "62",
+        "name": "Ga-lát",
+        "abbr": "Gl",
+        "jsonFilename": "Galat.json"
+      },
+      "thanhlinh": {
+        "abbr": "Gl",
+        "aliases": ["Gl"]
+      }
+    },
+    {
+      "code": "EPH",
+      "enumKey": "EPHESIANS",
+      "testament": "NT",
+      "usccb": {
+        "name": "Ephesians",
+        "aliases": ["Ephesians", "Eph"],
+        "jsonFilename": "Ephesians.json"
+      },
+      "ktcgkpv": {
+        "bookId": "63",
+        "name": "Ê-phê-xô",
+        "abbr": "Ep",
+        "jsonFilename": "Ephexo.json"
+      },
+      "thanhlinh": {
+        "abbr": "Ep",
+        "aliases": ["Ep"]
+      }
+    },
+    {
+      "code": "PHP",
+      "enumKey": "PHILIPPIANS",
+      "testament": "NT",
+      "usccb": {
+        "name": "Philippians",
+        "aliases": ["Philippians", "Phil"],
+        "jsonFilename": "Philippians.json"
+      },
+      "ktcgkpv": {
+        "bookId": "64",
+        "name": "Phi-líp-phê",
+        "abbr": "Pl",
+        "jsonFilename": "Philipphe.json"
+      },
+      "thanhlinh": {
+        "abbr": "Pl",
+        "aliases": ["Pl"]
+      }
+    },
+    {
+      "code": "COL",
+      "enumKey": "COLOSSIANS",
+      "testament": "NT",
+      "usccb": {
+        "name": "Colossians",
+        "aliases": ["Colossians", "Col"],
+        "jsonFilename": "Colossians.json"
+      },
+      "ktcgkpv": {
+        "bookId": "65",
+        "name": "Cô-lô-xê",
+        "abbr": "Cl",
+        "jsonFilename": "Coloxe.json"
+      },
+      "thanhlinh": {
+        "abbr": "Cl",
+        "aliases": ["Cl"]
+      }
+    },
+    {
+      "code": "1TH",
+      "enumKey": "FIRST_THESSALONIANS",
+      "testament": "NT",
+      "usccb": {
+        "name": "1 Thessalonians",
+        "aliases": ["1 Thessalonians", "1 Thes", "1 Thess"],
+        "jsonFilename": "1Thessalonians.json"
+      },
+      "ktcgkpv": {
+        "bookId": "66",
+        "name": "1 Thê-xa-lô-ni-ca",
+        "abbr": "1 Tx",
+        "jsonFilename": "1Thexalonica.json"
+      },
+      "thanhlinh": {
+        "abbr": "1 Tx",
+        "aliases": ["1 Tx", "1Tx"]
+      }
+    },
+    {
+      "code": "2TH",
+      "enumKey": "SECOND_THESSALONIANS",
+      "testament": "NT",
+      "usccb": {
+        "name": "2 Thessalonians",
+        "aliases": ["2 Thessalonians", "2 Thes", "2 Thess"],
+        "jsonFilename": "2Thessalonians.json"
+      },
+      "ktcgkpv": {
+        "bookId": "67",
+        "name": "2 Thê-xa-lô-ni-ca",
+        "abbr": "2 Tx",
+        "jsonFilename": "2Thexalonica.json"
+      },
+      "thanhlinh": {
+        "abbr": "2 Tx",
+        "aliases": ["2 Tx", "2Tx"]
+      }
+    },
+    {
+      "code": "1TI",
+      "enumKey": "FIRST_TIMOTHY",
+      "testament": "NT",
+      "usccb": {
+        "name": "1 Timothy",
+        "aliases": ["1 Timothy", "1 Tm", "1 Tim"],
+        "jsonFilename": "1Timothy.json"
+      },
+      "ktcgkpv": {
+        "bookId": "68",
+        "name": "1 Ti-mô-thê",
+        "abbr": "1 Tm",
+        "jsonFilename": "1Timothe.json"
+      },
+      "thanhlinh": {
+        "abbr": "1 Tm",
+        "aliases": ["1 Tm", "1Tm"]
+      }
+    },
+    {
+      "code": "2TI",
+      "enumKey": "SECOND_TIMOTHY",
+      "testament": "NT",
+      "usccb": {
+        "name": "2 Timothy",
+        "aliases": ["2 Timothy", "2 Tm", "2 Tim"],
+        "jsonFilename": "2Timothy.json"
+      },
+      "ktcgkpv": {
+        "bookId": "69",
+        "name": "2 Ti-mô-thê",
+        "abbr": "2 Tm",
+        "jsonFilename": "2Timothe.json"
+      },
+      "thanhlinh": {
+        "abbr": "2 Tm",
+        "aliases": ["2 Tm", "2Tm"]
+      }
+    },
+    {
+      "code": "TIT",
+      "enumKey": "TITUS",
+      "testament": "NT",
+      "usccb": {
+        "name": "Titus",
+        "aliases": ["Titus", "Ti", "Tit"],
+        "jsonFilename": "Titus.json"
+      },
+      "ktcgkpv": {
+        "bookId": "70",
+        "name": "Ti-tô",
+        "abbr": "Tt",
+        "jsonFilename": "Tito.json"
+      },
+      "thanhlinh": {
+        "abbr": "Tt",
+        "aliases": ["Tt"]
+      }
+    },
+    {
+      "code": "PHM",
+      "enumKey": "PHILEMON",
+      "testament": "NT",
+      "usccb": {
+        "name": "Philemon",
+        "aliases": ["Philemon", "Phlm"],
+        "jsonFilename": "Philemon.json"
+      },
+      "ktcgkpv": {
+        "bookId": "71",
+        "name": "Phi-lê-môn",
+        "abbr": "Plm",
+        "jsonFilename": "Philemon.json"
+      },
+      "thanhlinh": {
+        "abbr": "Plm",
+        "aliases": ["Plm"]
+      }
+    },
+    {
+      "code": "HEB",
+      "enumKey": "HEBREWS",
+      "testament": "NT",
+      "usccb": {
+        "name": "Hebrews",
+        "aliases": ["Hebrews", "Heb"],
+        "jsonFilename": "Hebrews.json"
+      },
+      "ktcgkpv": {
+        "bookId": "72",
+        "name": "Híp-ri",
+        "abbr": "Hr",
+        "jsonFilename": "Hipri.json"
+      },
+      "thanhlinh": {
+        "abbr": "Dt",
+        "aliases": ["Dt", "Hr", "Hb", "Hebrews"]
+      }
+    },
+    {
+      "code": "JAS",
+      "enumKey": "JAMES",
+      "testament": "NT",
+      "usccb": {
+        "name": "James",
+        "aliases": ["James", "Jas"],
+        "jsonFilename": "James.json"
+      },
+      "ktcgkpv": {
+        "bookId": "73",
+        "name": "Gia-cô-bê",
+        "abbr": "Gc",
+        "jsonFilename": "Giacobe.json"
+      },
+      "thanhlinh": {
+        "abbr": "Gc",
+        "aliases": ["Gc"]
+      }
+    },
+    {
+      "code": "1PE",
+      "enumKey": "FIRST_PETER",
+      "testament": "NT",
+      "usccb": {
+        "name": "1 Peter",
+        "aliases": ["1 Peter", "1 Pt", "1 Pet"],
+        "jsonFilename": "1Peter.json"
+      },
+      "ktcgkpv": {
+        "bookId": "74",
+        "name": "1 Phê-rô",
+        "abbr": "1 Pr",
+        "jsonFilename": "1Phero.json"
+      },
+      "thanhlinh": {
+        "abbr": "1 Pr",
+        "aliases": ["1 Pr", "1Pr"]
+      }
+    },
+    {
+      "code": "2PE",
+      "enumKey": "SECOND_PETER",
+      "testament": "NT",
+      "usccb": {
+        "name": "2 Peter",
+        "aliases": ["2 Peter", "2 Pt", "2 Pet"],
+        "jsonFilename": "2Peter.json"
+      },
+      "ktcgkpv": {
+        "bookId": "75",
+        "name": "2 Phê-rô",
+        "abbr": "2 Pr",
+        "jsonFilename": "2Phero.json"
+      },
+      "thanhlinh": {
+        "abbr": "2 Pr",
+        "aliases": ["2 Pr", "2Pr"]
+      }
+    },
+    {
+      "code": "1JN",
+      "enumKey": "FIRST_JOHN",
+      "testament": "NT",
+      "usccb": {
+        "name": "1 John",
+        "aliases": ["1 John", "1 Jn"],
+        "jsonFilename": "1John.json"
+      },
+      "ktcgkpv": {
+        "bookId": "76",
+        "name": "1 Gio-an",
+        "abbr": "1 Ga",
+        "jsonFilename": "1Gioan.json"
+      },
+      "thanhlinh": {
+        "abbr": "1 Ga",
+        "aliases": ["1 Ga", "1Ga", "1 Jo", "1Jo"]
+      }
+    },
+    {
+      "code": "2JN",
+      "enumKey": "SECOND_JOHN",
+      "testament": "NT",
+      "usccb": {
+        "name": "2 John",
+        "aliases": ["2 John", "2 Jn"],
+        "jsonFilename": "2John.json"
+      },
+      "ktcgkpv": {
+        "bookId": "77",
+        "name": "2 Gio-an",
+        "abbr": "2 Ga",
+        "jsonFilename": "2Gioan.json"
+      },
+      "thanhlinh": {
+        "abbr": "2 Ga",
+        "aliases": ["2 Ga", "2Ga", "2 Jo", "2Jo"]
+      }
+    },
+    {
+      "code": "3JN",
+      "enumKey": "THIRD_JOHN",
+      "testament": "NT",
+      "usccb": {
+        "name": "3 John",
+        "aliases": ["3 John", "3 Jn"],
+        "jsonFilename": "3John.json"
+      },
+      "ktcgkpv": {
+        "bookId": "78",
+        "name": "3 Gio-an",
+        "abbr": "3 Ga",
+        "jsonFilename": "3Gioan.json"
+      },
+      "thanhlinh": {
+        "abbr": "3 Ga",
+        "aliases": ["3 Ga", "3Ga", "3 Jo", "3Jo"]
+      }
+    },
+    {
+      "code": "JUD",
+      "enumKey": "JUDE",
+      "testament": "NT",
+      "usccb": {
+        "name": "Jude",
+        "aliases": ["Jude"],
+        "jsonFilename": "Jude.json"
+      },
+      "ktcgkpv": {
+        "bookId": "79",
+        "name": "Giu-đa",
+        "abbr": "Gđ",
+        "jsonFilename": "Giuda.json"
+      },
+      "thanhlinh": {
+        "abbr": "Gđ",
+        "aliases": ["Gđ", "Gð"]
+      }
+    },
+    {
+      "code": "REV",
+      "enumKey": "REVELATION",
+      "testament": "NT",
+      "usccb": {
+        "name": "Revelation",
+        "aliases": ["Revelation", "Rv", "Rev"],
+        "jsonFilename": "Revelation.json"
+      },
+      "ktcgkpv": {
+        "bookId": "80",
+        "name": "Khải Huyền",
+        "abbr": "Kh",
+        "jsonFilename": "KhaiHuyen.json"
+      },
+      "thanhlinh": {
+        "abbr": "Kh",
+        "aliases": ["Kh"]
+      }
+    }
+  ]
+}

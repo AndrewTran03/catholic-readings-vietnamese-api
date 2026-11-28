@@ -1,0 +1,18 @@
+{
+  "date": "2026-03-16",
+  "monthDay": "3/16",
+  "season": "Lent",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Is 65, 17-21",
+    "psalm": "Tv 29, 2 và 4. 5-6. 11e-12a và 13b",
+    "psalmRefrain": "Lạy Chúa, con ca tụng Chúa vì đã giải thoát con",
+    "psalmText": "Đáp: Lạy Chúa, con ca tụng Chúa vì đã giải thoát con\n1. Lạy Chúa, con ca tụng Chúa vì đã giải thoát con, và không để quân thù hoan hỉ về con. Lạy Chúa, Ngài đã đưa linh hồn con thoát xa Âm phủ, Ngài đã cứu con khỏi số người đang bước xuống mồ.\n2. Các tín đồ của Chúa, hãy đàn ca mừng Chúa, và hãy cảm tạ thánh danh Ngài. Vì cơn giận của Ngài chỉ lâu trong giây phút, nhưng lòng nhân hậu của Ngài vẫn có suốt đời. Chiều hôm có gặp cảnh lệ rơi, nhưng sáng mai lại được mừng vui hoan hỉ.\n3. Lạy Chúa, xin nhậm lời và xót thương con, lạy Chúa, xin Ngài gia ân cứu giúp con. Chúa đã biến đổi lời than khóc thành khúc nhạc cho con, lạy Chúa là Thiên Chúa của con, con sẽ tán tụng Chúa tới muôn đời.",
+    "gospelAcclamation": "Am 5:14",
+    "gospelAcclamationText": "Hãy tìm điều lành, chứ đừng tìm điều dữ, rồi anh em sẽ được sống; và Chúa sẽ ở cùng anh em.",
+    "gospel": "Ga 4, 43-54"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-442",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-442",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/03-16.json"
+}

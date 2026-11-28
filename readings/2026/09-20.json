@@ -1,0 +1,19 @@
+{
+  "date": "2026-09-20",
+  "monthDay": "9/20",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Is 55, 6-9",
+    "psalm": "Tv 144, 2-3. 8-9. 17-18",
+    "psalmRefrain": "Chúa ở gần mọi kẻ kêu cầu Người (c. 18a).",
+    "psalmText": "Đáp: Chúa ở gần mọi kẻ kêu cầu Người (c. 18a).\n1. Hằng ngày tôi sẽ chúc tụng Chúa, và tôi sẽ khen ngợi danh Chúa tới muôn đời. Chúa vĩ đại và rất đáng ngợi khen, sự vĩ đại của Chúa không thể đo lường được.\n2. Chúa nhân ái và từ bi, chậm bất bình và giàu ân sủng. Chúa hảo tâm với hết mọi người, và từ bi với mọi công cuộc của Chúa.\n3. Chúa công minh trong mọi đường lối, và thánh thiện trong việc Chúa làm. Chúa gần gũi mọi kẻ kêu cầu Người, mọi kẻ kêu cầu Người cách thành tâm.",
+    "secondReading": "Pl 1, 20c-24. 27a",
+    "gospelAcclamation": "Cv 16:14b",
+    "gospelAcclamationText": "Alleluia. Alleluia. Lạy Chúa, xin mở lòng chúng con, để chúng con lắng nghe lời của Con Chúa. Alleluia.",
+    "gospel": "Mt 20, 1-16a"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-630",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-630",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/09-20.json"
+}

@@ -1,0 +1,18 @@
+{
+  "date": "2026-09-02",
+  "monthDay": "9/2",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "1 Cr 3, 1-9",
+    "psalm": "Tv 32, 12-13. 14-15. 20-21",
+    "psalmRefrain": "Phúc thay dân tộc mà Chúa chọn làm cơ nghiệp riêng mình (c. 12b).",
+    "psalmText": "Đáp: Phúc thay dân tộc mà Chúa chọn làm cơ nghiệp riêng mình (c. 12b).\n1. Phúc thay quốc gia mà Chúa là Chúa tể, dân tộc mà Chúa chọn làm cơ nghiệp riêng mình. Tự trời cao Chúa nhìn xuống, Người xem thấy hết thảy con cái người ta.\n2. Tự cung lâu của Người, Người quan sát, hết thảy mọi người cư ngụ địa cầu. Người đã tạo thành tâm can họ hết thảy, Người quan tâm đến mọi việc làm của họ.\n3. Linh hồn chúng tôi mong đợi Chúa, chính Người là Đấng phù trợ và che chở chúng tôi. Bởi vậy lòng chúng tôi hân hoan trong Chúa, chúng tôi tin cậy ở thánh danh Người.",
+    "gospelAcclamation": "Lc 4:18",
+    "gospelAcclamationText": "Alleluia, alleluia! - Chúa sai tôi đi loan báo Tin Mừng cho kẻ nghèo hèn, công bố cho kẻ bị giam cầm biết họ được tha. - Alleluia.",
+    "gospel": "Lc 4, 38-44"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-612",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-612",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/09-02.json"
+}

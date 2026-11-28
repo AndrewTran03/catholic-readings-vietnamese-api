@@ -1,0 +1,18 @@
+{
+  "date": "2026-09-19",
+  "monthDay": "9/19",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "1 Cr 15, 35-37. 42-49",
+    "psalm": "Tv 55, 10c-11. 12-13",
+    "psalmRefrain": "Tôi sẽ bước đi trước nhan Thiên Chúa, trong ánh sáng của cõi nhân sinh (c. 13c).",
+    "psalmText": "Đáp: Tôi sẽ bước đi trước nhan Thiên Chúa, trong ánh sáng của cõi nhân sinh (c. 13c).\n1. Tôi biết chắc điều này là Thiên Chúa phù trợ tôi. Nhờ ơn Thiên Chúa là Đấng mà tôi ca tụng lời hứa, tôi tin cậy vào Thiên Chúa, tôi không kinh hãi; con người phàm kia làm chi hại được tôi.\n2. Ôi Thiên Chúa, con mắc nợ những điều con khấn cùng Ngài, con sẽ tiến dâng Ngài lễ vật bằng lời ca tụng. Vì Ngài đã cứu mạng con thoát khỏi tử thần, và cứu chân con khỏi quỵ ngã, để con được tiến thân trước nhan Thiên Chúa, trong ánh thiều quang của cõi nhân sinh.",
+    "gospelAcclamation": "Lc 8:15",
+    "gospelAcclamationText": "Alleluia. Alleluia. Hạnh phúc thay người thành tâm thiện chí, hằng ấp ủ lời Chúa trong lòng, nhờ kiên nhẫn mà sinh hoa kết quả. Alleluia.",
+    "gospel": "Lc 8, 4-15"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-629",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-629",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/09-19.json"
+}

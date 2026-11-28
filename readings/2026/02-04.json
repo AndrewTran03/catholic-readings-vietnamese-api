@@ -1,0 +1,18 @@
+{
+  "date": "2026-02-04",
+  "monthDay": "2/4",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "2 Sm 24, 2. 9-17",
+    "psalm": "Tv 31, 1-2. 5. 6. 7",
+    "psalmRefrain": "Lạy Chúa, Chúa đã tha thứ tội lỗi cho con (c. 5c).",
+    "psalmText": "Đáp: Lạy Chúa, Chúa đã tha thứ tội lỗi cho con (c. 5c).\n1. Phúc thay người được tha thứ lỗi lầm, và tội phạm của người được ơn che đậy! Phúc thay người mà Chúa không trách cứ lỗi lầm, và trong lòng người đó chẳng có mưu gian.\n2. Con xưng ra cùng Chúa tội phạm của con, và lỗi lầm của con, con đã không che giấu. Con nói: “Con thú thực cùng Chúa điều gian ác của con, và Chúa đã tha thứ tội lỗi cho con”.\n3. Bởi thế nên mọi người tín hữu sẽ nguyện cầu cùng Chúa trong thời buổi khốn khó gian truân. Khi sóng cả ba đào ập tới, chúng sẽ không hại nổi những người này.\n4.Chúa là chỗ dung thân, Chúa giữ tôi khỏi điều nguy khổ, Chúa đùm bọc tôi trong niềm vui ơn cứu độ.",
+    "gospelAcclamation": "Ga 10:27",
+    "gospelAcclamationText": "Alleluia, Alleluia. – Chúa nói: Chiên của tôi thì nghe tiếng tôi; tôi biết chúng, và chúng theo tôi. – Alleluia.",
+    "gospel": "Mc 6,1-6"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-402",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-402",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/02-04.json"
+}

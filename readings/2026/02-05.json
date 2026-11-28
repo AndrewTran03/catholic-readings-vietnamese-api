@@ -1,0 +1,18 @@
+{
+  "date": "2026-02-05",
+  "monthDay": "2/5",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "1 V 2, 1-4. 10-12",
+    "psalm": "1 Sb 29, 10. 11ab. 11d-12a. 12bcd",
+    "psalmRefrain": "Chúa thống trị trên tất cả mọi loài.",
+    "psalmText": "Đáp: Chúa thống trị trên tất cả mọi loài.",
+    "gospelAcclamation": "Mc 1:15",
+    "gospelAcclamationText": "Alleluia, alleluia! – Chúa nói: Triều đại Thiên Chúa đã đến gần. Anh em hãy sám hối và tin vào Tin Mừng. – Alleluia.",
+    "gospel": "Mc 6, 7-13"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-403",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-403",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/02-05.json"
+}

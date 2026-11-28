@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-22",
+  "monthDay": "12/22",
+  "season": "Advent",
+  "source": "ktcgkpv",
+  "readings": {
+    "firstReading": "1 Sm 1,24-28",
+    "psalm": "1 Sm 2,1.4-5.6-7.8abcd (Đ. x. c.1a)",
+    "psalmRefrain": "Tâm hồn con hỷ hoan vì Chúa, là Đấng cứu độ con.",
+    "psalmText": "Đáp: Tâm hồn con hỷ hoan vì Chúa, là Đấng cứu độ con.\n1. Tâm hồn con hoan hỷ vì Chúa, nhờ Chúa, con ngẩng đầu hiên ngang. Con mở miệng nhạo báng quân thù: Vâng, con vui sướng vì được Ngài cứu độ.\n2. Cung nỏ người hùng bị bẻ tan, kẻ yếu sức lại trở nên hùng dũng. Người no phải làm mướn kiếm ăn, còn kẻ đói được an nhàn thư thái. Người hiếm hoi thì sinh năm đẻ bảy, mẹ nhiều con lại ủ rũ héo tàn.\n3. Chúa là Đấng cầm quyền sinh tử, đẩy xuống âm phủ rồi lại kéo lên. Chúa bắt phải nghèo và cho giàu có, Người hạ xuống thấp, Người cũng nhắc lên cao.\n4. Kẻ mọn hèn, Chúa kéo ra khỏi nơi cát bụi, ai nghèo túng, Người cất nhắc từ đống phân tro, đặt ngồi chung với hàng quyền quý, tặng ngai vinh hiển làm sản nghiệp riêng.",
+    "gospelAcclamationText": "Ha-lê-lui-a. Ha-lê-lui-a. Lạy Đức Ki-tô là Vua muôn nước, là đá tảng góc tường của toà nhà Giáo Hội. Xin ngự đến và cứu độ con người, Chúa đã lấy đất mà dựng nên. Ha-lê-lui-a.",
+    "gospel": "Lc 1,46-56"
+  },
+  "sourceLink": "https://ktcgkpv.org/readings/mass-reading",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-723",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/12-22.json"
+}

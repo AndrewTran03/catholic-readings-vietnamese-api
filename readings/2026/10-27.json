@@ -1,0 +1,18 @@
+{
+  "date": "2026-10-27",
+  "monthDay": "10/27",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Ep 5, 21-33",
+    "psalm": "Tv 127, 1-2. 3. 4-5",
+    "psalmRefrain": "Phúc thay những bạn nào tôn sợ Thiên Chúa (c. 1a).",
+    "psalmText": "Đáp: Phúc thay những bạn nào tôn sợ Thiên Chúa (c. 1a).\n1. Phúc thay những bạn nào tôn sợ Thiên Chúa, bạn nào ăn ở theo đường lối của Người. Công quả tay bạn làm ra, bạn được an hưởng, bạn được hạnh phúc và sẽ gặp may.\n2. Hiền thê bạn như cây nho đầy hoa trái, trong gia thấy nội cung nhà bạn, con cái bạn như những chồi non của khóm ô liu, ở chung quanh bàn ăn của bạn.\n3. Đó là phúc lộc dành để cho người biết tôn sợ Thiên Chúa. Nguyện Thiên Chúa từ Sion chúc phúc cho bạn, để bạn nhìn thấy cảnh thịnh đạt của Giêrusalem, hết mọi ngày trong đời sống của bạn.",
+    "gospelAcclamation": "x. Mt 11:25",
+    "gospelAcclamationText": "Alleluia. Alleluia. Lạy Cha là Chúa Tể trời đất, con xin ngợi khen Cha, vì Cha đã mặc khải mầu nhiệm Nước Trời cho những người bé mọn. Alleluia.",
+    "gospel": "Lc 13, 18-21"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-667",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-667",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/10-27.json"
+}

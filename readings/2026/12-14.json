@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-14",
+  "monthDay": "12/14",
+  "season": "Advent",
+  "source": "ktcgkpv",
+  "readings": {
+    "firstReading": "Ds 24,2-7.15-17a",
+    "psalm": "Tv 24,4-5a.6 và 7c.8-9 (Đ. c.4a)",
+    "psalmRefrain": "Lạy Chúa, đường nẻo Ngài, xin dạy cho con biết.",
+    "psalmText": "Đáp: Lạy Chúa, đường nẻo Ngài, xin dạy cho con biết.\n1. Lạy Chúa, đường nẻo Ngài, xin dạy cho con biết, lối đi của Ngài, xin chỉ bảo con. Xin dẫn con đi theo đường chân lý của Ngài và bảo ban dạy dỗ, vì chính Ngài là Thiên Chúa cứu độ con.\n2. Lạy Chúa, nghĩa nặng với ân sâu Ngài đã từng biểu lộ từ muôn thuở muôn đời, giờ đây xin nhớ lại. Xin lấy tình thương mà nhớ đến con cùng.\n3. Chúa là Đấng nhân từ chính trực, chỉ lối cho tội nhân, dẫn kẻ nghèo hèn đi theo đường công chính, dạy cho biết đường lối của Người.",
+    "gospelAcclamation": "Tv 84,8",
+    "gospelAcclamationText": "Ha-lê-lui-a. Ha-lê-lui-a. Lạy Chúa, xin tỏ cho chúng con thấy tình thương của Chúa, và ban ơn cứu độ cho chúng con. Ha-lê-lui-a.",
+    "gospel": "Mt 21,23-27"
+  },
+  "sourceLink": "https://ktcgkpv.org/readings/mass-reading",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-715",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/12-14.json"
+}

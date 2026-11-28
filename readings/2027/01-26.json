@@ -1,0 +1,18 @@
+{
+  "date": "2027-01-26",
+  "monthDay": "1/26",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "2 Tm 1,1-8",
+    "psalm": "Tv 95,1-2a.7-8a.10 (Đ. x. c.3)",
+    "psalmRefrain": "Hãy kể cho muôn dân được biết những kỳ công CHÚA làm.",
+    "psalmText": "Đáp: Hãy kể cho muôn dân được biết những kỳ công CHÚA làm.\n1.Hát lên mừng CHÚA một bài ca mới, hát lên mừng CHÚA, hỡi toàn thể địa cầu!\nHát lên mừng CHÚA, chúc tụng Thánh Danh!\n2.Hãy dâng CHÚA, hỡi các dân các nước,\ndâng CHÚA quyền lực và vinh quang,\nhãy dâng CHÚA vinh quang xứng danh Người.\n3. Hãy nói với chư dân: CHÚA là Vua hiển trị,\nCHÚA thiết lập địa cầu, địa cầu chẳng chuyển lay,\nNgười xét xử muôn nước theo đường ngay thẳng.",
+    "gospelAcclamation": "Lc 4,18",
+    "gospelAcclamationText": "Alleluia. Alleluia.\nCHÚA đã sai tôi đi loan báo Tin Mừng cho kẻ nghèo hèn,\ncông bố cho kẻ bị giam cầm biết họ được tha.\nAlleluia.",
+    "gospel": "Lc 10,1-9"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-759",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-759",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2027/01-26.json"
+}

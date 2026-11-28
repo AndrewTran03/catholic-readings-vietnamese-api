@@ -1,0 +1,18 @@
+{
+  "date": "2026-11-25",
+  "monthDay": "11/25",
+  "season": "Ordinary Time",
+  "source": "ktcgkpv",
+  "readings": {
+    "firstReading": "Kh 15,1-4",
+    "psalm": "Tv 97,1.2-3ab.7-8.9 (Đ. Kh 15,3b)",
+    "psalmRefrain": "Lạy Chúa là Thiên Chúa toàn năng, sự nghiệp Ngài thật lớn lao kỳ diệu.",
+    "psalmText": "Đáp: Lạy Chúa là Thiên Chúa toàn năng, sự nghiệp Ngài thật lớn lao kỳ diệu.\n1. Hát lên mừng Chúa một bài ca mới, vì Người đã thực hiện bao kỳ công. Người chiến thắng nhờ bàn tay hùng mạnh, nhờ cánh tay chí thánh của Người.\n2. Chúa đã biểu dương ơn Người cứu độ, mặc khải đức công chính của Người trước mặt chư dân; Người đã nhớ lại ân tình và tín nghĩa dành cho nhà Ít-ra-en.\n3. Gầm vang lên, hỡi biển cả cùng muôn hải vật, địa cầu với toàn thể dân cư! Sông lạch ơi, vỗ tay đi nào, đồi núi hỡi, reo mừng trước tôn nhan Chúa.\n4. Vì Người ngự đến xét xử trần gian, Người xét xử địa cầu theo đường công chính, xét xử muôn dân theo lẽ công bình.",
+    "gospelAcclamation": "Kh 2,10c",
+    "gospelAcclamationText": "Ha-lê-lui-a. Ha-lê-lui-a. Chúa phán: Hãy trung thành cho đến chết, và Ta sẽ ban cho ngươi triều thiên sự sống. Ha-lê-lui-a.",
+    "gospel": "Lc 21,12-19"
+  },
+  "sourceLink": "https://ktcgkpv.org/readings/mass-reading",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-696",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/11-25.json"
+}

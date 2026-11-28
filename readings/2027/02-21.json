@@ -1,0 +1,19 @@
+{
+  "date": "2027-02-21",
+  "monthDay": "2/21",
+  "season": "Lent",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "St 22, 1-2. 9a. 10-13. 15-18",
+    "psalm": "Tv 115, 10 và 15. 16-17. 18-19",
+    "psalmRefrain": "Tôi sẽ tiến đi trước thiên nhan Chúa trong miền đất của nhân sinh (Tv 114, 9).",
+    "psalmText": "Đáp: Tôi sẽ tiến đi trước thiên nhan Chúa trong miền đất của nhân sinh (Tv 114, 9).\n1. Tôi đã tin cậy ngay cả trong lúc tôi nói: “Tấm thân tôi trăm phần khổ cực!” Trước mặt Chúa thật là quý hoá cái chết của những bậc thánh nhân Ngài.\n2. Ôi lạy Chúa, con là tôi tớ Chúa, con là tôi tớ Ngài, con trai của nữ tỳ Ngài, Ngài đã bẻ gãy xiềng xích cho con. Con sẽ hiến dâng Chúa lời ca ngợi làm sinh lễ, và con sẽ kêu cầu danh Chúa.\n3. Tôi sẽ giữ trọn lời khấn xin cùng Chúa, trước mặt toàn thể dân Ngài, trong nơi hành lang nhà Chúa, ở giữa lòng ngươi, Giê-ru-sa-lem hỡi!",
+    "secondReading": "Rm 8, 31b-34",
+    "gospelAcclamation": "Mt 17, 5",
+    "gospelAcclamationText": "Từ trong đám mây sáng chói, có tiếng Chúa Cha phán rằng: “Đây là Con Ta yêu dấu, các ngươi hãy nghe lời Người”.",
+    "gospel": "Mc 9, 1-9"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-785",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-785",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2027/02-21.json"
+}

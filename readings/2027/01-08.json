@@ -1,0 +1,18 @@
+{
+  "date": "2027-01-08",
+  "monthDay": "1/8",
+  "season": "Christmas",
+  "source": "ktcgkpv",
+  "readings": {
+    "firstReading": "1 Ga 5,5-13",
+    "psalm": "Tv 147,12-13.14-15.19-20 (Đ. c.12a)",
+    "psalmRefrain": "Giê-ru-sa-lem hỡi, nào tôn vinh Chúa!",
+    "psalmText": "Đáp: Giê-ru-sa-lem hỡi, nào tôn vinh Chúa!\n1. Giê-ru-sa-lem hỡi, nào tôn vinh Chúa! Này Xi-on, hãy ca ngợi Thiên Chúa của ngươi! Then cửa nhà ngươi, Chúa làm cho thêm chắc, con cái trong thành, Người giáng phúc thi ân.\n2. Cõi biên cương, Người thiết lập hoà bình, và cho ngươi no đầy lúa mì tinh hảo. Người tống đạt lệnh truyền xuống đất, lời phán ra, hoả tốc chạy đi.\n3. Chúa bày tỏ lời Người cho nhà Gia-cóp, chiếu chỉ luật điều cho Ít-ra-en. Chúa không đối xử với dân nào như vậy, không cho họ biết những điều luật của Người.",
+    "gospelAcclamation": "x. Mt 4,23",
+    "gospelAcclamationText": "Ha-lê-lui-a. Ha-lê-lui-a. Đức Giê-su rao giảng Tin Mừng Nước Trời, và chữa hết mọi kẻ bệnh hoạn tật nguyền trong dân. Ha-lê-lui-a.",
+    "gospel": "Lc 5,12-16"
+  },
+  "sourceLink": "https://ktcgkpv.org/readings/mass-reading",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-741",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2027/01-08.json"
+}

@@ -1,0 +1,18 @@
+{
+  "date": "2026-10-15",
+  "monthDay": "10/15",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Ep 1, 1-10",
+    "psalm": "Tv 97, 1. 2-3ab. 3cd-4. 5-6",
+    "psalmRefrain": "Chúa đã công bố ơn cứu độ của Người (c. 2a).",
+    "psalmText": "Đáp: Chúa đã công bố ơn cứu độ của Người (c. 2a).\n1. Hãy ca tụng Chúa một bài ca mới, vì Người đã làm nên những điều huyền diệu. Tay hữu Người đã tạo cho Người cuộc chiến thắng, cùng với cánh tay thánh thiện của Người.\n2. Chúa đã công bố ơn cứu độ của Người; trước mặt chư dân Người tỏ rõ đức công minh. Người đã nhớ lại lòng nhân hậu và trung thành để sủng ái nhà Israel.\n3. Khắp nơi bờ cõi địa cầu đã nhìn thấy ơn cứu độ của Thiên Chúa chúng ta. Toàn thể địa cầu hãy reo mừng Chúa, hãy hoan hỉ, mừng vui và đàn ca!\n4. Hãy ca mừng Chúa với cây đàn cầm, với đàn cầm, với điệu nhạc du dương, cùng với tiếng râm ran, tiếng tù và rúc, hãy hoan hô trước thiên nhan Chúa là Vua.",
+    "gospelAcclamation": "Ga 14, 5",
+    "gospelAcclamationText": "Alleluia, alleluia! - Chúa phán:\"Thầy là đường, là sự thật và là sự sống, không ai đến được với Cha mà không qua Thầy\". - Alleluia.",
+    "gospel": "Lc 11, 47-54"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-655",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-655",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/10-15.json"
+}
