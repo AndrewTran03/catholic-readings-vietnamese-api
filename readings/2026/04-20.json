@@ -1,0 +1,18 @@
+{
+  "date": "2026-04-20",
+  "monthDay": "4/20",
+  "season": "Easter",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Cv 6, 8-15",
+    "psalm": "Tv 118, 23-24. 26-27. 29-30",
+    "psalmRefrain": "Phúc cho ai theo đường lối tinh toàn (c. 1a).",
+    "psalmText": "Đáp: Phúc cho ai theo đường lối tinh toàn (c. 1a).\n1. Dầu vua chúa hội lại và buông lời đả kích, tôi tớ Ngài vẫn suy gẫm về thánh chỉ Ngài. Vì các lời nghiêm huấn của Ngài là điều con ưa thích, các thánh chỉ Ngài là những bậc cố vấn của con.\n2. Con đã trình bày đường lối của con và Chúa nghe con, xin dạy bảo con các thánh chỉ của Ngài. Xin cho con am hiểu đường lối huấn lệnh của Chúa, để con suy gẫm các điều kỳ diệu của Ngài.\n3. Xin đưa con xa cách con đường gian dối, và rộng tay ban luật pháp của Ngài cho con. Con đã chọn con đường chân lý, con quyết tâm theo các thánh chỉ của Ngài.",
+    "gospelAcclamation": "Mt 4:4b",
+    "gospelAcclamationText": "Alleluia, alleluia! - Người ta sống không chỉ nhờ cơm bánh, nhưng còn nhờ lời miệng Thiên Chúa phán ra. - Alleluia.",
+    "gospel": "Ga 6, 22-29"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-477",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-477",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/04-20.json"
+}

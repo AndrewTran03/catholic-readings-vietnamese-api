@@ -1,0 +1,18 @@
+{
+  "date": "2026-05-05",
+  "monthDay": "5/5",
+  "season": "Easter",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Cv 14, 18-27",
+    "psalm": "Tv 144, 10-11. 12-13ab. 21",
+    "psalmRefrain": "Lạy Chúa, các bạn hữu Chúa nhận biết vinh quang nước Chúa (x. c. 12a).",
+    "psalmText": "Đáp: Lạy Chúa, các bạn hữu Chúa nhận biết vinh quang nước Chúa (x. c. 12a).\n1. Lạy Chúa, mọi công cuộc của Chúa hãy ca ngợi Chúa, và các thánh nhân của Ngài hãy chúc tụng Ngài. Thiên hạ hãy nói lên vinh quang nước Chúa, và hãy đề cao quyền năng của Ngài.\n2. Để con cái loài người nhận biết quyền năng và vinh quang cao cả nước Chúa. Nước Ngài là nước vĩnh cửu muôn đời, chủ quyền Ngài tồn tại qua muôn thế hệ.\n3. Miệng tôi hãy xướng lời ca ngợi khen Chúa, mọi loài huyết nhục hãy chúc tụng danh Chúa tới muôn đời.",
+    "gospelAcclamation": "x. Lc 24:46, 26",
+    "gospelAcclamationText": "Alleluia, alleluia! - Đức Kitô phải chịu khổ hình, và từ cõi chết sống lại, rồi mới được hưởng vinh quang dành cho Người.- Alleluia.",
+    "gospel": "Ga 14, 27-31a"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-492",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-492",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/05-05.json"
+}

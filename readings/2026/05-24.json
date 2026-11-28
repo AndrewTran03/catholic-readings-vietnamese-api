@@ -1,0 +1,18 @@
+{
+  "date": "2026-05-24",
+  "monthDay": "5/24",
+  "season": "Easter",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Cv 2, 1-11",
+    "psalm": "Tv 103, 1ab và 24ac. 29bc-30. 31 và 34",
+    "psalmRefrain": "Lạy Chúa, xin sai Thánh Thần Chúa đến, và xin canh tân bộ mặt trái đất (c. 30).",
+    "psalmText": "Đáp: Lạy Chúa, xin sai Thánh Thần Chúa đến, và xin canh tân bộ mặt trái đất (c. 30).\n1. Linh hồn tôi ơi, hãy chúc tụng Chúa. Lạy Chúa là Thiên Chúa của con, Ngài quá ư vĩ đại! Lạy Chúa, thực nhiều thay công cuộc của Ngài! Địa cầu đầy dẫy loài thụ tạo của Ngài.\n2. Ngài rút hơi thở chúng đi, chúng chết ngay và chúng trở về chỗ tro bụi của mình. Nếu Ngài gởi hơi thở tới, chúng được tạo thành, và Ngài canh tân bộ mặt trái đất.\n3. Nguyện vinh quang Chúa còn tới muôn đời, nguyện cho Chúa hân hoan vì công cuộc của Chúa. Ước chi tiếng nói của con làm cho Chúa được vui; phần con, con sẽ hân hoan trong Chúa.",
+    "secondReading": "1 Cr 12, 3b-7. 12-13",
+    "gospelAcclamationText": "Alleluia, alleluia! - Lạy Chúa Thánh Thần, xin xuống tràn ngập tâm hồn các tín hữu Chúa, và xin nhóm lửa tình yêu Chúa trong lòng họ. - Alleluia.",
+    "gospel": "Ga 20, 19-23"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-511",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-511",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/05-24.json"
+}

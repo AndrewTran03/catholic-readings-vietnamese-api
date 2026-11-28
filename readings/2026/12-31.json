@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-31",
+  "monthDay": "12/31",
+  "season": "Christmas",
+  "source": "ktcgkpv",
+  "readings": {
+    "firstReading": "1 Ga 2,18-21",
+    "psalm": "Tv 95,1-2a.11-12a.12b-13 (Đ. c.11a)",
+    "psalmRefrain": "Trời vui lên, đất hãy nhảy mừng.",
+    "psalmText": "Đáp: Trời vui lên, đất hãy nhảy mừng.\n1. Hát lên mừng Chúa một bài ca mới, hát lên mừng Chúa, hỡi toàn thể địa cầu! Hát lên mừng Chúa, chúc tụng Thánh Danh!\n2. Trời vui lên, đất hãy nhảy mừng, biển gầm vang cùng muôn hải vật, ruộng đồng cùng hoa trái, nào hoan hỷ.\n3. Hỡi cây cối rừng xanh, hãy reo mừng trước tôn nhan Chúa, vì Người ngự đến, Người ngự đến xét xử trần gian. Người xét xử địa cầu theo đường công chính, xét xử muôn dân theo chân lý của Người.",
+    "gospelAcclamation": "Ga 1,14a.12a",
+    "gospelAcclamationText": "Ha-lê-lui-a. Ha-lê-lui-a. Ngôi Lời đã trở nên người phàm và cư ngụ giữa chúng ta; những ai đón nhận Người, thì Người cho họ quyền trở nên con Thiên Chúa. Ha-lê-lui-a.",
+    "gospel": "Ga 1,1-18"
+  },
+  "sourceLink": "https://ktcgkpv.org/readings/mass-reading",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-732",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/12-31.json"
+}

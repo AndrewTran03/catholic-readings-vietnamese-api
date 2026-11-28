@@ -1,0 +1,18 @@
+{
+  "date": "2026-11-30",
+  "monthDay": "11/30",
+  "season": "Advent",
+  "source": "ktcgkpv",
+  "readings": {
+    "firstReading": "Rm 10,9-18",
+    "psalm": "Tv 18A,2-3.4-5ab (Đ. x. c.5a)",
+    "psalmRefrain": "Tiếng các ngài đã vang dội khắp hoàn cầu.",
+    "psalmText": "Đáp: Tiếng các ngài đã vang dội khắp hoàn cầu.\n1. Trời xanh tường thuật vinh quang Thiên Chúa, không trung loan báo việc tay Người làm. Ngày qua mách bảo cho ngày tới, đêm này kể lại với đêm kia.\n2. Chẳng một lời một lẽ, chẳng nghe thấy âm thanh, mà tiếng vang đã dội khắp hoàn cầu và thông điệp loan đi tới chân trời góc biển.",
+    "gospelAcclamation": "Mt 4,19",
+    "gospelAcclamationText": "Ha-lê-lui-a. Ha-lê-lui-a. Chúa nói: Các anh hãy theo tôi, tôi sẽ làm cho các anh thành những kẻ lưới người như lưới cá. Ha-lê-lui-a.",
+    "gospel": "Mt 4,18-22"
+  },
+  "sourceLink": "https://ktcgkpv.org/readings/mass-reading",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-701",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/11-30.json"
+}

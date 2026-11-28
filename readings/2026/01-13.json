@@ -1,0 +1,18 @@
+{
+  "date": "2026-01-13",
+  "monthDay": "1/13",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "1 Sm 1, 9-20",
+    "psalm": "1 Sm 2, 1. 4-5. 6-7. 8abcd",
+    "psalmRefrain": "Tâm hồn tôi nhảy mừng trong Chúa (c. 1a).",
+    "psalmText": "Đáp: Tâm hồn tôi nhảy mừng trong Chúa (c. 1a).\n1. Tâm hồn tôi nhảy mừng trong Chúa, và sức mạnh tôi được gia tăng trong Thiên Chúa tôi; miệng tôi mở rộng ra trước quân thù, vì tôi reo mừng việc Chúa cứu độ tôi.\n2. Chiếc cung những người chiến sĩ đã bị bẻ gãy, và người yếu đuối được mạnh khoẻ thêm. Những kẻ no nê phải làm thuê độ nhật, và những người đói khát khỏi phải làm thuê; người son sẻ thì sinh năm đẻ bảy, còn kẻ đông con nay phải héo tàn.\n3. Chúa làm cho chết và Chúa làm cho sống, Chúa đày xuống Âm phủ và Chúa dẫn ra. Chúa làm cho nghèo và làm cho giàu có, Chúa hạ xuống thấp và Chúa nâng lên cao.\n4. Từ nơi cát bụi, Chúa nâng người yếu đuối; từ chỗ phân nhơ, Chúa nhắc kẻ khó nghèo, để cho họ ngồi chung với các vương giả, và cho họ dự phần ngôi báu vinh quang.",
+    "gospelAcclamation": "x. 1 Tx 2:13",
+    "gospelAcclamationText": "Alleluia, alleluia! - Anh em hãy đón nhận lời Thiên Chúa, không phải như lời người phàm, nhưng như lời Thiên Chúa, đúng theo bản tính của lời ấy. - Alleluia.",
+    "gospel": "Mc 1, 21-28"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-398",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-398",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/01-13.json"
+}

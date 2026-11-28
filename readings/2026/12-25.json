@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-25",
+  "monthDay": "12/25",
+  "season": "Christmas",
+  "source": "ktcgkpv",
+  "readings": {
+    "firstReading": "Is 52,7-10",
+    "psalm": "Tv 97,1.2-3ab.3cd-4.5-6 (Đ. c.3cd)",
+    "psalmRefrain": "Toàn cõi đất này đã xem thấy ơn cứu độ của Thiên Chúa chúng ta.",
+    "psalmText": "Đáp: Toàn cõi đất này đã xem thấy ơn cứu độ của Thiên Chúa chúng ta.\n1. Hát lên mừng Chúa một bài ca mới, vì Người đã thực hiện bao kỳ công. Người chiến thắng nhờ bàn tay hùng mạnh, nhờ cánh tay chí thánh của Người.\n2. Chúa đã biểu dương ơn Người cứu độ, mặc khải đức công chính của Người trước mặt chư dân; Người đã nhớ lại ân tình và tín nghĩa dành cho nhà Ít-ra-en.\n3. Toàn cõi đất này đã xem thấy ơn cứu độ của Thiên Chúa chúng ta. Tung hô Chúa, hỡi toàn thể địa cầu, mừng vui lên, reo hò đàn hát.\n4. Đàn lên mừng Chúa khúc hạc cầm dìu dặt, nương khúc hạc cầm réo rắt giọng ca. Kèn thổi vang xen tiếng tù và, tung hô mừng Chúa, vị Quân Vương!",
+    "secondReading": "Hr 1,1-6",
+    "gospelAcclamationText": "Ha-lê-lui-a. Ha-lê-lui-a. Ngày thánh đã bừng lên chiếu rọi chúng ta, muôn dân hỡi, đến mà thờ lạy Chúa. Vì hôm nay, ánh huy hoàng rực rỡ, toả xuống khắp cõi trần. Ha-lê-lui-a.",
+    "gospel": "Ga 1,1-18"
+  },
+  "sourceLink": "https://ktcgkpv.org/readings/mass-reading",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-726",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/12-25.json",
+  "additionalMasses": [
+    {
+      "name": "Thánh lễ Rạng Đông",
+      "readings": {
+        "firstReading": "Is 62,11-12",
+        "psalm": "Tv 96,1 và 6.11-12",
+        "psalmRefrain": "Hôm nay chúng ta được ánh sáng bừng lên chiếu rọi vì Chúa đã giáng trần cứu độ chúng ta.",
+        "psalmText": "Đáp: Hôm nay chúng ta được ánh sáng bừng lên chiếu rọi vì Chúa đã giáng trần cứu độ chúng ta.\n1. Chúa là Vua hiển trị, hỡi địa cầu, hãy nhảy mừng lên, vui đi nào, ngàn muôn hải đảo! Trời xanh tuyên bố Người là Đấng chính trực, hết mọi dân được thấy vinh quang Người.\n2. Ánh sáng bừng lên chiếu rọi người công chính, niềm vui làm rạng rỡ kẻ lòng ngay. Trước nhan thánh Chúa, người công chính hãy vui mừng tưởng nhớ Thánh Danh mà dâng lời cảm tạ.",
+        "secondReading": "Tt 3,4-7",
+        "gospelAcclamation": "Lc 2,14",
+        "gospelAcclamationText": "Ha-lê-lui-a. Ha-lê-lui-a. Vinh danh Thiên Chúa trên trời, bình an dưới thế cho loài người Chúa thương. Ha-lê-lui-a.",
+        "gospel": "Lc 2,15-20"
+      }
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "date": "2026-03-23",
+  "monthDay": "3/23",
+  "season": "Lent",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Đn 13, 1-9. 15-17. 19-30. 33-62 (Bài dài)",
+    "psalm": "Tv 22, 1-3a. 3b-4. 5. 6",
+    "psalmRefrain": "Dù bước đi trong thung lũng tối, con không lo mắc nạn, vì Chúa ở cùng con",
+    "psalmText": "Đáp: Dù bước đi trong thung lũng tối, con không lo mắc nạn, vì Chúa ở cùng con\n1. Chúa chăn dắt tôi, tôi chẳng thiếu thốn chi; trên đồng cỏ xanh rì, Người thả tôi nằm nghỉ. Tới nguồn nước, chỗ nghỉ ngơi, Người hướng dẫn tôi; tâm hồn tôi, Người lo bồi dưỡng.\n2. Ngài dẫn tôi qua những con đường đoan chính, sở dĩ vì uy danh Người. (Lạy Chúa), dù bước đi trong thung lũng tối, con không lo mắc nạn, vì Chúa ở cùng con. Cây roi và cái gậy của Ngài, đó là điều an ủi lòng con.\n3. Chúa dọn ra cho con mâm cỗ, ngay trước mặt những kẻ đối phương. Đầu con thì Chúa xức dầu thơm, chén rượu con đầy tràn chan chứa.\n4. Lòng nhân từ và ân sủng Chúa theo tôi, hết mọi ngày trong đời sống; và trong nhà Chúa, tôi sẽ định cư cho tới thời gian rất ư lâu dài.",
+    "gospelAcclamation": "Ed 33:11",
+    "gospelAcclamationText": "Đức Chúa phán: Ta chẳng vui gì khi kẻ gian ác phải chết, nhưng vui khi nó thay đổi đường lối để được sống.",
+    "gospel": "Ga 8, 1-11"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-449",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-449",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/03-23.json"
+}

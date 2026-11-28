@@ -1,0 +1,18 @@
+{
+  "date": "2027-01-22",
+  "monthDay": "1/22",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "1 Cr 1,26-31",
+    "psalm": "Tv 22,1-3a.3b-4.5.6 (Đ. c.1)",
+    "psalmRefrain": "CHÚA là mục tử chăn dắt tôi, tôi chẳng thiếu thốn gì.",
+    "psalmText": "Đáp: CHÚA là mục tử chăn dắt tôi, tôi chẳng thiếu thốn gì.\n1.CHÚA là mục tử chăn dắt tôi, tôi chẳng thiếu thốn gì. Trong đồng cỏ xanh tươi, Người cho tôi nằm nghỉ. Người đưa tôi tới dòng nước trong lành và bổ sức cho tôi.\n2. Người dẫn tôi trên đường ngay nẻo chính vì danh dự của Người. Lạy CHÚA, dầu qua lũng âm u con sợ gì nguy khốn, vì có CHÚA ở cùng. Côn trượng Ngài bảo vệ, con vững dạ an tâm.\n3. CHÚA dọn sẵn cho con bữa tiệc ngay trước mặt quân thù. Đầu con, CHÚA xức đượm dầu thơm, ly rượu con đầy tràn chan chứa.\n4. Lòng nhân hậu và tình thương CHÚA ấp ủ tôi suốt cả cuộc đời, và tôi được ở đền Người những ngày tháng, những năm dài triền miên.",
+    "gospelAcclamation": "Ga 15,9b.5b",
+    "gospelAcclamationText": "Alleluia, alleluia! – CHÚA nói: “Anh em hãy ở lại trong tình thương của Thầy. Ai ở lại trong Thầy và Thầy ở lại trong người ấy, thì người ấy sinh nhiều hoa trái.” – Alleluia.",
+    "gospel": "Mt 13,44-46"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-755",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-755",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2027/01-22.json"
+}

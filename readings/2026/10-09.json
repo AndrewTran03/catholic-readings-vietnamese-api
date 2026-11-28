@@ -1,0 +1,18 @@
+{
+  "date": "2026-10-09",
+  "monthDay": "10/9",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Gl 3, 7-14",
+    "psalm": "Tv 110, 1-2. 3-4. 5-6",
+    "psalmRefrain": "Cho tới muôn đời Chúa vẫn nhớ lời minh ước (c. 5b).",
+    "psalmText": "Đáp: Cho tới muôn đời Chúa vẫn nhớ lời minh ước (c. 5b).\n1. Tôi sẽ ca tụng Chúa hết lòng, trong nhóm hiền nhân và trong Công hội. Vĩ đại thay công cuộc của Chúa tôi, thực đáng cho những người mến yêu quan tâm học hỏi!\n2. Công cuộc của Chúa là sự hùng vĩ oai nghiêm, và đức công minh của Người muôn đời tồn tại. Chúa đã làm những điều lạ lùng đáng nhớ, Người thực là Đấng nhân hậu từ bi.\n3. Chúa đã ban lương thực cho những ai tôn sợ Người, cho tới muôn đời Người vẫn nhớ lời minh ước. Chúa tỏ cho dân Người thấy công cuộc quyền năng của Người, hầu ban cho họ được phần sản nghiệp của chư dân.",
+    "gospelAcclamation": "Ga 12:31b-32",
+    "gospelAcclamationText": "Alleluia. Alleluia. Chúa nói: Giờ đây thủ lãnh thế gian này sắp bị tống ra ngoài! Phần tôi, một khi được giương cao lên khỏi mặt đất, tôi sẽ kéo mọi người lên với tôi. Alleluia.",
+    "gospel": "Lc 11, 15-26"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-649",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-649",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/10-09.json"
+}

@@ -1,0 +1,18 @@
+{
+  "date": "2026-08-18",
+  "monthDay": "8/18",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Ed 28, 1-10",
+    "psalm": "Đnl 32, 26-27ab. 27cd-28a. 30. 35cd-36ab",
+    "psalmRefrain": "Ta sẽ giết chết và sẽ làm cho sống lại (c. 39).",
+    "psalmText": "Đáp: Ta sẽ giết chết và sẽ làm cho sống lại (c. 39).\n1. Ta đã phán:\"Chúng đang ở đâu?\"Ta sẽ làm cho người ta không còn nhớ đến chúng. Nhưng vì giận quân thù, Ta đã giãn ra, kẻo quân thù chúng sẽ nhạo cười.\n2. Chúng sẽ nói rằng:\"Tay chúng ta cao cả, chẳng phải Chúa đã làm những sự này\". Dân này chẳng có lo lắng, và không có khôn ngoan chút nào.\n3. Bởi đâu một người lại đuổi theo nghìn người, hai người lại đuổi theo một vạn? Vậy chẳng phải vì Chúa đã bán chúng, và Chúa đã chẳng bỏ mặc chúng sao?\n4. Ngày tiêu diệt đã gần, và thời hẹn chóng đến. Chúa sẽ xét xử dân Người, và xót thương kẻ làm tôi Chúa.",
+    "gospelAcclamation": "2 Cr 8:9",
+    "gospelAcclamationText": "Alleluia, alleluia! - Đức Giêsu Kitô vốn giàu sang phú quý, nhưng đã trở nên khó nghèo, để lấy cái nghèo của mình mà làm cho anh em trở nên giàu có. - Alleluia.",
+    "gospel": "Mt 19, 23-30"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-597",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-597",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/08-18.json"
+}

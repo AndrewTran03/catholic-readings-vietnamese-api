@@ -1,0 +1,18 @@
+{
+  "date": "2026-10-29",
+  "monthDay": "10/29",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Ep 6, 10-20",
+    "psalm": "Tv 143, 1. 2. 9-10",
+    "psalmRefrain": "Ôi Đá Tảng của con, chúc tụng Chúa! (c. 1a).",
+    "psalmText": "Đáp: Ôi Đá Tảng của con, chúc tụng Chúa! (c. 1a).\n1. Ôi Đá Tảng của con, chúc tụng Chúa, là Đấng rèn luyện cho tay con biết đấu tranh, cho các ngón tay con thiện nghề chinh chiến.\n2. Chúa là Tình thương và là chiến luỹ, là Đấng phù trợ và giải phóng con, Chúa là khiên thuẫn, là chỗ con nương náu. Ngài bắt chư dân phải khuất phục con.\n3. Ôi Thiên Chúa, con sẽ ca mừng Ngài bài ca mới, với cây đàn mười dây con sẽ ca mừng Ngài, vì Ngài đã ban cho các vua chiến thắng, đã giải phóng Đavít là tôi tớ của Ngài.",
+    "gospelAcclamation": "x. Lc 19:38; 2:14",
+    "gospelAcclamationText": "Alleluia. Alleluia. Chúc tụng Đức Vua, Đấng ngự đến nhân danh Chúa! Bình an trên cõi trời cao, và vinh quang trên các tầng trời. Alleluia.",
+    "gospel": "Lc 13, 31-35"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-669",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-669",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/10-29.json"
+}

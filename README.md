@@ -1,2 +1,92 @@
-# catholic-readings-vietnamese-api
-Free REST API providing daily Catholic Mass readings, saints, and liturgical calendar data (for Vietnamese).
+# Catholic Readings Vietnamese API
+
+Free static JSON REST API for daily Vietnamese Catholic Mass readings hosted on GitHub Pages, inspired by [cpbjr/catholic-readings-api](https://github.com/cpbjr/catholic-readings-api) and aligned with the US Catholic (USCCB) liturgical calendar.
+
+- **Primary source (US-aligned):** [ktcgkpv.org](https://ktcgkpv.org/readings/mass-reading) — structured JSON over its rolling `-7..+45` day window. Each day is matched across `ktcgkpv`'s `mass_reading[]` and reading option arrays against `thanhlinh.net` (1st reading + Gospel book & chapter) so US and Vietnam calendar differences (e.g., Nov 24 Vietnamese Martyrs, Dec 3 St. Francis Xavier, local Saigon feasts) never break USCCB alignment.
+- **Backup & full-year source:** [thanhlinh.net](https://thanhlinh.net/) — full-year coverage, far-future lookahead beyond `+45` days, Holy Saturday / Easter Vigil, and Vietnam-vs-US divergence days.
+- **Stack:** Python (`requests` + `beautifulsoup4` only — no Playwright or database tooling).
+
+## Endpoints
+
+Base URL: `https://andrewtran03.github.io/catholic-readings-vietnamese-api/`
+
+- **Daily readings:** `GET /readings/{YYYY}/{MM-DD}.json`
+- **73-book crosswalk (USCCB / `ktcgkpv` / `thanhlinh`, with `PSA` `numberingSystem`):** `GET /mappings/bible_books.json`
+- **Coverage manifest:** `GET /readings/index.json`
+
+### Example Response (`/readings/2027/01-01.json`)
+
+```json
+{
+  "date": "2027-01-01",
+  "monthDay": "1/1",
+  "season": "Christmas",
+  "source": "ktcgkpv",
+  "readings": {
+    "firstReading": "Ds 6,22-27",
+    "psalm": "Tv 66,2-3.5.6 và 8 (Đ. c.2a)",
+    "psalmRefrain": "Nguyện Chúa Trời dủ thương và chúc phúc cho chúng con.",
+    "psalmText": "Đáp: Nguyện Chúa Trời dủ thương và chúc phúc cho chúng con.\n1. ...",
+    "secondReading": "Gl 4,4-7",
+    "gospelAcclamation": "Hr 1,1-2",
+    "gospelAcclamationText": "Ha-lê-lui-a. Ha-lê-lui-a. Thuở xưa, nhiều lần nhiều cách...",
+    "gospel": "Lc 2,16-21"
+  },
+  "sourceLink": "https://ktcgkpv.org/readings/mass-reading",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-733",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2027/01-01.json"
+}
+```
+
+### Special Liturgical Days & Source Formatting
+- **Holy Week** (Palm Sunday through Holy Saturday): labeled `"season": "Holy Week"`.
+- **Holy Saturday / Easter Vigil** (e.g., `/readings/2026/04-04.json`): `readings` extends with `secondPsalm*` through `seventhReading`/`seventhPsalm*` plus `epistle`.
+- **Christmas Eve (`12-24`) & Christmas Day (`12-25`)**: top-level `readings` matches USCCB (Morning Mass on `12-24`; Mass during the Day on `12-25`), and secondary Masses (`Lễ Vọng`, `Lễ Ban Đêm`, `Lễ Rạng Đông`) are included in `additionalMasses[]`.
+- **Cross-source formatting:** Check the `"source"` field (`"ktcgkpv"` vs. `"thanhlinh"`). `ktcgkpv` records use compact commas (`Ds 6,22-27`), append `(Đ. c.2a)` to `psalm`, and use `Ha-lê-lui-a` / KTCGKPV psalm wording; `thanhlinh` records use spaced commas (`Ds 6, 22-27`), omit `(Đ. ...)`, and use `Alleluia` / `thanhlinh.net` psalm wording. Both resolve cleanly via `mappings/bible_books.json`.
+
+## Repository Layout
+
+```text
+├── .github/workflows/
+│   ├── ci.yml                              # PR/push CI: ruff, pytest, validate.py
+│   └── update-readings.yml                 # Weekly sync: runs src/generate_${YEAR}_readings.py (+ Nov reminder issue)
+├── mappings/bible_books.json               # 73-book USCCB / ktcgkpv / thanhlinh crosswalk
+├── src/
+│   ├── overrides.json                      # Verified upstream thanhlinh.net typo fixes (checked for staleness)
+│   ├── scraper.py                          # Shared US-aligned ktcgkpv primary + thanhlinh backup scraper
+│   ├── generate_2026_readings.py           # 2026 yearly script (starts at loi-chua-368)
+│   ├── generate_2027_readings.py           # 2027 yearly script (starts at loi-chua-733)
+│   └── validate.py                         # Validates bible_books.json + all reading JSONs
+├── readings/                               # 2026/, 2027/, index.json
+└── tests/
+    ├── fixtures/                           # Real sanitized thanhlinh.net HTML snapshots
+    └── test_scraper.py                     # Unit & fixture tests
+```
+
+## Usage
+
+```bash
+python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
+
+# Run yearly generators
+PYTHONPATH=. .venv/bin/python src/generate_2026_readings.py
+PYTHONPATH=. .venv/bin/python src/generate_2027_readings.py
+
+# Validate, format, lint, and test
+PYTHONPATH=. .venv/bin/python src/validate.py
+.venv/bin/ruff format --line-length=120 --no-cache --check
+.venv/bin/ruff check
+PYTHONPATH=. .venv/bin/pytest -v
+```
+
+## GitHub Actions & Annual Maintenance
+
+- **CI (`.github/workflows/ci.yml`):** Runs `ruff`, `pytest`, and `src/validate.py` on every push and pull request.
+- **Weekly Sync (`.github/workflows/update-readings.yml`):** Runs every Sunday at `06:00 UTC` (decoupled from lint/test so style checks never block data updates). Uses Linux `date -u +%Y` to run `src/generate_${CURRENT_YEAR}_readings.py` (and `src/generate_${NEXT_YEAR}_readings.py` if present), validates with `src/validate.py`, and opens (or updates) a pull request from `bot/sync-readings` → `main` whenever `readings/` changes.
+- **Annual Reminder:** Starting in **November**, if `src/generate_${NEXT_YEAR}_readings.py` is missing, the workflow opens **one** GitHub Issue with the suggested `START_SLUG`. If `src/generate_${CURRENT_YEAR}_readings.py` is still missing on **January 1**, the workflow fails loudly as a safety net.
+- **Deployment Setup:** See [GITHUB_SETUP.md](GITHUB_SETUP.md) for step-by-step instructions to enable GitHub Pages, Actions PR creation, and `main` branch protection.
+
+## License & Liturgical Text Notice
+
+- **Code & Tooling:** Licensed under the [MIT License](LICENSE).
+- **Liturgical Texts:** Scripture citations are facts, while Vietnamese responsorial psalm and acclamation texts are cached from [ktcgkpv.org](https://ktcgkpv.org/) (*Nhóm Phiên Dịch Các Giờ Kinh Phụng Vụ*) and [thanhlinh.net](https://thanhlinh.net/) solely for personal, educational, and parish ministry reference. Those texts are **not** covered by the MIT License and remain the property of their respective copyright holders; copyright holders may open an issue to request prompt removal.

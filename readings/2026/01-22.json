@@ -1,0 +1,18 @@
+{
+  "date": "2026-01-22",
+  "monthDay": "1/22",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "1 Sm 18, 6-9; 19, 1-7",
+    "psalm": "Tv 55, 2-3. 9-10ab. 10c-11. 12-13",
+    "psalmRefrain": "Con tin cậy vào Thiên Chúa, con không kinh hãi (c. 5b).",
+    "psalmText": "Đáp: Con tin cậy vào Thiên Chúa, con không kinh hãi (c. 5b).\n1. Ôi Thiên Chúa, xin thương con, vì người ta chà đạp con, người ta luôn luôn đấu tranh và áp bức con. Những kẻ thù ghét con chà đạp con luôn mọi lúc, vì có nhiều người chiến đấu phản hại con.\n2. Con đường lưu vong của con, Ngài đã biết, lệ sầu của con đã được chứa trong bầu da của Ngài, chúng há chẳng được ghi trong sổ sách của Ngài ư? Hễ bao giờ con kêu cầu Chúa, lúc đó quân thù con sẽ tháo lui.\n3. Con biết chắc điều này là Thiên Chúa phù trợ con. Nhờ ơn Thiên Chúa là Đấng mà con ca tụng lời hứa, con tin cậy vào Thiên Chúa, con không kinh hãi, con người phàm kia làm chi hại được con.\n4. Ôi Thiên Chúa, con mắc nợ những điều con khấn cùng Ngài, con sẽ tiến Ngài lễ vật bằng lời ca tụng. Vì Ngài đã cứu mạng con thoát khỏi tử thần, và cứu chân con khỏi quỵ ngã, để con được tiến thân trước nhan Thiên Chúa, trong ánh thiều quang của cõi nhân sinh.",
+    "gospelAcclamation": "x. 2 Tm 1,10",
+    "gospelAcclamationText": "Alleluia, alleluia! - Đấng cứu độ chúng ta là Đức Giêsu Kitô đã tiêu diệt thần chết, và đã dùng Tin Mừng mà làm sáng tỏ phúc trường sinh. - Alleluia.",
+    "gospel": "Mc 3, 7-12"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-387",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-387",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/01-22.json"
+}

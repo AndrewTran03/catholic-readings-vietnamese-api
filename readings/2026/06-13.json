@@ -1,0 +1,18 @@
+{
+  "date": "2026-06-13",
+  "monthDay": "6/13",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "1 V 19, 19-21",
+    "psalm": "Tv 15, 1-2a và 5. 7-8. 9-10",
+    "psalmRefrain": "Lạy Chúa, Chúa là phần gia nghiệp của con (c. 5a).",
+    "psalmText": "Đáp: Lạy Chúa, Chúa là phần gia nghiệp của con (c. 5a).\n1. Xin bảo toàn con, lạy Chúa, vì con tìm nương tựa Chúa. Con thưa cùng Chúa: Ngài là Chúa tể con; Chúa là phần gia nghiệp và phần chén của con, chính Ngài nắm giữ vận mạng của con.\n2. Con chúc tụng Chúa vì đã ban cho con lời khuyên bảo, đó là điều lòng con tự nhủ, cả những lúc đêm khuya. Con luôn luôn đặt Chúa ở trước mặt con, vì Chúa ngự bên hữu con, con sẽ không nao núng.\n3. Bởi thế lòng con vui mừng và linh hồn con hoan hỉ, ngay cả đến xác thịt của con cũng nằm nghỉ an toàn, vì Chúa chẳng bỏ rơi linh hồn con trong âm phủ, cũng không để thánh nhân của Ngài thấy điều hư nát.",
+    "gospelAcclamation": "Tv 119:36a, 29b",
+    "gospelAcclamationText": "Alleluia, alleluia! - Lạy Thiên Chúa, xin hướng lòng con nghiêng về thánh ý, và thương ban cho con luật pháp Ngài. - Alleluia.",
+    "gospel": "Mt 5, 33-37"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-531",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-531",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/06-13.json"
+}

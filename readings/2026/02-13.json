@@ -1,0 +1,18 @@
+{
+  "date": "2026-02-13",
+  "monthDay": "2/13",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "1 V 11, 29-32; 12, 19",
+    "psalm": "Tv 80, 10-11ab. 12-13. 14-15",
+    "psalmRefrain": "Ta là Chúa, là Thiên Chúa của ngươi, ngươi hãy nghe Ta răn bảo (c. 11a & 9a).",
+    "psalmText": "Đáp: Ta là Chúa, là Thiên Chúa của ngươi, ngươi hãy nghe Ta răn bảo (c. 11a & 9a).\n1. Ở nơi ngươi đừng có một chúa tể nào khác cả, ngươi cũng đừng thờ tự một chúa tể ngoại lai: vì Ta là Chúa, là Thiên Chúa của ngươi, Ta đã đưa ngươi ra ngoài Ai-cập.\n2. Nhưng dân tộc của Ta chẳng có nghe lời Ta, Israel đã không vâng lời Ta răn bảo. Bởi thế nên Ta để mặc cho chúng cứng lòng để chúng sinh hoạt tuỳ theo sở thích.\n3. Phải chi dân tộc của Ta biết nghe lời Ta, Israel biết theo đường lối của Ta mà ăn ở: thì lập tức Ta sẽ triệt hạ kẻ thù của chúng, và để đập tan quân địch của chúng, Ta sẽ trở tay!",
+    "gospelAcclamation": "x. Cv 16:14b",
+    "gospelAcclamationText": "Alleluia – Alleluia –Lạy Chúa, xin mở lòng chúng con, để chúng con lắng nghe lời của Con Chúa. – Alleluia.",
+    "gospel": "Mc 7, 31-37"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-411",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-411",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/02-13.json"
+}

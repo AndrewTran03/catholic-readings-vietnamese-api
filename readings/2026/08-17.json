@@ -1,0 +1,18 @@
+{
+  "date": "2026-08-17",
+  "monthDay": "8/17",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Ed 24, 15-24",
+    "psalm": "Đnl 32, 18-19. 20. 21",
+    "psalmRefrain": "Ngươi đã bỏ Chúa, Đấng đã sinh ra ngươi (c. 8a).",
+    "psalmText": "Đáp: Ngươi đã bỏ Chúa, Đấng đã sinh ra ngươi (c. 8a).\n1. Ngươi đã bỏ Chúa, Đấng đã sinh ra ngươi; đã quên Chúa, Đấng tạo thành ngươi. Chúa đã thấy, và Người đã nổi cơn thịnh nộ: vì con trai, con gái Người đã trêu chọc Người.\n2. Chúa phán:\"Ta sẽ che giấu mặt Ta khỏi chúng, và nhìn xem tương lai chúng sẽ ra sao: vì là dòng giống ngỗ nghịch và là con bất hiếu.\n3.\"Chúng đã trêu chọc Ta bằng thứ chẳng phải là Chúa, đã lấy sự dối trá mà chọc giận Ta; Ta sẽ trêu chúng bằng thứ không phải là dân tộc, và sẽ dùng dân tộc dại dột làm cho chúng tức giận\".",
+    "gospelAcclamation": "Mt 5:3",
+    "gospelAcclamationText": "Alleluia, alleluia! - Phúc thay ai có tâm hồn nghèo khó, vì Nước Trời là của họ. - Alleluia.",
+    "gospel": "Mt 19, 16-22"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-596",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-596",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/08-17.json"
+}

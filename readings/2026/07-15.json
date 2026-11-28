@@ -1,0 +1,18 @@
+{
+  "date": "2026-07-15",
+  "monthDay": "7/15",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Is 10, 5-7. 13-16",
+    "psalm": "Tv 93, 5-6. 7-8. 9-10. 14-15",
+    "psalmRefrain": "Chúa sẽ không loại trừ dân tộc của Chúa (c. 14a).",
+    "psalmText": "Đáp: Chúa sẽ không loại trừ dân tộc của Chúa (c. 14a).\n1. Lạy Chúa, chúng chà đạp dân riêng Chúa, và làm khổ gia nghiệp của Ngài. Chúng bóp cổ khách kiều cư, người quả phụ, và chúng sát hại những kẻ mồ côi.\n2. Chúng nói rằng:\"Chúa không nhìn thấy, và Thiên Chúa nhà Giacóp cũng chẳng hay\". Đồ ngu xuẩn trong dân, các ngươi nên hiểu biết; lũ dại khờ, bao giờ các ngươi mới nhận ra?\n3. Đấng làm ra tai, há chẳng biết nghe? Đấng nặn ra mắt, há không nhìn thấy? Đấng giáo dục chư dân, há không sửa lỗi? Đấng dạy bảo thiên hạ, há chẳng thông minh?\n4. Vì Chúa sẽ không loại trừ dân tộc, và không bỏ rơi gia nghiệp của Người. Nhưng sự xét xử sẽ trở lại đường công chính, và mọi người lòng ngay sẽ thuận tình theo.",
+    "gospelAcclamation": "Mt 11:25",
+    "gospelAcclamationText": "Alleluia, alleluia! - Lạy Cha là Chúa Tể trời đất, con xin ngợi khen Cha, vì Cha đã mặc khải mầu nhiệm Nước Trời cho những người bé mọn. - Alleluia.",
+    "gospel": "Mt 11, 25-27"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-563",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-563",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/07-15.json"
+}

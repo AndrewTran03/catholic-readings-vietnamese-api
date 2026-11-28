@@ -1,0 +1,18 @@
+{
+  "date": "2026-06-02",
+  "monthDay": "6/2",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "2 Pr 3, 12-15a. 17-18",
+    "psalm": "Tv 89, 2. 3-4. 10. 14 và 16",
+    "psalmRefrain": "Thân lạy Chúa, Chúa là chỗ chúng con dung thân, từ đời nọ trải qua đời kia (c. 1).",
+    "psalmText": "Đáp: Thân lạy Chúa, Chúa là chỗ chúng con dung thân, từ đời nọ trải qua đời kia (c. 1).\n1. Ôi Thiên Chúa, trước khi núi non sinh đẻ, trước khi địa cầu và vũ trụ nở ra, tự thuở này qua thuở kia, vẫn có Ngài.\n2. Thực ngàn năm ở trước thiên nhan, tựa hồ như ngày hôm qua đã khuất, như một đêm thức giấc cầm canh. Chúa khiến con người trở về bụi đất, Ngài phán:\"Hãy trở về gốc, hỡi con người!\"\n3. Thọ kỳ của chúng con số niên bảy chục, nếu khoẻ mạnh ra thì được tám mươi, nhưng đa số là những năm lầm than và phù phiếm, bởi chúng mau qua và chúng con cũng bay theo.\n4. Xin cho chúng con sớm được no phỉ ân tình của Chúa, để chúng con mừng rỡ hân hoan trọn đời sống chúng con. Xin cho các bầy tôi nhìn thấy sự nghiệp của Chúa, và cho con cháu họ được thấy vinh quang Ngài.",
+    "gospelAcclamation": "Ep 1:17-18",
+    "gospelAcclamationText": "Alleluia, alleluia! - Xin Thân Phụ Đức Giêsu Kitô, Chúa chúng ta, soi trí mở lòng cho chúng ta thấy rõ, đâu là niềm hy vọng, mà ơn Người kêu gọi đem lại cho chúng ta. - Alleluia.",
+    "gospel": "Mc 12, 13-17"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-520",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-520",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/06-02.json"
+}

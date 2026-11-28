@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-05",
+  "monthDay": "12/5",
+  "season": "Advent",
+  "source": "ktcgkpv",
+  "readings": {
+    "firstReading": "Is 30,19-21.23-26",
+    "psalm": "Tv 146,1-2.3-4.5-6 (Đ. Is 30,18)",
+    "psalmRefrain": "Hạnh phúc thay mọi kẻ đợi chờ Chúa.",
+    "psalmText": "Đáp: Hạnh phúc thay mọi kẻ đợi chờ Chúa.\n1. Hãy ca ngợi Chúa đi! Đàn hát mừng Thiên Chúa chúng ta, thú vị dường nào! Được tán tụng Người, thoả tình biết mấy! Chúa là Đấng xây dựng lại Giê-ru-sa-lem, quy tụ dân Ít-ra-en tản lạc về.\n2. Người chữa trị bao cõi lòng tan vỡ, những vết thương, băng bó cho lành. Người ấn định con số các vì sao, và đặt tên cho từng ngôi một.\n3. Chúa chúng ta thật là cao cả, uy lực vô biên, trí tuệ khôn lường! Kẻ thấp hèn, Chúa nâng đỡ dậy, bọn gian ác, Người hạ xuống đất đen.",
+    "gospelAcclamation": "Is 33,22",
+    "gospelAcclamationText": "Ha-lê-lui-a. Ha-lê-lui-a. Đức Chúa là vị thẩm phán của chúng ta, là nhà lập pháp của chúng ta và là vua của chúng ta, chính Người sẽ cứu độ chúng ta. Ha-lê-lui-a.",
+    "gospel": "Mt 9,35 - 10,1.6-8"
+  },
+  "sourceLink": "https://ktcgkpv.org/readings/mass-reading",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-706",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/12-05.json"
+}

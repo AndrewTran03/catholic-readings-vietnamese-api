@@ -1,0 +1,18 @@
+{
+  "date": "2026-07-01",
+  "monthDay": "7/1",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Am 5, 14-15. 21-24",
+    "psalm": "Tv 49, 7. 8-9. 10-11. 12-13. 16bc-17",
+    "psalmRefrain": "Ai đi đường ngay thẳng, Ta chỉ cho biết ơn Thiên Chúa cứu độ (c. 23b).",
+    "psalmText": "Đáp: Ai đi đường ngay thẳng, Ta chỉ cho biết ơn Thiên Chúa cứu độ (c. 23b).\n1. Hỡi dân tộc của Ta, hãy nghe Ta nói; hỡi Israel, Ta sẽ chứng tỏ lời phản đối ngươi: Ta là Thiên Chúa, Đức Thiên Chúa của ngươi.\n2. Ta không khiển trách ngươi về chuyện dâng lễ vật, vì lễ toàn thiêu của ngươi đặt ở trước mặt Ta luôn. Ta không nhận từ nhà ngươi một con bò non, cũng không nhận từ đàn chiên ngươi những con dê đực.\n3. Vì ta sở hữu mọi muông thú sơn lâm, và muôn ngàn súc vật ở những miền non núi. Ta biết hết thảy mọi giống chim trời, và động vật sống nơi đồng ruộng, Ta cũng rõ.\n4. Nếu Ta đói, Ta không phải nói với ngươi, vì Ta là chủ địa cầu và mọi cái chứa đầy trong đó. Phải chăng Ta thèm ăn thịt bò, hay là Ta thèm uống tiết dê ư?\n5. Tại sao ngươi ưa kể ra những điều huấn lệnh, và miệng ngươi thường nói về minh ước của Ta? Ngươi là kẻ không ưa lời giáo huấn, và ném bỏ lời Ta lại sau lưng?",
+    "gospelAcclamation": "Gc 1:18",
+    "gospelAcclamationText": "Alleluia, alleluia. - Chúa Cha đã tự ý dùng lời chân lý mà sinh ra chúng ta, để chúng ta nên như của đầu mùa trong các thọ tạo của Người. - Alleluia.",
+    "gospel": "Mt 8,28-34"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-549",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-549",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/07-01.json"
+}

@@ -1,0 +1,18 @@
+{
+  "date": "2026-01-06",
+  "monthDay": "1/6",
+  "season": "Christmas",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "1 Ga 4, 7-10",
+    "psalm": "Tv 71, 2. 3-4ab. 7-8",
+    "psalmRefrain": "Lạy Chúa, muôn dân khắp mặt đất sẽ thờ lạy Chúa (x. c. 11).",
+    "psalmText": "Đáp: Lạy Chúa, muôn dân khắp mặt đất sẽ thờ lạy Chúa (x. c. 11).\n1. Lạy Chúa, xin ban quyền xét đoán khôn ngoan cho đức vua, và ban sự công chính cho hoàng tử, để người đoán xét dân Chúa cách công minh, và phân xử người nghèo khó cách chính trực.\n2. Ước gì núi non đem hòa bình cho dân, và đồi nổng đem lại sự công chính. Người sẽ bênh vực kẻ khiêm tốn trong dân, sẽ cứu thoát con cái người nghèo khó.\n3. Sự công chính và nền hòa bình viên mãn sẽ triển nở trong triều đại người, cho đến khi mặt trăng không còn chiếu sáng. Và người sẽ thống trị từ biển nọ đến biển kia, từ sông cái đến tận cùng trái đất.",
+    "gospelAcclamation": "Mt 4,18",
+    "gospelAcclamationText": "Alleluia, alleluia! - Chúa đã sai tôi đi loan báo Tin Mừng cho kẻ nghèo hèn, công bố cho kẻ bị giam cầm biết họ được tha. - Alleluia.",
+    "gospel": "Mc 6, 34-44"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-373",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-373",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/01-06.json"
+}

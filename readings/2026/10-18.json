@@ -1,0 +1,19 @@
+{
+  "date": "2026-10-18",
+  "monthDay": "10/18",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Is 45, 1. 4-6",
+    "psalm": "Tv 95, 1 và 3. 4-5. 7-8. 9-10a và c",
+    "psalmRefrain": "Hãy kính tặng Thiên Chúa quyền thế với vinh quang (c. 7b).",
+    "psalmText": "Đáp: Hãy kính tặng Thiên Chúa quyền thế với vinh quang (c. 7b).\n1. Hãy ca mừng Thiên Chúa bài ca mới, hãy ca mừng Thiên Chúa, hỡi toàn thể địa cầu. Hãy tường thuật vinh quang Chúa giữa chư dân, và phép lạ Người ở nơi vạn quốc.\n2. Vì Thiên Chúa, Người hùng vĩ và rất đáng ngợi khen, Người khả uý hơn mọi bậc chúa tể. Vì mọi chúa tể của chư dân là hư ảo, nhưng Thiên Chúa đã tác tạo trời xanh.\n3. Hãy kính tặng Thiên Chúa, hỡi người chư dân bá tánh, hãy kính tặng Thiên Chúa quyền thế với vinh quang, hãy kính tặng Thiên Chúa vinh quang xứng với danh Người. Hãy mang lễ vật, tiến vào hành lang nhà Chúa.\n4. Mặc lễ phục, thờ lạy Thiên Chúa. Toàn thể địa cầu, hãy run sợ trước thiên nhan, hãy công bố giữa chư dân rằng Thiên Chúa ngự trị. Người cai quản chư dân theo đường đoan chính.",
+    "secondReading": "1 Tx 1, 1-5b",
+    "gospelAcclamation": "Pl 2:15d, 16a",
+    "gospelAcclamationText": "Alleluia. Alleluia. Giữa thế gian, anh em phải chiếu sáng như những vì sao trên vòm trời, là làm sáng tỏ lời ban sự sống. Alleluia.",
+    "gospel": "Mt 22, 15-21"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-658",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-658",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/10-18.json"
+}

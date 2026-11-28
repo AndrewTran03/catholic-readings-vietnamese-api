@@ -1,0 +1,18 @@
+{
+  "date": "2026-09-28",
+  "monthDay": "9/28",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "G 1, 6-22",
+    "psalm": "Tv 16, 1. 2-3. 6-7",
+    "psalmRefrain": "Xin Chúa ghé tai về bên con, và xin nghe rõ tiếng con (c. 6ab).",
+    "psalmText": "Đáp: Xin Chúa ghé tai về bên con, và xin nghe rõ tiếng con (c. 6ab).\n1. Lạy Chúa, xin nghe điều chính nghĩa của con, xin để ý đến lời con kêu cứu, lắng tai nghe tiếng con thốt ra từ cặp môi chân thành!\n2. Từ cái nhìn của Chúa hãy diễn ra sự phán quyết về con: vì mắt Ngài thấy rõ điều chân chính. Nếu Ngài lục soát lòng con, nếu ban đêm Ngài thăm viếng, nếu Ngài thử con trong lửa, Ngài sẽ không gặp điều gian ác ở nơi con.\n3. Con kêu van Ngài, bởi Ngài nhậm lời con, lạy Chúa, xin ghé tai về bên con, xin nghe rõ tiếng con. Xin tỏ ra đức từ bi lạ lùng của Chúa, là Đấng giải thoát khỏi bọn đối phương, những ai tìm nương tựa tay hữu của Ngài.",
+    "gospelAcclamation": "Mc 10:45",
+    "gospelAcclamationText": "Alleluia. Alleluia. Con Người đến để phục vụ, và hiến mạng sống làm giá chuộc muôn người. Alleluia.",
+    "gospel": "Lc 9, 46-50"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-638",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-638",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/09-28.json"
+}

@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-12",
+  "monthDay": "12/12",
+  "season": "Advent",
+  "source": "ktcgkpv",
+  "readings": {
+    "firstReading": "Dcr 2,14-17",
+    "psalm": "Tv 44,11-12.14-15.16-17 (Đ. c.11a)",
+    "psalmRefrain": "Tôn nương hỡi, xin hãy nghe nào, đưa mắt nhìn và hãy lắng tai.",
+    "psalmText": "Đáp: Tôn nương hỡi, xin hãy nghe nào, đưa mắt nhìn và hãy lắng tai.\n1. Tôn nương hỡi, xin hãy nghe nào, đưa mắt nhìn và hãy lắng tai, quên dân tộc, quên đi nhà thân phụ. Sắc nước hương trời, Quân Vương sủng ái, hãy vào phục lạy: “Người là Chúa của bà.”\n2. Đẹp lộng lẫy, này đây công chúa, mặc xiêm y dệt gấm thêu vàng, phục sức huy hoàng, được dẫn tới Quân Vương, cùng các trinh nữ theo sau hầu cận.\n3. Lòng hoan hỷ, đoàn người tiến bước, vẻ tưng bừng, vào tận hoàng cung. Con cái ngài sẽ nối dòng tiên đế, ngài phong làm vương bá khắp trần gian.",
+    "gospelAcclamation": "x. Lc 1,28",
+    "gospelAcclamationText": "Ha-lê-lui-a. Ha-lê-lui-a. Kính chào Đức Ma-ri-a, Mẹ đầy ân sủng, Thiên Chúa ở cùng Mẹ, Mẹ có phúc hơn mọi người nữ. Ha-lê-lui-a.",
+    "gospel": "Lc 1,26-38"
+  },
+  "sourceLink": "https://ktcgkpv.org/readings/mass-reading",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-713",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/12-12.json"
+}

@@ -1,0 +1,18 @@
+{
+  "date": "2027-01-12",
+  "monthDay": "1/12",
+  "season": "Ordinary Time",
+  "source": "ktcgkpv",
+  "readings": {
+    "firstReading": "Hr 2,5-12",
+    "psalm": "Tv 8,2a và 5.6-7.8-9 (Đ. x. c.7)",
+    "psalmRefrain": "Chúa đã đặt Con Chúa làm chủ công trình tay Chúa sáng tạo.",
+    "psalmText": "Đáp: Chúa đã đặt Con Chúa làm chủ công trình tay Chúa sáng tạo.\n1. Lạy Đức Chúa là Chúa chúng con, lẫy lừng thay danh Chúa trên khắp cả địa cầu! Con người là chi, mà Chúa cần nhớ đến, phàm nhân là gì, mà Chúa phải bận tâm?\n2. Chúa cho con người chẳng thua kém thần linh là mấy, ban vinh quang danh dự làm mũ triều thiên, cho làm chủ công trình tay Chúa sáng tạo, đặt muôn loài muôn sự dưới chân:\n3. Nào chiên bò đủ loại, nào thú vật ngoài đồng, nào chim trời cá biển, mọi loài ngang dọc khắp trùng dương.",
+    "gospelAcclamation": "x. 1 Tx 2,13",
+    "gospelAcclamationText": "Ha-lê-lui-a. Ha-lê-lui-a. Anh em hãy đón nhận lời Thiên Chúa, không phải như lời người phàm, nhưng như lời Thiên Chúa, đúng theo bản tính của lời ấy. Ha-lê-lui-a.",
+    "gospel": "Mc 1,21-28"
+  },
+  "sourceLink": "https://ktcgkpv.org/readings/mass-reading",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-745",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2027/01-12.json"
+}

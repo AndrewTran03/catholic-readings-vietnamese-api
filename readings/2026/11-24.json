@@ -1,0 +1,18 @@
+{
+  "date": "2026-11-24",
+  "monthDay": "11/24",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Kh 14, 14-19",
+    "psalm": "Tv 95, 10. 11-12. 13",
+    "psalmRefrain": "Chúa ngự tới cai quản địa cầu (c. 13b).",
+    "psalmText": "Đáp: Chúa ngự tới cai quản địa cầu (c. 13b).\n1. Hãy công bố giữa chư dân rằng: Thiên Chúa ngự trị. Người giữ vững địa cầu cho nó khỏi lung lay; Người cai quản chư dân theo đường đoan chính.\n2. Trời xanh hãy vui mừng và địa cầu hãy hân hoan! Biển khơi và muôn vật trong đó hãy reo lên! Đồng nội và muôn loài trong đó hãy mừng vui! Các rừng cây hãy vui tươi hớn hở!\n3. Trước nhan Thiên Chúa: vì Người ngự tới, vì Người ngự tới cai quản địa cầu. Người sẽ cai quản địa cầu cách công minh và chư dân cách chân thành.",
+    "gospelAcclamation": "Kn 2:10c",
+    "gospelAcclamationText": "Alleluia. Alleluia. Chúa phán: Hãy trung thành cho đến chết, và Ta sẽ ban cho ngươi triều thiên sự sống. Alleluia.",
+    "gospel": "Lc 21, 5-11"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-695",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-695",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/11-24.json"
+}

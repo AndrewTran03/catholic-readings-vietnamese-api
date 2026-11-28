@@ -1,0 +1,18 @@
+{
+  "date": "2026-09-07",
+  "monthDay": "9/7",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "1 Cr 5, 1-8",
+    "psalm": "Tv 5, 5-6. 7. 12",
+    "psalmRefrain": "Lạy Chúa, xin dẫn con trong đức công minh (c. 9a).",
+    "psalmText": "Đáp: Lạy Chúa, xin dẫn con trong đức công minh (c. 9a).\n1. Chúa không phải là Chúa tể ưa điều gian ác, kẻ độc dữ không được cư trú nhà Ngài, đứa bất nhân không thể đứng trước thiên nhan. Chúa ghét những kẻ làm điều gian ác.\n2. Ngài tiêu diệt những đứa nói man; người độc ác và gian giảo, thì Chúa ghê tởm không nhìn.\n3. Nhưng hết thảy ai tìm đến Chúa sẽ mừng vui, họ sẽ hân hoan cho tới muôn đời. Chúa che chở họ, họ sẽ mừng vui bởi Chúa, đó là những kẻ yêu mến danh Ngài.",
+    "gospelAcclamation": "Ga 10:27",
+    "gospelAcclamationText": "Alleluia. Alleluia. Chúa nói: Chiên của tôi thì nghe tiếng tôi; tôi biết chúng, và chúng theo tôi. Alleluia.",
+    "gospel": "Lc 6, 6-11"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-617",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-617",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/09-07.json"
+}

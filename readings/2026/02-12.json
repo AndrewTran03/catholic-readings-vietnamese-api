@@ -1,0 +1,18 @@
+{
+  "date": "2026-02-12",
+  "monthDay": "2/12",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "1 V 11, 4-13",
+    "psalm": "Tv 105, 3-4. 35-36. 37 và 40",
+    "psalmRefrain": "Lạy Chúa, xin nhớ chúng con khi gia ân huệ cho dân Ngài (c. 4a).",
+    "psalmText": "Đáp: Lạy Chúa, xin nhớ chúng con khi gia ân huệ cho dân Ngài (c. 4a).\n1. Phúc cho ai tuân giữ những lời huấn lệnh, và luôn luôn thực thi điều công chính. Lạy Chúa, xin nhớ chúng con khi gia ân huệ cho dân Ngài; xin mang ơn cứu độ đến thăm viếng chúng con.\n2. Họ đã hoà mình với người chư dân, và học theo công việc chúng làm. Họ sùng bái tà thần của chúng, những tà thần đã hoá thành lưới dò hại họ.\n3. Họ đã giết những người con trai và con gái, để làm lễ cúng tế quỷ thần. Chúa đã bừng cơn thịnh nộ với dân tộc, và tởm ghét phần gia nghiệp của Ngài.",
+    "gospelAcclamation": "Gc 1:21bc",
+    "gospelAcclamationText": "Alleluia – Alleluia – Hãy khiêm tốn đón nhận Lời đã gieo vào lòng anh em; Lời ấy có sức cứu độ linh hồn anh em.– Alleluia.",
+    "gospel": "Mc 7, 24-30"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-410",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-410",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/02-12.json"
+}

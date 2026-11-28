@@ -1,0 +1,18 @@
+{
+  "date": "2026-11-20",
+  "monthDay": "11/20",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Kh 10, 8-11",
+    "psalm": "Tv 118, 14. 24. 72. 103. 111. 131",
+    "psalmRefrain": "Những lời sấm của Chúa ngon ngọt thay cho cổ họng con (c. 103a).",
+    "psalmText": "Đáp: Những lời sấm của Chúa ngon ngọt thay cho cổ họng con (c. 103a).\n1. Con vui vì đường lối lời Ngài nghiêm huấn, dường như được mọi thứ giàu sang.\n2. Vì lời nghiêm huấn của Ngài là điều con ưa thích, các thánh chỉ Ngài là những bậc cố vấn của con.\n3. Đối với con, luật pháp do miệng Chúa đáng chuộng hơn vàng bạc châu báu muôn ngàn.\n4. Những lời sấm của Ngài ngon ngọt thay cho cổ họng con, ngọt hơn cả mật ong đổ miệng con.\n5. Lời Ngài nghiêm huấn là sản nghiệp của con muôn đời, vì những điều đó khiến cho lòng con hoan hỉ.\n6. Con há miệng để hút nguồn sinh khí, vì con ham muốn những chỉ thị của Ngài.",
+    "gospelAcclamation": "Ga 10:27",
+    "gospelAcclamationText": "Alleluia. Alleluia. Chúa nói: Chiên của tôi thì nghe tiếng tôi; tôi biết chúng, và chúng theo tôi. Alleluia.",
+    "gospel": "Lc 19, 45-48"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-691",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-691",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/11-20.json"
+}

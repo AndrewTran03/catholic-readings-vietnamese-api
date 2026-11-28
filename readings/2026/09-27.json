@@ -1,0 +1,19 @@
+{
+  "date": "2026-09-27",
+  "monthDay": "9/27",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Ed 18, 25-28",
+    "psalm": "Tv 24, 4bc-5. 6-7. 8-9",
+    "psalmRefrain": "Lạy Chúa, xin hãy nhớ lòng thương xót của Chúa (c. 6a).",
+    "psalmText": "Đáp: Lạy Chúa, xin hãy nhớ lòng thương xót của Chúa (c. 6a).\n1. Lạy Chúa, xin chỉ cho con đường đi của Chúa; xin dạy bảo con về lối bước của Ngài. Xin hướng dẫn con trong chân lý và dạy bảo con, vì Chúa là Thiên Chúa cứu độ con, và con luôn luôn cậy trông vào Chúa.\n2. Lạy Chúa, xin hãy nhớ lòng thương xót của Ngài, lòng thương xót tự muôn đời vẫn có. Xin đừng nhớ lỗi lầm khi con còn trẻ và tội ác, nhưng hãy nhớ con theo lòng thương xót của Ngài, vì lòng nhân hậu của Ngài, thân lạy Chúa.\n3. Chúa nhân hậu và công minh, vì thế Ngài sẽ dạy cho con nhận biết đường lối. Ngài hướng dẫn kẻ khiêm cung trong đức công minh, dạy bảo người khiêm cung đường lối của Ngài.",
+    "secondReading": "Pl 2, 1- 5 (Hoặc 2: 1-11)",
+    "gospelAcclamation": "Ga 10:27",
+    "gospelAcclamationText": "Alleluia. Alleluia. Chúa nói: Chiên của tôi thì nghe tiếng tôi; tôi biết chúng, và chúng theo tôi. Alleluia.",
+    "gospel": "Mt 21, 28-32"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-637",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-637",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/09-27.json"
+}

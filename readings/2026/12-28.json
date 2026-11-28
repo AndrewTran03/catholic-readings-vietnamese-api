@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-28",
+  "monthDay": "12/28",
+  "season": "Christmas",
+  "source": "ktcgkpv",
+  "readings": {
+    "firstReading": "1 Ga 1,5 - 2,2",
+    "psalm": "Tv 123,2-3.4-5.7b-8 (Đ. c.7a)",
+    "psalmRefrain": "Hồn ta tựa cánh chim thoát lưới người đánh bẫy.",
+    "psalmText": "Đáp: Hồn ta tựa cánh chim thoát lưới người đánh bẫy.\n1. Nếu mà Chúa chẳng đỡ bênh ta, khi thiên hạ nhằm ta xông tới, hẳn là họ đã nuốt sống ta rồi, lúc đùng đùng giận ta như vậy;\n2. hẳn là nước đã cuốn ta đi, dòng thác lũ dâng lên ngập đầu ngập cổ; hẳn là nước cuồn cuộn đã dâng lên ngập cổ ngập đầu.\n3. Lưới giăng đã đứt rồi, thế là ta thoát nạn. Ta được phù hộ là nhờ danh thánh Chúa, Đấng đã dựng nên cả đất trời.",
+    "gospelAcclamationText": "Ha-lê-lui-a. Ha-lê-lui-a. Lạy Thiên Chúa, chúng con xin ca ngợi hát mừng, tuyên xưng Ngài là Đức Chúa. Lạy Chúa, đoàn tử đạo quang huy hùng dũng, máu đào đổ ra minh chứng về Ngài. Ha-lê-lui-a.",
+    "gospel": "Mt 2,13-18"
+  },
+  "sourceLink": "https://ktcgkpv.org/readings/mass-reading",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-729",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/12-28.json"
+}

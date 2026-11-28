@@ -1,0 +1,18 @@
+{
+  "date": "2026-05-04",
+  "monthDay": "5/4",
+  "season": "Easter",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Cv 14, 5-17",
+    "psalm": "Tv 113B, 1-2. 3-4. 15-16",
+    "psalmRefrain": "Lạy Chúa, không phải cho chúng con, nhưng xin cho danh Ngài rạng sáng (c. 1).",
+    "psalmText": "Đáp: Lạy Chúa, không phải cho chúng con, nhưng xin cho danh Ngài rạng sáng (c. 1).\n1. Không phải cho chúng con, lạy Chúa, không phải cho chúng con, nhưng xin cho danh Ngài rạng sáng, vì đức từ bi, vì lòng trung tín của Ngài. Tại sao Chúa để chư dân người ta nói:\"Thiên Chúa của bọn này ở đâu?\"\n2. Thiên Chúa chúng tôi ngự trên trời, phàm điều chi Ngài ưng ý, Ngài đã thực thi. Thần tượng của họ bằng bạc với vàng, đó là sự vật do tay loài người tác tạo.\n3. Anh em đã được Chúa ban phúc lành, Chúa là Đấng đã tạo thành trời đất. Trời là trời của Chúa, còn đất thì Chúa đã tặng con cái loài người.",
+    "gospelAcclamation": "Ga 14:26",
+    "gospelAcclamationText": "Alleluia, alleluia! - Thánh Thần sẽ dạy anh em mọi điều, và sẽ làm cho anh em nhớ lại mọi điều Thầy đã nói với anh em. - Alleluia.",
+    "gospel": "Ga 14, 21-26"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-491",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-491",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/05-04.json"
+}

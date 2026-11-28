@@ -1,0 +1,17 @@
+{
+  "date": "2027-01-27",
+  "monthDay": "1/27",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Hr 10,11-18",
+    "psalm": "Tv 109,1.2.3.4 (Đ. c.4b)",
+    "psalmRefrain": "Muôn thuở, Con là Thượng Tế theo phẩm trật Men-ki-xê-đê.",
+    "psalmText": "Đáp: Muôn thuở, Con là Thượng Tế theo phẩm trật Men-ki-xê-đê.\n1. Sấm ngôn của ĐỨC CHÚA ngỏ cùng CHÚA Thượng tôi: “Bên hữu Cha đây, Con lên ngự trị, để rồi bao địch thù, Cha sẽ đặt làm bệ dưới chân con.”\n2. Từ Xi-on, ĐỨC CHÚA sẽ mở rộng quyền vương đế của Ngài: Giữa lòng địch quân, xin Ngài làm bá chủ.\n3. ĐỨC CHÚA phán bảo rằng: “Ngày đăng quang con nắm quyền thủ lãnh, vẻ huy hoàng rực rỡ tựa thần linh. Ngay trước lúc hừng đông xuất hiện,\ntự lòng Cha, Cha đã sinh ra Con.”\n4. ĐỨC CHÚA đã một lần thề ước, Người sẽ chẳng rút lời, rằng: “Muôn thuở, Con là Thượng Tế theo phẩm trật Men-ki-xê-đê.”",
+    "gospelAcclamationText": "Alleluia. Alleluia. Hạt giống là lời THIÊN CHÚA, người gieo giống là Đức Ki-tô. Ai tuân giữ lời Người sẽ muôn đời tồn tại. Alleluia.",
+    "gospel": "Mc 4,1-20"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-760",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-760",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2027/01-27.json"
+}

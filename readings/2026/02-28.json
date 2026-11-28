@@ -1,0 +1,18 @@
+{
+  "date": "2026-02-28",
+  "monthDay": "2/28",
+  "season": "Lent",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Đnl 26, 16-19",
+    "psalm": "Tv 118, 1-2. 4-5. 7-8",
+    "psalmRefrain": "Phúc cho những ai tiến thân trong Luật pháp của Chúa",
+    "psalmText": "Đáp: Phúc cho những ai tiến thân trong Luật pháp của Chúa\n1. Phúc cho những ai theo đường lối tinh toàn, họ tiến thân trong Luật pháp của Chúa. Phúc cho những ai giữ lời Ngài nghiêm huấn, những người đó tận tâm kiếm tìm Ngài.\n2. Phần Chúa, Ngài ban bố những huấn lệnh, cốt để người ta tuân giữ hết sức ân cần. Nguyện cho đường lối của con vững chắc, để tuân giữ các thánh chỉ của Ngài.\n3. Con ca tụng Chúa với lòng đoan chính, khi học hỏi những thánh dụ của Ngài. Thánh chỉ của Chúa, con tuân giữ, xin Chúa đừng triệt để bỏ rơi con!",
+    "gospelAcclamation": "2 Cr 6:2b",
+    "gospelAcclamationText": "Đây là thời Thiên Chúa thi ân, đây là ngày Thiên Chúa cứu độ.",
+    "gospel": "Mt 5, 43-48"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-426",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-426",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/02-28.json"
+}

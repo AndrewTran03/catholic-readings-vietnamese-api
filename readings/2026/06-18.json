@@ -1,0 +1,18 @@
+{
+  "date": "2026-06-18",
+  "monthDay": "6/18",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Hc 48, 1-15 (Hl 1-14)",
+    "psalm": "Tv 96, 1-2. 3-4. 5-6. 7",
+    "psalmRefrain": "Người hiền đức, hãy mừng vui trong Chúa (c. 12a).",
+    "psalmText": "Đáp: Người hiền đức, hãy mừng vui trong Chúa (c. 12a).\n1. Chúa hiển trị, địa cầu hãy hân hoan, hải đảo muôn ngàn, hãy mừng vui. Mây khói và sương mù bao toả chung quanh, công minh chính trực là nền kê ngai báu.\n2. Một làn lửa đi trước thiên nhan, để đốt những quân đối nghịch chung quanh Chúa. Chớp của Người sáng rực cõi trần, địa cầu xem thấy và run rẩy sợ hãi.\n3. Núi non vỡ lở như mẩu sáp ong trước thiên nhan, trước thiên nhan Chúa tể toàn cõi đất. Trời xanh loan truyền sự công minh Chúa, và chư dân được thấy vinh hiển của Người.\n4. Hãy hổ ngươi tất cả những ai phụng thờ hình ảnh, những ai khoe khoang về thần tượng, bao nhiêu chúa tể hãy cúc cung bái lạy Người.",
+    "gospelAcclamation": "Rm 8:15bc",
+    "gospelAcclamationText": "Alleluia, alleluia! - Anh em đã nhận được Thần Khí làm cho nên nghĩa tử, nhờ đó chúng ta được kêu lên rằng:\"Áp-ba! Cha ơi.\"- Alleluia.",
+    "gospel": "Mt 6, 7-15"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-536",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-536",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/06-18.json"
+}

@@ -1,0 +1,18 @@
+{
+  "date": "2026-01-24",
+  "monthDay": "1/24",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "2 Sm 1, 1-4, 11-12. 19. 23-27",
+    "psalm": "Tv 79, 2-3. 5-7",
+    "psalmRefrain": "Lạy Chúa, xin tỏ thiên nhan hiền từ Chúa ra, hầu cho chúng con được ơn cứu sống (c. 4b)",
+    "psalmText": "Đáp: Lạy Chúa, xin tỏ thiên nhan hiền từ Chúa ra, hầu cho chúng con được ơn cứu sống (c. 4b)\n1. Lạy Đấng chăn dắt của Israel, xin hãy lắng tai! Chúa là Đấng chăn dẫn Giuse như thể bầy chiên. Chúa ngự trên các Vệ Binh Thần, xin hiện ra trong sáng láng, trước mặt con cháu Ephraim, Bengiamin và Manassê. Xin thức tỉnh quyền năng của Chúa, và ngự tới để cứu độ chúng con.\n2. Lạy Chúa thiên binh, Chúa còn thịnh nộ tới bao giờ, bởi vì dân Chúa đang dâng lời khẩn nguyện? Chúa nuôi chúng con bằng cơm bánh trộn giọt châu, và cho chúng con uống bằng nước mắt chảy tràn trề. Chúa biến chúng con thành miếng mồi cho lân bang tranh chấp, và quân thù phỉ báng chúng con.",
+    "gospelAcclamation": "x. Cv 16:14b",
+    "gospelAcclamationText": "Alleluia, alleluia! - Lạy Chúa, xin mở lòng chúng con, để chúng con lắng nghe lời của Con Chúa. - Alleluia.",
+    "gospel": "Mc 3, 20-21"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-389",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-389",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/01-24.json"
+}

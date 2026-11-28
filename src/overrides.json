@@ -1,0 +1,61 @@
+{
+  "description": "Verified citation overrides for upstream thanhlinh.net pages with omitted or typoed citation headings.",
+  "thanhlinh": [
+    {
+      "slug": 370,
+      "date": "2026-01-03",
+      "field": "firstReading",
+      "expectedRaw": "1 Ga 2,29-3,",
+      "override": "1 Ga 2, 29 - 3, 6",
+      "reason": "Upstream thanhlinh.net heading truncated verse 6 (USCCB: 1 John 2:29-3:6)."
+    },
+    {
+      "slug": 379,
+      "date": "2026-01-14",
+      "field": "firstReading",
+      "expectedRaw": "Sm 3, 1-10. 19-20",
+      "override": "1 Sm 3, 1-10. 19-20",
+      "reason": "Upstream thanhlinh.net heading omitted book number '1' (1 Samuel 3:1-10, 19-20)."
+    },
+    {
+      "slug": 391,
+      "date": "2026-01-26",
+      "field": "gospelAcclamation",
+      "expectedRaw": "x 2 Tm 1 1:10",
+      "override": "x. 2 Tm 1, 10",
+      "reason": "Upstream thanhlinh.net heading had stray duplicated chapter digit '1'."
+    },
+    {
+      "slug": 441,
+      "date": "2026-03-15",
+      "field": "firstReading",
+      "expectedRaw": "Sm 16, 1b. 6-7. 10-13a",
+      "override": "1 Sm 16, 1b. 6-7. 10-13a",
+      "reason": "Upstream thanhlinh.net heading omitted book number '1' (1 Samuel 16:1b, 6-7, 10-13a)."
+    },
+    {
+      "slug": 577,
+      "date": "2026-07-29",
+      "field": "psalm",
+      "expectedRaw": null,
+      "override": "Tv 33, 2-3. 4-5. 6-7. 8-9",
+      "reason": "Upstream thanhlinh.net page has bare 'Ðáp Ca' heading with no citation."
+    },
+    {
+      "slug": 676,
+      "date": "2026-11-05",
+      "field": "gospelAcclamation",
+      "expectedRaw": "11:28",
+      "override": "Mt 11, 28",
+      "reason": "Upstream thanhlinh.net heading omitted book abbreviation 'Mt' (Matthew 11:28)."
+    },
+    {
+      "slug": 727,
+      "date": "2026-12-26",
+      "field": "firstReading",
+      "expectedRaw": null,
+      "override": "Cv 6, 8-10; 7, 54-59",
+      "reason": "Upstream thanhlinh.net page has bare 'Bài Ðọc I:' heading with no citation (St. Stephen)."
+    }
+  ]
+}

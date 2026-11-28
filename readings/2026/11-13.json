@@ -1,0 +1,18 @@
+{
+  "date": "2026-11-13",
+  "monthDay": "11/13",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "2 Ga 4-9",
+    "psalm": "Tv 118, 1. 2. 10. 11. 17. 18",
+    "psalmRefrain": "Phúc đức những ai tiến thân trong luật pháp của Chúa (c. 1b).",
+    "psalmText": "Đáp: Phúc đức những ai tiến thân trong luật pháp của Chúa (c. 1b).\n1. Phúc đức những ai theo đường lối tinh toàn, họ tiến thân trong luật pháp của Chúa.\n2. Phúc đức những ai giữ lời Ngài nghiêm huấn, những người đó tận tâm kiếm tìm Ngài.\n3. Với tất cả tâm can con tìm Chúa, xin chớ để con lạc xa chỉ thị Ngài.\n4. Con chôn cất trong lòng lời răn của Chúa, để con không phạm tội phản nghịch Ngài.\n5. Xin gia ân cho tôi tớ Ngài được sống, để tuân giữ những lời Ngài răn.\n6. Xin mở rộng tầm con mắt của con, để quan chiêm những điều kỳ diệu trong luật Chúa.",
+    "gospelAcclamation": "Lc 21:28",
+    "gospelAcclamationText": "Alleluia. Alleluia. Anh em hãy đứng thẳng và ngẩng đầu lên, vì anh em sắp được cứu chuộc. Alleluia.",
+    "gospel": "Lc 17, 26-37"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-684",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-684",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/11-13.json"
+}

@@ -1,0 +1,19 @@
+{
+  "date": "2027-01-01",
+  "monthDay": "1/1",
+  "season": "Christmas",
+  "source": "ktcgkpv",
+  "readings": {
+    "firstReading": "Ds 6,22-27",
+    "psalm": "Tv 66,2-3.5.6 và 8 (Đ. c.2a)",
+    "psalmRefrain": "Nguyện Chúa Trời dủ thương và chúc phúc cho chúng con.",
+    "psalmText": "Đáp: Nguyện Chúa Trời dủ thương và chúc phúc cho chúng con.\n1. Nguyện Chúa Trời dủ thương và chúc phúc, xin toả ánh tôn nhan rạng ngời trên chúng con, cho cả hoàn cầu biết đường lối Chúa, và muôn nước biết ơn cứu độ của Ngài.\n2. Ước gì muôn nước reo hò mừng rỡ, vì Chúa cai trị cả hoàn cầu theo lẽ công minh, Người cai trị muôn nước theo đường chính trực và lãnh đạo muôn dân trên mặt đất này.\n3. Ước gì chư dân cảm tạ Ngài, lạy Thiên Chúa, chư dân phải đồng thanh cảm tạ Ngài. Nguyện Chúa Trời ban phúc lộc cho ta! Ước chi toàn cõi đất kính sợ Người!",
+    "secondReading": "Gl 4,4-7",
+    "gospelAcclamation": "Hr 1,1-2",
+    "gospelAcclamationText": "Ha-lê-lui-a. Ha-lê-lui-a. Thuở xưa, nhiều lần nhiều cách, Thiên Chúa đã phán dạy cha ông chúng ta qua các ngôn sứ; nhưng vào thời sau hết này, Thiên Chúa đã phán dạy chúng ta qua Thánh Tử. Ha-lê-lui-a.",
+    "gospel": "Lc 2,16-21"
+  },
+  "sourceLink": "https://ktcgkpv.org/readings/mass-reading",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-733",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2027/01-01.json"
+}

@@ -1,0 +1,18 @@
+{
+  "date": "2026-02-24",
+  "monthDay": "2/24",
+  "season": "Lent",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Is 55, 10-11",
+    "psalm": "Tv 33, 4-5. 6-7. 16-17. 18-19",
+    "psalmRefrain": "Chúa cứu người hiền đức khỏi mọi nỗi âu lo",
+    "psalmText": "Đáp: Chúa cứu người hiền đức khỏi mọi nỗi âu lo\n1. Các bạn hãy cùng tôi ca ngợi Chúa, cùng nhau ta hãy tán tạ danh Người. Tôi cầu khẩn Chúa, Chúa đã nhậm lời, và Người đã cứu tôi khỏi mọi điều lo sợ.\n2. Hãy nhìn về Chúa để các bạn vui tươi, và các bạn khỏi hổ ngươi bẽ mặt. Kìa người đau khổ cầu cứu và Chúa đã nghe, và Người đã cứu họ khỏi mọi điều tai nạn.\n3. Chúa để mắt coi người hiền đức, và tai Người lắng nghe tiếng họ cầu. Chúa ra mặt chống người làm ác, để tẩy trừ di tích chúng nơi trần ai.\n4. Người hiền đức kêu cầu và Chúa nghe lời họ, Người cứu họ khỏi mọi nỗi âu lo. Chúa gần gũi những kẻ đoạn trường, và cứu chữa những tâm hồn đau thương dập nát.",
+    "gospelAcclamation": "Mt 4:4b",
+    "gospelAcclamationText": "Người ta sống, không chỉ nhờ cơm bánh, nhưng còn nhờ mọi lời miệng Thiên Chúa phán ra.",
+    "gospel": "Mt 6, 7-15"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-422",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-422",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/02-24.json"
+}

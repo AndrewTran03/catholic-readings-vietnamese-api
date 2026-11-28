@@ -1,0 +1,18 @@
+{
+  "date": "2026-04-10",
+  "monthDay": "4/10",
+  "season": "Easter",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Cv 4, 1-12",
+    "psalm": "Tv 117, 1-2 và 4. 22-24. 25-27a",
+    "psalmRefrain": "Phiến đá mà những người thợ xây loại bỏ, đã biến nên tảng đá góc tường",
+    "psalmText": "Đáp: Phiến đá mà những người thợ xây loại bỏ, đã biến nên tảng đá góc tường\n1. Hãy cảm tạ Chúa, vì Chúa hảo tâm, vì đức từ bi của Người muôn thuở. Hỡi nhà Ít-ra-en, hãy xướng lên: “Đức từ bi của Người muôn thuở”. Hỡi những người tôn sợ Chúa, hãy xướng lên: “Đức từ bi của Người muôn thuở”.\n2. Phiến đá mà những người thợ xây loại bỏ, đã biến nên tảng đá góc tường. Việc đó đã do Chúa làm ra, việc đó kỳ diệu trước mắt chúng ta. Đây là ngày Chúa đã thực hiện, chúng ta hãy mừng rỡ hân hoan về ngày đó.\n3. Thân lạy Chúa, xin gia ơn cứu độ; thân lạy Chúa, xin ban cho đời sống phồn vinh. Phúc đức cho Đấng nhân danh Chúa mà đến; từ nhà Chúa, chúng tôi cầu phúc cho chư vị. Chúa là Thiên Chúa và đã soi sáng chúng tôi.",
+    "gospelAcclamation": "Tv 118:24",
+    "gospelAcclamationText": "Alleluia, alleluia! – Đây là ngày Chúa đã làm ra, nào ta hãy vui mừng hoan hỷ – Alleluia.",
+    "gospel": "Ga 21, 1-14"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-467",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-467",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/04-10.json"
+}

@@ -1,0 +1,18 @@
+{
+  "date": "2026-06-04",
+  "monthDay": "6/4",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "2 Tm 2, 8-15",
+    "psalm": "Tv 24, 4bc-5ab. 8-9. 10 và 14.",
+    "psalmRefrain": "Lạy Chúa, xin chỉ cho con đường đi của Chúa (c. 4b).",
+    "psalmText": "Đáp: Lạy Chúa, xin chỉ cho con đường đi của Chúa (c. 4b).\n1. Lạy Chúa, xin chỉ cho con đường đi của Chúa, xin dạy bảo con về lối bước của Ngài. xin hướng dẫn con trong chân lý và dạy bảo con, vì Chúa là Thiên Chúa cứu độ con.\n2. Chúa nhân hậu và công minh, vì thế Ngài sẽ dạy cho tội nhân hay đường lối. Ngài hướng dẫn kẻ khiêm cung trong đức công minh, dạy bảo người khiêm cung đường lối của Ngài.\n3. Tất cả đường nẻo Chúa là ân sủng và trung thành, dành cho những ai giữ minh ước và điều răn Chúa. Chúa thân mật với những ai tôn sợ Chúa, và tỏ cho họ biết lời minh ước của Ngài.",
+    "gospelAcclamation": "x. 2 Tm 1:10",
+    "gospelAcclamationText": "Alleluia, alleluia! - Đấng Cứu Độ chúng ta là Đức Giêsu Kitô đã tiêu diệt thần chết, và đã dùng Tin Mừng mà làm sáng tỏ phúc trường sinh. - Alleluia.",
+    "gospel": "Mc 12, 28b-34"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-522",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-522",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/06-04.json"
+}

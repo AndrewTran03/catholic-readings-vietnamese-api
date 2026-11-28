@@ -1,0 +1,19 @@
+{
+  "date": "2026-04-03",
+  "monthDay": "4/3",
+  "season": "Holy Week",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Is 52, 13-53, 12",
+    "psalm": "Tv 30, 2 và 6. 12-13. 15-16. 17 và 25",
+    "psalmRefrain": "Lạy Cha, con phó linh hồn con trong tay Cha",
+    "psalmText": "Đáp: Lạy Cha, con phó linh hồn con trong tay Cha\n1. Lạy Chúa, con tìm đến nương nhờ Ngài, xin đừng để con muôn đời tủi hổ, vì đức công minh Ngài, xin cứu chữa con! Con phó thác tâm hồn trong tay Chúa, lạy Chúa, lạy Thiên Chúa trung thành, xin cứu chữa con.\n2. Con trở nên đồ ô nhục đối với những người thù, nên trò cười cho khách lân bang, và mối lo sợ cho người quen biết; gặp con ngoài đường, họ tránh xa con. Con bị người ta quên, không để ý tới, dường như đã chết, con đã trở nên như cái bình bị vỡ tan.\n3. Phần con, lạy Chúa, con tin cậy ở Ngài, con kêu lên: Ngài là Thiên Chúa của con! Vận mạng con ở trong tay Ngài, xin cứu gỡ con khỏi tay quân thù và những người bách hại.\n4. Xin cho tôi tớ Chúa được thấy long nhan dịu hiền, xin cứu sống con theo lượng từ bi của Chúa. Lòng chư vị hãy can trường mạnh bạo, hết thảy chư vị là người cậy trông ở Chúa.",
+    "secondReading": "Hr 4, 14-16; 5, 7-9",
+    "gospelAcclamation": "Pl 2:8-9",
+    "gospelAcclamationText": "Chúa Kitô vì chúng ta đã vâng lời cho đến chết, và chết trên thập giá. Vì thế, Thiên Chúa đã tôn vinh Người, và ban cho Người một danh hiệu vượt trên mọi danh hiệu.",
+    "gospel": "Ga 18, 1 – 19, 42"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-460",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-460",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/04-03.json"
+}

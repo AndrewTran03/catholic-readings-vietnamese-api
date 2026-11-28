@@ -1,0 +1,18 @@
+{
+  "date": "2026-08-04",
+  "monthDay": "8/4",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Gr 30, 1-2. 12-15. 18-22",
+    "psalm": "Tv 101, 16-18. 19-21. 29 và 22-23",
+    "psalmRefrain": "Chúa tái lập Sion, và xuất hiện trong vinh quang xán lạn (c. 17).",
+    "psalmText": "Đáp: Chúa tái lập Sion, và xuất hiện trong vinh quang xán lạn (c. 17).\n1. Lạy Chúa, muôn dân sẽ kính tôn danh thánh Chúa, và mọi vua trên địa cầu sẽ quý trọng vinh quang Ngài, khi Chúa sẽ tái lập Sion, Chúa xuất hiện trong vinh quang xán lạn. Chúa sẽ đoái nghe lời nguyện kẻ túng nghèo, và không chê lời họ kêu van.\n2. Những điều này được ghi lại cho thế hệ mai sau, và dân tộc được tác tạo sẽ ca tụng Thiên Chúa. Từ thánh điện cao sang Chúa đã đoái nhìn, từ trời cao Chúa đã nhìn xuống trần thế, để nghe tiếng than khóc của tù nhân, để giải thoát kẻ bị lên án tử.\n3. Con cháu của bầy tôi Chúa sẽ được an cư, và miêu duệ chúng sẽ tồn tại trước thiên nhan, để người ta truyền bá danh Chúa tại Sion, và lời khen ngợi Chúa ở Giêrusalem, khi chư dân cùng nhau quy tụ, và các vua nhóm họp để phụng thờ Chúa.",
+    "gospelAcclamation": "Ga 1:49b",
+    "gospelAcclamationText": "Alleluia, alleluia! - Thưa Thầy, chính Thầy là Con Thiên Chúa, chính Thầy là Vua Ít-ra-en. - Alleluia.",
+    "gospel": "Mt 14, 22-36"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-583",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-583",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/08-04.json"
+}

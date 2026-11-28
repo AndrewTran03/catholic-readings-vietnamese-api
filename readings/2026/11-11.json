@@ -1,0 +1,18 @@
+{
+  "date": "2026-11-11",
+  "monthDay": "11/11",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Tt 3, 1-7",
+    "psalm": "Tv 22, 1-3a. 3b-4. 5. 6",
+    "psalmRefrain": "Chúa chăn nuôi tôi, tôi chẳng thiếu thốn chi (c. 1).",
+    "psalmText": "Đáp: Chúa chăn nuôi tôi, tôi chẳng thiếu thốn chi (c. 1).\n1. Chúa chăn nuôi tôi, tôi chẳng thiếu thốn chi; trên đồng cỏ xanh rì, Người thả tôi nằm nghỉ. Tới nguồn nước, chỗ nghỉ ngơi, Người hướng dẫn tôi; tâm hồn tôi, Người lo bồi dưỡng.\n2. Người dẫn tôi qua con đường đoan chính, sở dĩ vì uy danh Người. (Lạy Chúa,) dù bước đi trong thung lũng tối, con không lo mắc nạn, vì Chúa ở cùng con. Cây roi và cái gậy của Ngài, đó là điều an ủi lòng con.\n3. Chúa dọn ra cho con mâm cỗ ngay trước mặt những kẻ đối phương: đầu con thì Chúa xức dầu thơm, chén rượu con đầy tràn chan chứa.\n4. Lòng nhân từ và ân sủng Chúa theo tôi, hết mọi ngày trong đời sống; và trong nhà Chúa, tôi sẽ định cư cho tới thời gian rất ư lâu dài.",
+    "gospelAcclamation": "1 Tx 5:18",
+    "gospelAcclamationText": "Alleluia. Alleluia. Anh em hãy tạ ơn trong mọi hoàn cảnh, đó chính là điều Thiên Chúa muốn trong Đức Kitô Giêsu. Alleluia.",
+    "gospel": "Lc 17, 11-19"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-682",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-682",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/11-11.json"
+}

@@ -1,0 +1,18 @@
+{
+  "date": "2026-08-26",
+  "monthDay": "8/26",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "2 Tx 3, 6-10. 16-18",
+    "psalm": "Tv 127, 1-2. 4-5",
+    "psalmRefrain": "Phúc thay những bạn nào tôn sợ Thiên Chúa (c. 1a).",
+    "psalmText": "Đáp: Phúc thay những bạn nào tôn sợ Thiên Chúa (c. 1a).\n1. Phúc thay những bạn nào tôn sợ Thiên Chúa, bạn nào ăn ở theo đường lối của Người. Công quả tay bạn làm ra bạn an hưởng, bạn được hạnh phúc và sẽ gặp may.\n2. Nguyện xin Thiên Chúa từ Sion chúc phúc cho bạn, để bạn nhìn thấy cảnh thịnh đạt của Giêrusalem, hết mọi ngày trong đời sống của bạn, và để bạn nhìn thấy lũ cháu đàn con.",
+    "gospelAcclamation": "1 Ga 2:5",
+    "gospelAcclamationText": "Alleluia, alleluia! - Ai giữ lời Đức Kitô dạy, thì nơi kẻ ấy, tình yêu Thiên Chúa đã thực sự nên hoàn hảo. - Alleluia.",
+    "gospel": "Mt 23, 27-32"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-605",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-605",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/08-26.json"
+}

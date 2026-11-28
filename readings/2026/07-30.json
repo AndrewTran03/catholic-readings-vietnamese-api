@@ -1,0 +1,18 @@
+{
+  "date": "2026-07-30",
+  "monthDay": "7/30",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Gr 18, 1-6",
+    "psalm": "Tv 145, 2abc. 2d-4. 5-6",
+    "psalmRefrain": "Phúc thay người được Thiên Chúa nhà Giacóp phù trợ (c. 5a).",
+    "psalmText": "Đáp: Phúc thay người được Thiên Chúa nhà Giacóp phù trợ (c. 5a).\n1. Linh hồn tôi ơi, hãy khen ngợi Thiên Chúa; tôi sẽ khen ngợi Thiên Chúa trong cả cuộc đời; bao lâu còn có thân tôi, tôi còn ca ngợi Chúa.\n2. Đừng tin cậy vào những vị quân vương, vào con người phàm không thể ban ơn cứu độ. Lúc y tắt thở, y sẽ trở về bụi đất; bấy giờ những lời bàn của y cũng tiêu tan.\n3. Phúc thay người được Thiên Chúa nhà Giacóp phù trợ, người đặt hy vọng vào Chúa là Thiên Chúa của mình: Người là Đấng đã tạo thành trời đất, biển khơi và muôn vật chúng đang chứa đựng. Người là Đấng giữ trung tín muôn đời.",
+    "gospelAcclamation": "Cv 16:14",
+    "gospelAcclamationText": "Alleluia, alleluia! - Lạy Chúa, xin mở lòng chúng con, để chúng con lắng nghe lời của Con Chúa. - Alleluia.",
+    "gospel": "Mt 13, 47-53"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-578",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-578",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/07-30.json"
+}

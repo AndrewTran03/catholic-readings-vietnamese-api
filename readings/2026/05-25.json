@@ -1,0 +1,17 @@
+{
+  "date": "2026-05-25",
+  "monthDay": "5/25",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "St 3,9-15.20",
+    "psalm": "Tv 86 (87) 1-2.3 và 5.6-7",
+    "psalmRefrain": "Hỡi thành đô của Thiên Chúa, mọi người truyền tụng những điều hiển hách về thành.",
+    "psalmText": "Đáp: Hỡi thành đô của Thiên Chúa, mọi người truyền tụng những điều hiển hách về thành.\n1. Nền móng Sion được đặt trên núi thánh, Chúa yêu chuộng cửa thành hơn mọi nơi cư ngụ của nhà Giacob. Hỡi thành đô của Thiên Chúa. Mọi người truyền tụng những điều hiển hách về thành.\n2. Nói đến Sion, thiên hạ bảo:\"Tại đó, người người đã sinh ra, chính Đấng Tối Cao củng cố thành\".\n3. Thiên Chúa ghi vào sổ bộ các dân:\"Kẻ này người nọ đã sinh ra tại đó\", và họ múa nhảy hát ca:\"Mọi nguồn mạch của tôi ở nơi thành\".",
+    "gospelAcclamationText": "Kính chào Đức Trinh Nữ diễm phúc, Mẹ đã hạ sinh Chúa Giêsu. Kính chào Mẹ Hội Thánh, Mẹ là Đấng giữ gìn trong chúng con Thần Khí của Thánh Tử Giêsu Kitô",
+    "gospel": "Ga 19, 25-27"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-512",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-512",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/05-25.json"
+}

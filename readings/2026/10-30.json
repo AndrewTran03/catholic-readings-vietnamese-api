@@ -1,0 +1,18 @@
+{
+  "date": "2026-10-30",
+  "monthDay": "10/30",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Pl 1, 1-11",
+    "psalm": "Tv 110, 1-2. 3-4. 5-6",
+    "psalmRefrain": "Vĩ đại thay công cuộc của Chúa (c. 2a).",
+    "psalmText": "Đáp: Vĩ đại thay công cuộc của Chúa (c. 2a).\n1. Tôi sẽ ca tụng Chúa hết lòng, trong nhóm hiền nhân và trong Công hội. Vĩ đại thay công cuộc của Chúa tôi, thực đáng cho những người mến yêu quan tâm học hỏi!\n2. Công cuộc của Chúa là sự hùng vĩ oai nghiêm, và đức công minh của Người muôn đời tồn tại. Chúa đã làm những điều lạ lùng đáng nhớ, Người thực là Đấng nhân hậu từ bi.\n3. Chúa đã ban lương thực cho những ai tôn sợ Ngài, cho tới muôn đời Ngài vẫn nhớ lời minh ước. Chúa tỏ cho dân Ngài thấy công cuộc quyền năng của Ngài, hầu ban cho họ được phần sản nghiệp của chư dân.",
+    "gospelAcclamation": "Ga 10:27",
+    "gospelAcclamationText": "Alleluia. Alleluia. Chúa nói: Chiên của tôi thì nghe tiếng tôi; tôi biết chúng, và chúng theo tôi. Alleluia.",
+    "gospel": "Lc 14, 1-6"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-670",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-670",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/10-30.json"
+}

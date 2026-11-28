@@ -1,0 +1,18 @@
+{
+  "date": "2026-01-15",
+  "monthDay": "1/15",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "1 Sm 4, 1-11",
+    "psalm": "Tv 43, 10-11. 14-15. 24-25",
+    "psalmRefrain": "Lạy Chúa, xin cứu chúng con theo lòng từ bi của Chúa (c. 27b).",
+    "psalmText": "Đáp: Lạy Chúa, xin cứu chúng con theo lòng từ bi của Chúa (c. 27b).\n1. Nay Chúa đã xua đuổi và để chúng con đầy nhuốc hổ, Chúa không xuất trận với quân đội chúng con. Chúa đã bắt chúng con phải tháo lui trước quân thù, và những kẻ thù ghét chúng con tha hồ cướp của.\n2. Chúa đã để chúng con bị lân bang chế diễu, bị những kẻ chung quanh phỉ báng chê cười. Bị các quốc gia tha hồ chế nhạo, và bị các dân tộc trông thấy lắc đầu.\n3. Ôi lạy Chúa, xin hãy tỉnh dậy, sao Chúa vẫn ngủ? Xin hãy bừng tỉnh và đừng xua đuổi chúng con muôn đời. Sao Chúa lại ẩn giấu thiên nhan, Chúa quên lãng cảnh chúng con chịu thống khổ và áp bức?",
+    "gospelAcclamation": "x. Mt 4,23",
+    "gospelAcclamationText": "Alleluia, alleluia! - Đức Giêsu rao giảng Tin Mừng Nước Trời, và chữa hết mọi kẻ bệnh hoạn tật nguyền trong dân - Alleluia.",
+    "gospel": "Mc 1, 40-45"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-380",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-380",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/01-15.json"
+}

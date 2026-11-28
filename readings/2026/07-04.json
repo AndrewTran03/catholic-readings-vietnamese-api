@@ -1,0 +1,18 @@
+{
+  "date": "2026-07-04",
+  "monthDay": "7/4",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Am 9, 11-15",
+    "psalm": "Tv 84, 9. 11-12. 13-14",
+    "psalmRefrain": "Chúa phán bảo về sự bình an cho dân tộc của Người (c. 9).",
+    "psalmText": "Đáp: Chúa phán bảo về sự bình an cho dân tộc của Người (c. 9).\n1. Tôi sẽ nghe Chúa là Thiên Chúa của tôi phán bảo điều chi? Chắc hẳn Người sẽ phán bảo về sự bình an, bình an cho dân tộc và các tín đồ của Chúa, và cho những ai thành tâm trở lại với Người.\n2. Lòng nhân hậu và trung thành gặp gỡ nhau; đức công minh và sự bình an hôn nhau âu yếm. Từ mặt đất, đức trung thành sẽ nở ra, và đức công minh tự trời nhìn xuống.\n3. Vâng, Chúa sẽ ban cho mọi điều thiện hảo, và đất nước chúng tôi sẽ sinh bông trái. Đức công minh sẽ đi trước thiên nhan Chúa, và ơn cứu độ theo sau lối bước của Người.",
+    "gospelAcclamation": "Ga 10:27",
+    "gospelAcclamationText": "Alleluia, alleluia! - Chúa nói: Tất cả những ai đang vất vả mang gánh nặng nề, hãy đến cùng tôi, tôi sẽ cho nghỉ ngơi bồi dưỡng. - Alleluia.",
+    "gospel": "Mt 9, 14-17"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-552",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-552",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/07-04.json"
+}

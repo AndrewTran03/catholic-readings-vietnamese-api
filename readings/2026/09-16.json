@@ -1,0 +1,18 @@
+{
+  "date": "2026-09-16",
+  "monthDay": "9/16",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "1 Cr 12, 31 - 13, 13",
+    "psalm": "Tv 32, 2-3. 4-5. 12 và 22",
+    "psalmRefrain": "Phúc thay dân tộc mà Chúa chọn làm cơ nghiệp riêng mình (c. 12b).",
+    "psalmText": "Đáp: Phúc thay dân tộc mà Chúa chọn làm cơ nghiệp riêng mình (c. 12b).\n1. Hãy ngợi khen Chúa với cây đàn cầm, với đàn mười dây, hãy xướng ca mừng Chúa. Hãy ca mừng Người bài ca mới, hát mừng Người với tiếng râm ran.\n2. Vì lời Chúa là lời chân chính, bao việc Chúa làm đều đáng cậy tin. Chúa yêu chuộng điều công minh chính trực, địa cầu đầy ân sủng Chúa.\n3. Phúc thay quốc gia mà Chúa là Chúa tể, dân tộc mà Chúa chọn làm cơ nghiệp riêng mình. Lạy Chúa, xin đổ lòng từ bi xuống trên chúng con, theo như chúng con tin cậy ở nơi Ngài.",
+    "gospelAcclamation": "x. Ga 6:63c, 68c",
+    "gospelAcclamationText": "Alleluia, alleluia! - Lạy Chúa, Lời Chúa là thần khí và là sự sống; Chúa có những lời đem lại sự sống đời đời. - Alleluia.",
+    "gospel": "Lc 7, 31-35"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-626",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-626",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/09-16.json"
+}

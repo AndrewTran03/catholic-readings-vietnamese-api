@@ -1,0 +1,18 @@
+{
+  "date": "2027-03-11",
+  "monthDay": "3/11",
+  "season": "Lent",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Xh 32, 7-14",
+    "psalm": "Tv 105, 19-20. 21-22. 23",
+    "psalmRefrain": "Lạy Chúa, xin nhớ chúng con khi gia ân huệ cho dân Ngài",
+    "psalmText": "Đáp: Lạy Chúa, xin nhớ chúng con khi gia ân huệ cho dân Ngài\n1. Họ đã đúc con bò tại Horeb, và lễ bái thần tượng đã đúc bằng vàng. Họ đem vinh quang của mình đánh đổi lấy hình tượng con bò ăn cỏ.\n2. Họ đã quên Thiên Chúa là Đấng cứu độ mình, Đấng đã làm những điều trọng đại bên Ai-cập, Đấng đã làm những điều kỳ diệu trên lãnh thổ họ Cam, và những điều kinh ngạc nơi Biển Đỏ.\n3. Chúa đã nghĩ tới chuyện tiêu diệt họ cho rồi, nếu như Môsê là người Chúa chọn, không đứng ra cầu khẩn với Ngài, để Ngài nguôi giận và đừng tiêu diệt họ.",
+    "gospelAcclamation": "Ga 3,16",
+    "gospelAcclamationText": "THIÊN CHÚA yêu thế gian đến nỗi đã ban Con Một, để ai tin vào Con của Người thì được sống muôn đời.",
+    "gospel": "Ga 5, 31-47"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-803",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-803",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2027/03-11.json"
+}

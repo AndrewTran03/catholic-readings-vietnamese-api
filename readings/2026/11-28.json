@@ -1,0 +1,18 @@
+{
+  "date": "2026-11-28",
+  "monthDay": "11/28",
+  "season": "Ordinary Time",
+  "source": "ktcgkpv",
+  "readings": {
+    "firstReading": "Kh 22,1-7",
+    "psalm": "Tv 94,1-2.3-5.6-7a (Đ. 1 Cr 16,22b và Kh 22,20c)",
+    "psalmRefrain": "Ma-ra-na tha! Lạy Chúa Giê-su, xin ngự đến.",
+    "psalmText": "Đáp: Ma-ra-na tha! Lạy Chúa Giê-su, xin ngự đến.\n1. Hãy đến đây ta reo hò mừng Chúa, tung hô Người là Núi Đá độ trì ta, vào trước Thánh Nhan dâng lời cảm tạ, cùng tung hô theo điệu hát cung đàn.\n2. Bởi Đức Chúa là Chúa Trời cao cả, là Đại Vương trổi vượt chư thần, nắm trong tay bao vực sâu lòng đất, giữ chủ quyền muôn ngọn núi vút cao. Đại dương Chúa đã tạo thành là của Chúa, lục địa do tay Người nhào nắn cũng thuộc về Người.\n3. Hãy vào đây ta cúi mình phủ phục, quỳ trước tôn nhan Chúa là Đấng dựng nên ta. Bởi chính Người là Thiên Chúa ta thờ, còn ta là dân Người lãnh đạo, là đoàn chiên tay Người dẫn dắt.",
+    "gospelAcclamation": "Lc 21,36",
+    "gospelAcclamationText": "Ha-lê-lui-a. Ha-lê-lui-a. Anh em hãy tỉnh thức và cầu nguyện luôn, hầu đứng vững trước mặt Con Người. Ha-lê-lui-a.",
+    "gospel": "Lc 21,34-36"
+  },
+  "sourceLink": "https://ktcgkpv.org/readings/mass-reading",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-699",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/11-28.json"
+}

@@ -1,0 +1,18 @@
+{
+  "date": "2026-08-20",
+  "monthDay": "8/20",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Ed 36, 23-28",
+    "psalm": "Tv 50, 12-13. 14-15. 18-19",
+    "psalmRefrain": "Ta sẽ dùng nước trong sạch mà rảy trên các ngươi, và các ngươi sẽ được rửa sạch mọi vết nhơ (Ed 36, 25).",
+    "psalmText": "Đáp: Ta sẽ dùng nước trong sạch mà rảy trên các ngươi, và các ngươi sẽ được rửa sạch mọi vết nhơ (Ed 36, 25).\n1. Ôi lạy Chúa, xin tạo cho con quả tim trong sạch, và canh tân tinh thần cương nghị trong người con. Xin đừng loại con khỏi thiên nhan Chúa, chớ thu hồi Thánh Thần Chúa ra khỏi con.\n2. Xin ban lại cho con niềm vui ơn cứu độ; với tinh thần quảng đại, Chúa đỡ nâng con. Con sẽ dạy kẻ bất nhân đường nẻo Chúa, và người tội lỗi sẽ trở về với Ngài.\n3. Bởi vì Chúa chẳng ưa gì sinh lễ, nếu con dâng lễ toàn thiêu, Chúa sẽ không ưng. Của lễ con dâng, lạy Chúa, là tâm hồn tan nát; lạy Chúa, xin đừng chê tấm lòng tan nát, khiêm cung. -",
+    "gospelAcclamation": "Tv 95:8",
+    "gospelAcclamationText": "Alleluia, alleluia! - Ngày hôm nay, anh em chớ cứng lòng, nhưng hãy nghe tiếng Chúa. - Alleluia.",
+    "gospel": "Mt 22, 1-14"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-599",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-599",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/08-20.json"
+}

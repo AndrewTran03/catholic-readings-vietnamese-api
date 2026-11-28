@@ -1,0 +1,18 @@
+{
+  "date": "2026-04-27",
+  "monthDay": "4/27",
+  "season": "Easter",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Cv 11, 1-18",
+    "psalm": "Tv 41, 2. 3; 42, 3. 4",
+    "psalmRefrain": "Hồn con khát Chúa Trời, Chúa Trời hằng sống (Tv 41, 3a).",
+    "psalmText": "Đáp: Hồn con khát Chúa Trời, Chúa Trời hằng sống (Tv 41, 3a).\n1. Như nai rừng khát mong nguồn nước, hồn con khát Chúa, Chúa Trời ôi.\n2. Hồn con khát Chúa Trời, Chúa Trời hằng sống; ngày nào con được tìm về ra mắt Chúa Trời!\n3. Xin chiếu giãi quang minh và chân thực của Chúa, để những điều đó hướng dẫn con, đưa con lên núi thánh và cung lâu của Ngài.\n4. Con sẽ tiến tới bàn thờ Thiên Chúa, đến cùng Thiên Chúa làm cho con được hoan hỉ mừng vui. Với cây cầm thụ, con sẽ ca ngợi Chúa, ôi Chúa là Thiên Chúa của con.",
+    "gospelAcclamation": "Ga 10:14",
+    "gospelAcclamationText": "Alleluia, alleluia! - Chúa nói:\"Tôi chính là mục tử nhân lành, Tôi biết chiên của tôi, và chiên của tôi biết tôi.\"- Alleluia.",
+    "gospel": "Ga 10, 11-18"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-484",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-484",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/04-27.json"
+}

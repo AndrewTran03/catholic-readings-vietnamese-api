@@ -1,0 +1,18 @@
+{
+  "date": "2026-06-22",
+  "monthDay": "6/22",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "2 V 17, 5-8. 13-15a. 18",
+    "psalm": "Tv 59, 3. 4-5. 12-13",
+    "psalmRefrain": "Lạy Chúa, xin Chúa ra tay hữu phù trợ và nhậm lời chúng con (c. 7b).",
+    "psalmText": "Đáp: Lạy Chúa, xin Chúa ra tay hữu phù trợ và nhậm lời chúng con (c. 7b).\n1. Ôi Thiên Chúa, Ngài đã hất hủi chúng con, Ngài đã làm cho hàng ngũ chúng con tan rã, Ngài đã thịnh nộ, nhưng xin cho chúng con được phục hồi!\n2. Ngài đã rung động đất nước và xâu xé, xin hàn lại chỗ đổ vỡ, vì nó đang xiêu té. Chúa để dân Ngài gặp những thử thách cam go, Ngài cho chúng con uống thứ rượu say mê choáng váng.\n3. Ôi Thiên Chúa, há không phải Ngài đã hất hủi chúng con ư? Ôi Thiên Chúa, Ngài đã không xuất trận cùng quân đội chúng con. Xin Chúa giúp đỡ chúng con chống lại quân thù, vì sự hỗ trợ của người trần là vộ hiệu quả.",
+    "gospelAcclamation": "Hr 4:12",
+    "gospelAcclamationText": "Alleluia, alleluia! - Lời Thiên Chúa là lời sống động và hữu hiệu, lời đó phê phán tâm tình cũng như tư tưởng của lòng người. - Alleluia.",
+    "gospel": "Mt 7, 1-5"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-540",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-540",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/06-22.json"
+}

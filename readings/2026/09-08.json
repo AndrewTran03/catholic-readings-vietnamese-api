@@ -1,0 +1,17 @@
+{
+  "date": "2026-09-08",
+  "monthDay": "9/8",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Mk 5, 2-5a",
+    "psalm": "Tv 12, 6ab. 6cd",
+    "psalmRefrain": "Con sẽ hớn hở vui mừng trong Chúa (c. Is 91,9a).",
+    "psalmText": "Đáp: Con sẽ hớn hở vui mừng trong Chúa (c. Is 91,9a).\n1. Xin chớ để kẻ thù con hân hoan vì con quỵ ngã: bởi con đã tin cậy vào đức từ bi của Chúa.\n2. Xin cho lòng con hân hoan vì ơn Ngài cứu độ; con sẽ hát mừng Chúa, vì Ngài ban ân huệ cho con.",
+    "gospelAcclamationText": "Alleluia, alleluia! - Lạy Đức Trinh Nữ Maria, Mẹ là người có phúc và rất đáng mọi lời ca tụng, vì Mẹ đã sinh ra Mặt trời Công Chính là Đức Kitô, Chúa chúng con. - Alleluia.",
+    "gospel": "Mt 1, 1-16. 18-23"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-618",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-618",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/09-08.json"
+}

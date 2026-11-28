@@ -1,0 +1,34 @@
+{
+  "date": "2026-06-29",
+  "monthDay": "6/29",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Cv 12, 1-11",
+    "psalm": "Tv 33, 2-3. 4-5. 6-7. 8-9",
+    "psalmRefrain": "Chúa đã cứu tôi khỏi điều lo sợ",
+    "psalmText": "Đáp: Chúa đã cứu tôi khỏi điều lo sợ\n1. Tôi chúc tụng Chúa trong mọi lúc; miệng tôi hằng liên lỉ ngợi khen Người. Trong Chúa linh hồn tôi hãnh diện, bạn nghèo hãy nghe và hãy mừng vui.\n2.Các bạn hãy cùng tôi ca ngợi Chúa, cùng nhau ta hãy tán tạ danh Người. Tôi cầu khẩn Chúa, Chúa đã nhậm lời, và Người đã cứu tôi khỏi điều lo sợ.\n3. Hãy nhìn về Chúa để các bạn vui tươi, và các bạn khỏi hổ ngươi bẽ mặt. Kìa người đau khổ cầu cứu và Chúa đã nghe, và Người đã cứu họ khỏi mọi điều tai nạn.\n4. Thiên Thần Chúa hạ trại đồn binh chung quanh những người sợ Chúa và bênh chữa họ. Các bạn hãy nếm thử và hãy nhìn coi, cho biết Chúa thiện hảo nhường bao; phúc đức ai tìm nương tựa ở nơi Người.",
+    "secondReading": "2 Tm 4, 6-8. 17-18",
+    "gospelAcclamation": "Mt 16, 18",
+    "gospelAcclamationText": "Alleluia, alleluia! – Con là Đá, trên đá này Thầy sẽ xây Hội Thánh của Thầy, và cửa địa ngục sẽ không thắng được. – Alleluia.",
+    "gospel": "Mt 16, 13-19"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-547",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-547",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/06-29.json",
+  "additionalMasses": [
+    {
+      "name": "Lễ Vọng",
+      "readings": {
+        "firstReading": "Cv 3, 1-10",
+        "psalm": "Tv 18, 2-3. 4-5",
+        "psalmRefrain": "Tiếng chúng đã vang cùng trái đất (c. 5a).",
+        "psalmText": "Đáp: Tiếng chúng đã vang cùng trái đất (c. 5a).\n1) Trời xanh tường thuật vinh quang Thiên Chúa; thanh không kể ra sự nghiệp của Người. Ngày này nhắc nhủ cho ngày khác; đêm này truyền tụng cho đêm kia. - Đáp.\n2) Đây không phải lời cũng không phải tiếng, mà âm thanh chúng không thể lọt tai. Nhưng tiếng chúng đã vang cùng trái đất, và lời chúng truyền ra khắp cõi địa cầu. - Đáp.",
+        "secondReading": "Gl 1, 11-20",
+        "gospelAcclamation": "Ga 21, 17d",
+        "gospelAcclamationText": "Alleluia, alleluia! - Thưa Thầy, Thầy thông biết mọi sự: Thầy biết con yêu mến Thầy. - Alleluia.",
+        "gospel": "Ga 21, 15-19"
+      }
+    }
+  ]
+}

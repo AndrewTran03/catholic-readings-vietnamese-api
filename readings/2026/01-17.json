@@ -1,0 +1,18 @@
+{
+  "date": "2026-01-17",
+  "monthDay": "1/17",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "1 Sm 9, 1-4. 17-19; 10, 1a",
+    "psalm": "Tv 20, 2-3. 4-5. 6-7",
+    "psalmRefrain": "Lạy Chúa, do quyền năng Chúa mà vua vui mừng (c. 2a).",
+    "psalmText": "Đáp: Lạy Chúa, do quyền năng Chúa mà vua vui mừng (c. 2a).\n1. Lạy Chúa, do quyền năng Chúa mà vua vui mừng, do ơn Chúa phù trợ, vua bao xiết hân hoan! Chúa đã ban cho sự lòng vua ao ước, và điều môi miệng vua xin, Chúa chẳng chối từ.\n2. Chúa đã tiên liệu cho vua được phước lộc, may mắn, đã đội triều thiên vàng ròng trên đầu vua. Vua xin Chúa cho sống lâu, thì Chúa đã ban cho một chuỗi ngày dài tới muôn thuở.\n3. Nhờ Chúa giúp mà vua được vinh quang cao cả, Chúa khoác lên người vua, oai nghiêm với huy hoàng. Chúa đã khiến vua nên mục tiêu chúc phúc tới muôn đời, Chúa đã cho vua được hân hoan mừng rỡ trước thiên nhan.",
+    "gospelAcclamation": "Lc 4:18",
+    "gospelAcclamationText": "Alleluia, alleluia! - Chúa đã sai tôi đi loan báo Tin Mừng cho kẻ nghèo hèn, công bố cho kẻ bị giam cầm biết họ được tha. - Alleluia.",
+    "gospel": "Mc 2, 13-17"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-382",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-382",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/01-17.json"
+}

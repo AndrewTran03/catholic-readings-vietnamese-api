@@ -1,0 +1,18 @@
+{
+  "date": "2027-03-13",
+  "monthDay": "3/13",
+  "season": "Lent",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Gr 11, 18-20",
+    "psalm": "Tv 7, 2-3. 9bc-10. 11-12",
+    "psalmRefrain": "Lạy Chúa là Thiên Chúa con, con đến nương nhờ Ngài",
+    "psalmText": "Đáp: Lạy Chúa là Thiên Chúa con, con đến nương nhờ Ngài\n1. Lạy Chúa là Thiên Chúa con, con đến nương nhờ Ngài, xin cứu con khỏi mọi người đang lùng bắt, và xin giải thoát thân con, kẻo có người như sư tử chộp bắt hồn con, xé nát ra mà không ai cứu gỡ.\n2. Xin minh xét cho con, thân lạy Chúa, theo sự công chính và vô tội ở nơi con. Nguyện cho chấm dứt sự độc dữ kẻ ác nhân, và xin Ngài củng cố người hiền đức, khi Ngài lục soát tâm can, ôi Chúa công minh.\n3. Thuẫn che thân con là Thiên Chúa, Đấng cứu độ những kẻ lòng ngay. Thiên Chúa là vị công minh thẩm phán, và Thiên Chúa hăm doạ hằng ngày.",
+    "gospelAcclamation": "x. Lc 8,15",
+    "gospelAcclamationText": "Hạnh phúc thay người thành tâm thiện chí, hằng ấp ủ lời CHÚA trong lòng, nhờ kiên nhẫn mà sinh hoa kết quả.",
+    "gospel": "Ga 7, 40-53"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-805",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-805",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2027/03-13.json"
+}

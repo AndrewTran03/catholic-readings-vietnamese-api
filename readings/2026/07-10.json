@@ -1,0 +1,18 @@
+{
+  "date": "2026-07-10",
+  "monthDay": "7/10",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Hs 14, 2-10",
+    "psalm": "Tv 50, 3-4. 8-9. 12-13. 14 và 17",
+    "psalmRefrain": "Miệng con sẽ loan truyền lời ca khen Chúa (c. 17b).",
+    "psalmText": "Đáp: Miệng con sẽ loan truyền lời ca khen Chúa (c. 17b).\n1. Lạy Chúa, nguyện thương con theo lòng nhân hậu Chúa, xoá tội con theo lượng cả đức từ bi; xin rửa con tuyệt gốc lỗi lầm, và tẩy con sạch lâng tội ác.\n2. Nhưng Chúa ưa sự thật trong tâm khảm, và trong đáy lòng, Chúa dạy con điều khôn. Xin dùng cành hương thảo rảy con thanh khiết; xin tẩy rửa cho con được hơn tuyết trắng tinh.\n3. Ôi lạy Chúa, xin tạo cho con quả tim trong sạch, và canh tân tinh thần cương nghị trong người con. Xin đừng loại con khỏi thiên nhan Chúa, chớ thu hồi Thánh Thần Chúa ra khỏi con.\n4. Xin ban lại cho con niềm vui ơn cứu độ, với tinh thần quảng đại, Chúa đỡ nâng con. Lạy Chúa, xin mở môi con, miệng con sẽ loan truyền lời ca khen.",
+    "gospelAcclamation": "Ga 16:13a; 14:26d",
+    "gospelAcclamationText": "Alleluia, alleluia! - Khi nào Thần Khí sự thật đến, Người sẽ dẫn anh em tới sự thật toàn vẹn, và sẽ làm cho anh em nhớ lại điều Thầy đã nói với anh em. - Alleluia.",
+    "gospel": "Mt 10, 16-23"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-558",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-558",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/07-10.json"
+}

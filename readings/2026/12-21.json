@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-21",
+  "monthDay": "12/21",
+  "season": "Advent",
+  "source": "ktcgkpv",
+  "readings": {
+    "firstReading": "Dc 2,8-14",
+    "psalm": "Tv 32,2-3.11-12.20-21 (Đ. c.1a và 3a)",
+    "psalmRefrain": "Người công chính, hãy reo hò mừng Chúa, nào dâng Chúa một khúc tân ca.",
+    "psalmText": "Đáp: Người công chính, hãy reo hò mừng Chúa, nào dâng Chúa một khúc tân ca.\n1. Tạ ơn Chúa, gieo vạn tiếng đàn cầm, kính mừng Người, gảy muôn cung đàn sắt. Nào dâng Chúa một khúc tân ca, rập tiếng hoan hô, nhã nhạc vang lừng.\n2. Chương trình Chúa ngàn năm bền vững, ý định của lòng Người vạn kiếp trường tồn. Hạnh phúc thay quốc gia được Chúa làm Chúa Tể, hạnh phúc thay dân nào Người chọn làm gia nghiệp.\n3. Tâm hồn chúng tôi đợi trông Chúa, bởi Người luôn che chở phù trì. Vâng, có Người, chúng tôi mừng rỡ, vì hằng tin tưởng ở Thánh Danh.",
+    "gospelAcclamationText": "Ha-lê-lui-a. Ha-lê-lui-a. Muôn lạy Đức Em-ma-nu-en, Đấng nắm giữ vương quyền và ban hành luật pháp. Lạy Chúa là Thiên Chúa chúng con, xin ngự đến mà cứu độ chúng con. Ha-lê-lui-a.",
+    "gospel": "Lc 1,39-45"
+  },
+  "sourceLink": "https://ktcgkpv.org/readings/mass-reading",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-722",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/12-21.json"
+}

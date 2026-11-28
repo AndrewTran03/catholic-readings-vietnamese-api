@@ -1,0 +1,18 @@
+{
+  "date": "2026-09-01",
+  "monthDay": "9/1",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "1 Cr 2, 10b-16",
+    "psalm": "Tv 144, 8-9. 10-11. 12-13ab. 13cd-14",
+    "psalmRefrain": "Chúa công minh trong mọi đường lối (c. 17a).",
+    "psalmText": "Đáp: Chúa công minh trong mọi đường lối (c. 17a).\n1. Chúa nhân ái và từ bi, chậm bất bình và giàu ân sủng. Chúa hảo tâm với hết mọi loài, và từ bi với mọi công cuộc của Chúa.\n2. Lạy Chúa, mọi công cuộc của Chúa hãy ca ngợi Chúa, và các thánh nhân của Ngài hãy chúc tụng Ngài. Thiên hạ hãy nói lên vinh quang nước Chúa, và hãy đề cao quyền năng của Ngài.\n3. Để con cái loài người nhận biết quyền năng, và vinh quang cao cả nước Chúa. Nước Ngài là nước vĩnh cửu muôn đời, chủ quyền Ngài tồn tại qua muôn thế hệ.\n4. Chúa trung thành trong mọi lời Ngài phán, và thánh thiện trong mọi việc Ngài làm. Chúa nâng đỡ hết thảy những ai sa ngã, và cho mọi kẻ khòm lưng đứng thẳng lên.",
+    "gospelAcclamation": "Lc 7:16",
+    "gospelAcclamationText": "Alleluia, alleluia! - Vị ngôn sứ vĩ đại đã xuất hiện giữa chúng ta, và Thiên Chúa đã viếng thăm dân Người. - Alleluia.",
+    "gospel": "Lc 4, 31-37"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-611",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-611",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/09-01.json"
+}

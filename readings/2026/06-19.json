@@ -1,0 +1,18 @@
+{
+  "date": "2026-06-19",
+  "monthDay": "6/19",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "2 V 11, 1-4. 9-18. 20",
+    "psalm": "Tv 131, 11, 12.13-14. 17-18",
+    "psalmRefrain": "Chúa đã kén chọn Sion làm nơi cư ngụ cho mình (c. 13).",
+    "psalmText": "Đáp: Chúa đã kén chọn Sion làm nơi cư ngụ cho mình (c. 13).\n1. Chúa đã thề hứa cùng Đavít một lời hứa quả quyết mà Người sẽ chẳng rút lời. Rằng:\"Ta sẽ đặt lên ngai báu của ngươi một người con cháu thuộc dòng giống của ngươi\".\n2. Nếu các con ngươi tuân giữ điều ước của Ta, và những luật lệ mà Ta ban ra dạy chúng, thì cả con cháu chúng cũng được muôn đời ngồi cai trị trên ngai báu của ngươi.\n3. Bởi chưng Chúa đã kén chọn Sion, đã thích lựa Sion làm nơi cư ngụ cho mình. Người phán:\"Đây là nơi nghỉ ngơi của Ta tới muôn đời, Ta sẽ cư ngụ nơi đây, vì Ta ưa thích\".\n4. Tại đó, Ta sẽ gầy dựng một uy quyền cho Đavít, sẽ chuẩn bị ngọn đèn sáng cho người được Ta xức dầu. Ta sẽ bắt những kẻ thù ghét người tủi hổ, nhưng triều thiên của Ta chiếu sáng rực rỡ trên mình người.",
+    "gospelAcclamation": "Mt 5:3",
+    "gospelAcclamationText": "Alleluia, alleluia! - Phúc thay ai có tâm hồn nghèo khó, vì Nước Trời là của họ. - Alleluia.",
+    "gospel": "Mt 6, 19-23"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-537",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-537",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/06-19.json"
+}

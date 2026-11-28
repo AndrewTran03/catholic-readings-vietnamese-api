@@ -1,0 +1,18 @@
+{
+  "date": "2026-03-03",
+  "monthDay": "3/3",
+  "season": "Lent",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Is 1, 10. 16-20",
+    "psalm": "Tv 49, 8-9. 16bc-17. 21 và 23",
+    "psalmRefrain": "Ai đi đường ngay thẳng, Ta chỉ cho thấy ơn Thiên Chúa cứu độ",
+    "psalmText": "Đáp: Ai đi đường ngay thẳng, Ta chỉ cho thấy ơn Thiên Chúa cứu độ\n1. Ta không khiển trách ngươi về chuyện dâng lễ vật, vì lễ toàn thiêu của ngươi đặt ở trước mặt Ta luôn. Ta không nhận từ nhà ngươi một con bò non, cũng không nhận từ đoàn chiên ngươi những con dê đực.\n2. Tại sao ngươi ưa kể ra những điều huấn lệnh, và miệng ngươi thường nói về minh ước của Ta, ngươi là kẻ không ưa lời giáo huấn, và ném bỏ lời Ta lại sau lưng?\n3. Ngươi làm thế, mà Ta đành yên lặng? Ngươi đã tưởng rằng Ta giống như ngươi? Ta sẽ bắt lỗi, sẽ phơi bày trước mặt ngươi tất cả. Ai hiến dâng lời khen ngợi, người đó trọng kính Ta; ai đi đường ngay thẳng, Ta chỉ cho thấy ơn Thiên Chúa cứu độ.",
+    "gospelAcclamation": "Ed 18:31",
+    "gospelAcclamationText": "Đức Chúa phán: hãy quăng khỏi các ngươi mọi tội phản nghịch các ngươi đã phạm. Hãy tạo cho mình một trái tim mới và một thần khí mới.",
+    "gospel": "Mt 23, 1-12"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-429",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-429",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/03-03.json"
+}

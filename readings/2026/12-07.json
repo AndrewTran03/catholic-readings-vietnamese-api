@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-07",
+  "monthDay": "12/7",
+  "season": "Advent",
+  "source": "ktcgkpv",
+  "readings": {
+    "firstReading": "Is 35,1-10",
+    "psalm": "Tv 84,9ab và 10.11-12.13-14 (Đ. Is 35,4d)",
+    "psalmRefrain": "Kìa Thiên Chúa chúng ta đến cứu chúng ta.",
+    "psalmText": "Đáp: Kìa Thiên Chúa chúng ta đến cứu chúng ta.\n1. Tôi lắng nghe điều Thiên Chúa phán, điều Chúa phán là lời chúc bình an, cho dân Người, cho kẻ hiếu trung. Chúa sẵn sàng ban ơn cứu độ cho ai kính sợ Chúa, để vinh quang của Người hằng chiếu toả trên đất nước chúng ta.\n2. Tín nghĩa ân tình nay hội ngộ, hoà bình công lý đã giao duyên. Tín nghĩa mọc lên từ đất thấp, công lý nhìn xuống tự trời cao.\n3. Vâng, chính Chúa sẽ tặng ban phúc lộc và đất chúng ta trổ sinh hoa trái. Công lý đi tiền phong trước mặt Người, mở lối cho Người đặt bước chân.",
+    "gospelAcclamationText": "Ha-lê-lui-a. Ha-lê-lui-a. Kìa Đức Vua là Chúa Tể hoàn cầu ngự đến; chính Người sẽ cất ách tù đày cho chúng ta. Ha-lê-lui-a.",
+    "gospel": "Lc 5,17-26"
+  },
+  "sourceLink": "https://ktcgkpv.org/readings/mass-reading",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-708",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/12-07.json"
+}

@@ -1,0 +1,18 @@
+{
+  "date": "2026-07-16",
+  "monthDay": "7/16",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Is 26, 7-9. 12. 16-19",
+    "psalm": "Tv 101, 13-14ab và 15. 16-18. 19-21",
+    "psalmRefrain": "Từ trời cao xanh Chúa đã quan sát địa cầu (c. 20b).",
+    "psalmText": "Đáp: Từ trời cao xanh Chúa đã quan sát địa cầu (c. 20b).\n1. Phần Chúa, lạy Chúa, đời đời còn mãi và danh Ngài tồn tại đời nọ tới đời kia. Xin Ngài đứng lên, thương xót Sion, nay là thời để Ngài quan tâm phù trợ. Các bầy tôi ưa thích tường hoa móng đá, và ngậm ngùi thương đống gạch tro hoang tàn.\n2. Lạy Chúa, muôn dân sẽ kính tôn danh thánh Chúa, và mọi vua trên địa cầu sẽ quý trọng vinh quang Ngài; khi Chúa sẽ tái lập Sion, Ngài xuất hiện trong vinh quang xán lạn; Ngài sẽ đoái nghe lời nguyện kẻ túng nghèo, và không chê lời họ kêu van.\n3. Những điều này được ghi lại cho thế hệ mai sau, và dân tộc được tác tạo sẽ ca tụng Thiên Chúa. Từ thánh điện cao sang Chúa đã đoái nhìn, từ trời cao Chúa đã ngó xuống trần thế, để nghe tiếng than khóc của tù nhân, để giải thoát kẻ bị lên án tử.",
+    "gospelAcclamation": "Mt 11:28",
+    "gospelAcclamationText": "Alleluia, alleluia! - Chúa nói: tất cả những ai đang vất vả mang gánh nặng nề, hãy đến cùng tôi, tôi sẽ cho nghỉ ngơi bồi dưỡng. - Alleluia.",
+    "gospel": "Mt 11, 28-30"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-564",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-564",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/07-16.json"
+}

@@ -1,0 +1,18 @@
+{
+  "date": "2026-10-01",
+  "monthDay": "10/1",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "G 19, 21-27",
+    "psalm": "Tv 26, 7-8a. 8b-9abc. 13-14",
+    "psalmRefrain": "Tôi tin rằng tôi sẽ được nhìn xem những ơn lành của Chúa trong cõi nhân sinh (c. 13).",
+    "psalmText": "Đáp: Tôi tin rằng tôi sẽ được nhìn xem những ơn lành của Chúa trong cõi nhân sinh (c. 13).\n1. Lạy Chúa, xin nghe tiếng con kêu cầu, xin thương xót và nhậm lời con. Về Chúa, lòng con tự nhắc lời:\"Hãy tìm ra mắt Chúa\".\n2. Và lạy Chúa, con tìm ra mắt Chúa, xin Chúa đừng ẩn mặt xa con, xin đừng xua đuổi tôi tớ Ngài trong thịnh nộ, Chúa là Đấng phù trợ con, xin đừng hất hủi con.\n3. Tôi tin rằng tôi sẽ được nhìn xem những ơn lành của Chúa trong cõi nhân sinh. Hãy chờ đợi Chúa, hãy sống can trường, hãy phấn khởi tâm hồn và chờ đợi Chúa.",
+    "gospelAcclamation": "Mc 1:15",
+    "gospelAcclamationText": "Alleluia. Alleluia. Chúa nói: Triều đại Thiên Chúa đã đến gần. Anh em hãy sám hối và tin vào Tin Mừng. Alleluia.",
+    "gospel": "Lc 10, 1-12"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-641",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-641",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/10-01.json"
+}

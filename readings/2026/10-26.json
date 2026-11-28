@@ -1,0 +1,18 @@
+{
+  "date": "2026-10-26",
+  "monthDay": "10/26",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Ep 4, 32 - 5, 8",
+    "psalm": "Tv 1, 1-2. 3. 4 và 6",
+    "psalmRefrain": "Anh em hãy bắt chước Thiên Chúa, như con cái rất yêu dấu của Người (c. Ep 5, 1).",
+    "psalmText": "Đáp: Anh em hãy bắt chước Thiên Chúa, như con cái rất yêu dấu của Người (c. Ep 5, 1).\n1. Phúc cho ai không theo mưu toan kẻ gian ác, không đứng trong đường lối những tội nhân, không ngồi chung với những quân nhạo báng. Nhưng vui thoả trong lề luật Chúa, và suy ngắm luật Chúa đêm ngày.\n2. Họ như cây trồng bên suối nước, trổ sinh hoa trái đúng mùa: lá cây không bao giờ tàn úa. Tất cả công việc họ làm đều thịnh đạt.\n3. Kẻ gian ác không được như vậy; họ như vỏ trấu bị gió cuốn đi, vì Chúa canh giữ đường người công chính, và đường kẻ gian ác dẫn tới diệt vong.",
+    "gospelAcclamation": "Ga 17:17b, 17a",
+    "gospelAcclamationText": "Alleluia. Alleluia. Lạy Chúa, Lời Chúa là sự thật; xin Chúa lấy sự thật mà thánh hiến chúng con. Alleluia.",
+    "gospel": "Lc 13, 10-17"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-666",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-666",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/10-26.json"
+}

@@ -1,0 +1,18 @@
+{
+  "date": "2026-11-04",
+  "monthDay": "11/4",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Pl 2, 12-18",
+    "psalm": "Tv 26, 1. 4. 13-14",
+    "psalmRefrain": "Chúa là sự sáng và là Đấng cứu độ tôi (c. 1a).",
+    "psalmText": "Đáp: Chúa là sự sáng và là Đấng cứu độ tôi (c. 1a).\n1. Chúa là sự sáng, là Đấng cứu độ, tôi sợ chi ai? Chúa là Đấng phù trợ đời tôi, tôi sợ gì ai?\n2. Có một điều tôi xin Chúa, một điều tôi kiếm tìm, đó là tôi được cư ngụ trong nhà Chúa suốt đời tôi, hầu vui hưởng sự êm đềm của Chúa, và chiêm ngưỡng thánh điện của Ngài.\n3. Tôi tin rằng tôi sẽ được nhìn xem những ơn lành của Chúa trong cõi nhân sinh. Hãy chờ đợi Chúa, hãy sống can trường, hãy phấn khởi tâm hồn và chờ đợi Chúa!",
+    "gospelAcclamation": "1 Pr 4:14",
+    "gospelAcclamationText": "Alleluia. Alleluia. Nếu anh em bị sỉ nhục vì danh Đức Kitô, anh em thật có phúc, bởi lẽ Thần Khí của Thiên Chúa ngự trên anh em. Alleluia.",
+    "gospel": "Lc 14, 25-33"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-675",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-675",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/11-04.json"
+}

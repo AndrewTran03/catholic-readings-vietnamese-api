@@ -1,0 +1,18 @@
+{
+  "date": "2026-09-24",
+  "monthDay": "9/24",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Gv 1, 2-11",
+    "psalm": "Tv 89, 3-4. 5-6. 12-13. 14 và 17",
+    "psalmRefrain": "Thân lạy Chúa, Ngài là chỗ chúng con dung thân, từ đời nọ trải qua đời kia (c. 1).",
+    "psalmText": "Đáp: Thân lạy Chúa, Ngài là chỗ chúng con dung thân, từ đời nọ trải qua đời kia (c. 1).\n1. Thực ngàn năm ở trước thiên nhan, tựa hồ như ngày hôm qua đã khuất, như một đêm thức giấc cầm canh. Chúa khiến con người trở về bụi đất, Ngài phán:\"Hãy trở về gốc, hỡi con người\".\n2. Chúa khiến họ trôi đi, họ như kẻ mơ màng buổi sáng, họ như cây cỏ mọc xanh tươi. Ban sáng cỏ nở hoa và xanh tốt, buổi chiều nó bị xén đi và nó héo khô.\n3. Xin dạy chúng con biết đếm ngày giờ, để chúng con luyện được lòng trí khôn ngoan. Lạy Chúa, xin trở lại, chớ còn để tới bao giờ? Xin tỏ lòng xót thương tôi tớ của Ngài.\n4. Xin cho chúng con sớm được no phỉ ân tình của Chúa, để chúng con mừng rỡ hân hoan trọn đời sống chúng con. Xin cho chúng con được hưởng ân sủng Chúa là Thiên Chúa chúng con, sự nghiệp tay chúng con làm ra, xin Ngài củng cố, xin Ngài củng cố sự nghiệp tay chúng con làm ra.",
+    "gospelAcclamation": "Ga 14:6",
+    "gospelAcclamationText": "Alleluia. Alleluia. Chúa nói: Chính Thầy là con đường, là sự thật và là sự sống. Không ai có thể đến với Chúa Cha mà không qua Thầy. Alleluia.",
+    "gospel": "Lc 9, 7-9"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-634",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-634",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/09-24.json"
+}

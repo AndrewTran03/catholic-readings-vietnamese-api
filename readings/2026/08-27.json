@@ -1,0 +1,18 @@
+{
+  "date": "2026-08-27",
+  "monthDay": "8/27",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "1 Cr 1, 1-9",
+    "psalm": "Tv 144, 2-3. 4-5. 6-7",
+    "psalmRefrain": "Lạy Chúa, con sẽ chúc tụng danh Chúa tới muôn đời (c. 1b).",
+    "psalmText": "Đáp: Lạy Chúa, con sẽ chúc tụng danh Chúa tới muôn đời (c. 1b).\n1. Hằng ngày con sẽ chúc tụng Chúa, và con sẽ khen ngợi danh Chúa tới muôn đời, Chúa vĩ đại và rất đáng ngợi khen, sự vĩ đại của Chúa không thể đo lường được.\n2. Thế hệ này rao giảng cho thế hệ kia hay công việc Chúa, và thiên hạ loan tin quyền năng của Ngài. Người ta nói đến vinh quang cao cả oai nghiêm, và phổ biến những điều kỳ diệu của Chúa.\n3. Người ta nói tới quyền năng trong những việc đáng sợ, và kể ra sự vĩ đại của Ngài. Người ta lớn tiếng khen ngợi lòng nhân hậu bao la, và hân hoan vì đức công minh của Chúa.",
+    "gospelAcclamation": "Mt 24:42a, 44",
+    "gospelAcclamationText": "Alleluia, alleluia! - Anh em hãy canh thức và hãy sẵn sàng, vì chính giờ phút anh em không ngờ, thì Con Người sẽ đến - Alleluia.",
+    "gospel": "Mt 24, 42-51"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-606",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-606",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/08-27.json"
+}

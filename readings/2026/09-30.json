@@ -1,0 +1,18 @@
+{
+  "date": "2026-09-30",
+  "monthDay": "9/30",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "G 9, 1-12. 14-16",
+    "psalm": "Tv 87, 10bc-11. 12-13. 14-15",
+    "psalmRefrain": "Lạy Chúa, nguyện cho lời con cầu thấu đến tai Chúa (c. 3a).",
+    "psalmText": "Đáp: Lạy Chúa, nguyện cho lời con cầu thấu đến tai Chúa (c. 3a).\n1. Lạy Chúa, con kêu lên Chúa mọi ngày, và con giang tay hướng về phía Chúa. Phải chăng Chúa còn làm những điều kỳ diệu cho người đã thác, hoặc giả những người chết sẽ sống lại và ngợi khen Ngài?\n2. Phải chăng người ta còn kể lại lòng nhân hậu Chúa trong mồ, và lòng trung thành Ngài trong nơi âm phủ? Những việc kỳ diệu của Chúa còn thấy được trong chỗ tối tăm, và ân sủng của Ngài trong nơi quên lãng?\n3. Phần con, lạy Chúa, con kêu lên Chúa, và tự bình minh lời nguyện của con sẽ tới tai Ngài. Lạy Chúa, nhân sao Chúa ghét bỏ linh hồn con, nhân sao Chúa ẩn mặt xa khuất khỏi con?",
+    "gospelAcclamation": "Tv 118, 8ab",
+    "gospelAcclamationText": "Alleluia, alleluia! - Lạy Chúa, những giới răn Chúa được lập ra cho tới muôn đời, được ban hành một cách chân thành và đoan chính. - Alleluia.",
+    "gospel": "Lc 9, 57-62"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-640",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-640",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/09-30.json"
+}

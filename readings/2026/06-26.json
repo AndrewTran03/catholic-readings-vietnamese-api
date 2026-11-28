@@ -1,0 +1,18 @@
+{
+  "date": "2026-06-26",
+  "monthDay": "6/26",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "2 V 25, 1-12",
+    "psalm": "Tv 136, 1-2. 3. 4-5. 6",
+    "psalmRefrain": "Lưỡi tôi dính vào cuống họng, nếu tôi không nhớ đến ngươi (c. 6a).",
+    "psalmText": "Đáp: Lưỡi tôi dính vào cuống họng, nếu tôi không nhớ đến ngươi (c. 6a).\n1. Trên bờ sông Babylon, chúng tôi ngồi khóc nức nở khi tưởng nhớ đến núi Sion. Trên những cây dương liễu miền đó, chúng tôi treo các cây lục huyền cầm của chúng tôi.\n2. Vì nơi này, quân canh ngục đòi chúng tôi vui vẻ hát lên. Họ giục chúng tôi rằng:\"Hãy vui mừng; hãy hát cho chúng ta nghe điệu ca Sion\".\n3. Lẽ nào chúng tôi ca hát ngợi khen Thiên Chúa trên đất khách quê người? Hỡi Giêrusalem, nếu tôi lại quên ngươi, thì cánh tay tôi sẽ bị khô đét.\n4. Lưỡi tôi dính vào cuống họng nếu tôi không nhớ đến ngươi, nếu tôi không đặt Giêrusalem trên tất cả mọi niềm vui thoả.",
+    "gospelAcclamation": "Mt 8:17",
+    "gospelAcclamationText": "Alleluia, alleluia! - Đức Kitô đã mang lấy các tật nguyền của ta, và gánh lấy các bệnh hoạn của ta. - Alleluia.",
+    "gospel": "Mt 8, 1-4"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-544",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-544",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/06-26.json"
+}

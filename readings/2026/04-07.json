@@ -1,0 +1,18 @@
+{
+  "date": "2026-04-07",
+  "monthDay": "4/7",
+  "season": "Easter",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Cv 2, 36-41",
+    "psalm": "Tv 32, 4-5. 18-19. 20 và 22",
+    "psalmRefrain": "Địa cầu đầy ân sủng Chúa",
+    "psalmText": "Đáp: Địa cầu đầy ân sủng Chúa\n1. Vì lời Chúa là lời chân chính, bao việc Chúa làm đều đáng cậy tin. Chúa yêu chuộng điều công minh chính trực, địa cầu đầy ân sủng Chúa.\n2. Kìa Chúa để mắt coi những kẻ kính sợ Ngài, nhìn xem những ai cậy trông ân sủng của Ngài, để cứu gỡ họ khỏi tay thần chết, và nuôi dưỡng họ trong cảnh cơ hàn.\n3. Linh hồn chúng con mong đợi Chúa, chính Ngài là Đấng phù trợ và che chở chúng con. Lạy Chúa, xin đổ lòng từ bi xuống trên chúng con, theo như chúng con tin cậy ở nơi Ngài.",
+    "gospelAcclamation": "Tv 118:24",
+    "gospelAcclamationText": "Alleluia, alleluia! – Đây là ngày Chúa đã làm ra, nào ta hãy vui mừng hoan hỷ. – Alleluia.",
+    "gospel": "Ga 20, 11-18"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-464",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-464",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/04-07.json"
+}

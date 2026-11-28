@@ -1,0 +1,19 @@
+{
+  "date": "2026-09-13",
+  "monthDay": "9/13",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Hc 27, 33 - 28, 9",
+    "psalm": "Tv 102, 1-2. 3-4. 9-10. 11-12",
+    "psalmRefrain": "Chúa là Đấng từ bi và hay thương xót, chậm bất bình và hết sức khoan nhân (c. 8).",
+    "psalmText": "Đáp: Chúa là Đấng từ bi và hay thương xót, chậm bất bình và hết sức khoan nhân (c. 8).\n1. Linh hồn tôi ơi, hãy chúc tụng Chúa, toàn thể con người tôi, hãy chúc tụng thánh danh Người. Linh hồn tôi ơi, hãy chúc tụng Chúa, và chớ khá quên mọi ân huệ của Người.\n2. Người đã thứ tha cho mọi điều sai lỗi, và chữa ngươi khỏi mọi tật nguyền. Người chuộc mạng ngươi khỏi chỗ vong thân; Người đội đầu ngươi bằng mão từ bi, ân sủng.\n3. Người không chấp tranh triệt để, cũng không đời đời giữ thế căm hờn. Người không xử với chúng tôi như chúng tôi đắc tội, và không trả đũa theo điều oan trái chúng tôi.\n4. Nhưng cũng như trời xanh cao vượt trên trái đất, lòng nhân hậu Người còn siêu việt hơn thế trên kẻ kính sợ Người. Cũng như từ đông sang tây xa vời vợi, Người đã ném tội lỗi xa khỏi chúng tôi.",
+    "secondReading": "Rm 14, 7-9",
+    "gospelAcclamation": "Ga 13:34",
+    "gospelAcclamationText": "Alleluia. Alleluia. Chúa nói: Thầy ban cho anh em một điều răn mới, là anh em hãy yêu thương nhau, như Thầy đã yêu thương anh em. Alleluia.",
+    "gospel": "Mt 18, 21-35"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-623",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-623",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/09-13.json"
+}

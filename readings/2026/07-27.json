@@ -1,0 +1,18 @@
+{
+  "date": "2026-07-27",
+  "monthDay": "7/27",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Gr 13, 1-11",
+    "psalm": "Đnl 32, 18-19. 20. 21",
+    "psalmRefrain": "Ngươi đã bỏ Chúa, Đấng đã sinh ra ngươi (c. 18a).",
+    "psalmText": "Đáp: Ngươi đã bỏ Chúa, Đấng đã sinh ra ngươi (c. 18a).\n1. Ngươi đã bỏ Chúa, Đấng đã sinh ra ngươi; đã quên Chúa, Đấng đã tạo thành ngươi. Chúa đã thấy, và Người đã nổi cơn thịnh nộ: vì con trai con gái Người đã trêu chọc Người.\n2. Chúa phán: Ta sẽ che giấu mặt Ta khỏi chúng, và nhìn xem tương lai chúng sẽ ra sao: vì là dòng giống ngỗ nghịch và là con bất hiếu.\n3. Chúng đã trêu chọc Ta bằng thứ chẳng phải là Chúa, đã lấy sự dối trá mà chọc giận Ta: Ta sẽ trêu chúng bằng thứ không phải là dân tộc, và sẽ dùng dân tộc dại dột làm cho chúng tức giận.",
+    "gospelAcclamation": "Gc 1:18",
+    "gospelAcclamationText": "Alleluia, alleluia! - Chúa Cha đã tự ý dùng lời chân lý mà sinh ra chúng ta, để chúng ta nên như của đầu mùa trong các thọ tạo của Người. - Alleluia.",
+    "gospel": "Mt 13, 31-35"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-575",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-575",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/07-27.json"
+}

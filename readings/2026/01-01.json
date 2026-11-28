@@ -1,0 +1,19 @@
+{
+  "date": "2026-01-01",
+  "monthDay": "1/1",
+  "season": "Christmas",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Ds 6, 22-27",
+    "psalm": "Tv 66, 2-3. 5. 6 và 8",
+    "psalmRefrain": "Xin Thiên Chúa xót thương và ban phúc lành cho chúng con (c. 2a).",
+    "psalmText": "Đáp: Xin Thiên Chúa xót thương và ban phúc lành cho chúng con (c. 2a).\n1. Xin Thiên Chúa xót thương và ban phúc lành cho chúng con; xin chiếu giãi trên chúng con ánh sáng tôn nhan Chúa, để trên địa cầu người ta nhìn biết đường lối của Ngài, cho chư dân thiên hạ được biết rõ ơn Ngài cứu độ.\n2. Các dân tộc hãy vui mừng hoan hỉ, vì Ngài công bình cai trị chư dân, và Ngài cai quản các nước địa cầu.\n3. Chư dân, hãy ca tụng Ngài; thân lạy Chúa, hết thảy chư dân hãy ca tụng Ngài! Xin Thiên Chúa ban phúc lành cho chúng con, và cho khắp cùng bờ cõi trái đất kính sợ Ngài.",
+    "secondReading": "Gl 4, 4-7",
+    "gospelAcclamation": "Hr 1, 1-2",
+    "gospelAcclamationText": "Alleluia, alleluia! - Thuở xưa, nhiều lần nhiều cách, Thiên Chúa đã dùng các tiên tri mà phán dạy cha ông, nhưng đến thời sau hết, tức là trong những ngày này, Người đã phán dạy chúng ta nơi người Con. - Alleluia.",
+    "gospel": "Lc 2, 16-21"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-368",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-368",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/01-01.json"
+}

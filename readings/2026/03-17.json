@@ -1,0 +1,18 @@
+{
+  "date": "2026-03-17",
+  "monthDay": "3/17",
+  "season": "Lent",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Ed 47, 1-9. 12",
+    "psalm": "Tv 45, 2-3. 5-6. 8-9",
+    "psalmRefrain": "Chúa thiên binh hằng ở cùng ta, và ta được Chúa Gia-cóp hằng bảo vệ",
+    "psalmText": "Đáp: Chúa thiên binh hằng ở cùng ta, và ta được Chúa Gia-cóp hằng bảo vệ\n1. Chúa là nơi ẩn náu và là sức mạnh của chúng ta, Người hằng cứu giúp khi ta sầu khổ. Dầu đất có rung chuyển, ta không sợ chi, dầu núi đổ xuống đầy lòng biển cả.\n2. Nước dòng sông làm cho thành Chúa vui mừng, làm hân hoan cung thánh Đấng Tối Cao hiển ngự. Chúa ở giữa thành, nên nó không chuyển rung, lúc tinh sương, thành được Chúa cứu giúp.\n3. Chúa thiên binh hằng ở cùng ta, ta được Chúa Gia-cóp hằng bảo vệ. Các ngươi hãy đến mà xem mọi kỳ công Chúa làm, Người thực hiện muôn kỳ quan trên vũ trụ.",
+    "gospelAcclamation": "Tv 51:12a, 14a",
+    "gospelAcclamationText": "Lạy Chúa Trời, xin tạo cho con một tấm lòng trong trắng, xin ban lại cho con niềm vui vì được ngài cứu độ.",
+    "gospel": "Ga 5, 1-3a. 5-16"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-443",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-443",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/03-17.json"
+}

@@ -1,0 +1,18 @@
+{
+  "date": "2026-04-21",
+  "monthDay": "4/21",
+  "season": "Easter",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Cv 7, 51-59",
+    "psalm": "Tv 30, 3cd-4. 6ab và 7b và 8a. 17 và 21ab",
+    "psalmRefrain": "Lạy Chúa, con phó thác tâm hồn trong tay Chúa",
+    "psalmText": "Đáp: Lạy Chúa, con phó thác tâm hồn trong tay Chúa\n1. Xin Chúa trở thành núi đá cho con trú ẩn, thành chiến luỹ kiên cố để cứu độ con, bởi Chúa là Tảng đá, là chiến luỹ của con; vì uy danh Ngài, Ngài sẽ dìu dắt và hướng dẫn con.\n2. Con phó thác tâm hồn trong tay Chúa, lạy Chúa, lạy Thiên Chúa trung thành, xin cứu chữa con. Còn phần con, con tin cậy ở Chúa, con sẽ hân hoan mừng rỡ vì đức từ bi của Chúa.\n3. Xin cho tôi tớ Chúa được thấy long nhan dịu hiền, xin cứu sống con theo lượng từ bi của Chúa. Chúa che chở họ dưới bóng long nhan Ngài, cho khỏi người ta âm mưu làm hại. – Đáp.",
+    "gospelAcclamation": "Ga 6:35ab",
+    "gospelAcclamationText": "Alleluia, alleluia! – Chúa nói:\"Chính tôi là bánh trường sinh. Ai đến với tôi, không phải đói bao giờ.\"– Alleluia.",
+    "gospel": "Ga 6, 30-35"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-478",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-478",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/04-21.json"
+}

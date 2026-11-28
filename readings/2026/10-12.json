@@ -1,0 +1,18 @@
+{
+  "date": "2026-10-12",
+  "monthDay": "10/12",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Gl 4, 22-24. 26-27. 31 - 5, 1",
+    "psalm": "Tv 112, 1-2. 3-4. 5a và 6-7",
+    "psalmRefrain": "Nguyện danh Chúa được chúc tụng đến muôn đời! (c. 2).",
+    "psalmText": "Đáp: Nguyện danh Chúa được chúc tụng đến muôn đời! (c. 2).\n1. Hãy ngợi khen, hỡi những người tôi tớ Chúa, chư vị hãy ngợi khen danh Chúa! Nguyện danh Chúa được chúc tụng từ bây giờ và cho đến muôn đời!\n2. Từ mặt trời mọc lên tới khi lặn xuống, nguyện cho danh Chúa được ngợi khen! Chúa siêu việt trên hết thảy chư dân, trên muôn cõi trời, là vinh quang của Chúa.\n3. Ai được như Thiên Chúa chúng ta, Người để mắt nhìn coi khắp cả trên trời dưới đất? Người nâng kẻ hèn hạ lên khỏi trần ai, và rước người nghèo khó khỏi nơi phẩn thổ.",
+    "gospelAcclamation": "Tv 95:8",
+    "gospelAcclamationText": "Alleluia. Alleluia. Ngày hôm nay, anh em chớ cứng lòng, nhưng hãy nghe tiếng Chúa. Alleluia.",
+    "gospel": "Lc 11, 29-32"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-652",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-652",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/10-12.json"
+}

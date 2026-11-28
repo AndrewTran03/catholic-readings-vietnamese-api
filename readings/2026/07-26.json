@@ -1,0 +1,19 @@
+{
+  "date": "2026-07-26",
+  "monthDay": "7/26",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "1 V 3, 5. 7-12",
+    "psalm": "Tv 118, 57 và 72. 76-77. 127-128. 129-130",
+    "psalmRefrain": "Lạy Chúa, con yêu chuộng luật pháp của Chúa biết bao! (c. 97a)",
+    "psalmText": "Đáp: Lạy Chúa, con yêu chuộng luật pháp của Chúa biết bao! (c. 97a)\n1. Lạy Chúa, con xưng thực kỷ phần của con là tuân giữ những lời ban dạy của Ngài. Đối với con, luật pháp do miệng Chúa đáng chuộng hơn vàng bạc châu báu muôn ngàn.\n2. Xin Chúa tỏ lòng thương hầu uỷ lạo con, theo như lời đã hứa cùng tôi tớ Chúa. Nguyện Chúa xót thương cho con được sống, vì luật pháp Ngài là sự sung sướng của con.\n3. Bởi thế nên con yêu quý chỉ thị Ngài hơn vàng, và hơn cả vàng ròng tinh khiết. Bởi thế nên con tự chọn tất cả huấn lệnh của Ngài; hết thảy đường lối gian tà con đều ghét bỏ.\n4. Kỳ diệu thay những lời Ngài nghiêm huấn, bởi thế linh hồn con vẫn tuân theo. Sự mạc khải lời Ngài soi sáng và dạy bảo những người chưa kinh nghiệm.",
+    "secondReading": "Rm 8, 28-30",
+    "gospelAcclamation": "Mt 11:25",
+    "gospelAcclamationText": "Alleluia, alleluia! - Lạy Cha là Chúa Tể trời đất, con xin ngợi khen Cha, vì Cha đã mặc khải mầu nhiệm Nước Trời cho những người bé mọn. - Alleluia.",
+    "gospel": "Mt 13, 44-46 {hoặc 44-52}"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-574",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-574",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/07-26.json"
+}

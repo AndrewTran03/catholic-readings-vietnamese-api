@@ -1,0 +1,19 @@
+{
+  "date": "2026-11-02",
+  "monthDay": "11/2",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Kn 3, 1-9",
+    "psalm": "Tv 22, 1-3a. 3b-4. 5. 6",
+    "psalmRefrain": "Chúa chăn nuôi tôi, tôi chẳng thiếu thốn chi (c. 5).",
+    "psalmText": "Đáp: Chúa chăn nuôi tôi, tôi chẳng thiếu thốn chi (c. 5).",
+    "secondReading": "Rm 5, 5-11",
+    "gospelAcclamation": "Mt 25:34",
+    "gospelAcclamationText": "Alleluia. Alleluia. Chúa nói: Nào những kẻ Cha Ta chúc phúc, hãy đến thừa hưởng Vương Quốc dọn sẵn cho các ngươi, ngay từ thuở tạo thiên lập địa. Alleluia.",
+    "gospel": "Ga 6, 37-40"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-673",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-673",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/11-02.json"
+}

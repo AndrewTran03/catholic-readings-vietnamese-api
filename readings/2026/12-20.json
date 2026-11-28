@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-20",
+  "monthDay": "12/20",
+  "season": "Advent",
+  "source": "ktcgkpv",
+  "readings": {
+    "firstReading": "2 Sm 7,1-5.8b-12.14a.16",
+    "psalm": "Tv 88,2-3.4-5.27 và 29 (Đ. x. c.2a)",
+    "psalmRefrain": "Lạy Chúa, tình thương Chúa, đời đời con ca tụng.",
+    "psalmText": "Đáp: Lạy Chúa, tình thương Chúa, đời đời con ca tụng.\n1. Tình thương Chúa, đời đời con ca tụng, qua muôn ngàn thế hệ miệng con rao giảng lòng thành tín của Ngài. Vâng con nói: “Tình thương ấy được xây dựng tới thiên thu, lòng thành tín Chúa được thiết lập trên trời.”\n2. Xưa Chúa phán: “Ta đã giao ước với người Ta tuyển chọn, đã thề cùng Đa-vít, nghĩa bộc Ta, rằng: dòng dõi ngươi, Ta thiết lập cho đến ngàn đời, ngai vàng ngươi, Ta xây dựng qua muôn thế hệ.”\n3. Người sẽ thưa với Ta: “Ngài chính là Thân Phụ, là Thiên Chúa con thờ, là núi đá cho con được cứu độ!” Ta sẽ yêu thương Người đến muôn thuở và thành tín giữ giao ước với Người.",
+    "secondReading": "Rm 16,25-27",
+    "gospelAcclamation": "Lc 1,38",
+    "gospelAcclamationText": "Ha-lê-lui-a. Ha-lê-lui-a. Tôi đây là nữ tỳ của Chúa, xin Chúa cứ làm cho tôi như lời sứ thần nói. Ha-lê-lui-a.",
+    "gospel": "Lc 1,26-38"
+  },
+  "sourceLink": "https://ktcgkpv.org/readings/mass-reading",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-721",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/12-20.json"
+}

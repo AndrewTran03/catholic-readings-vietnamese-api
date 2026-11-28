@@ -1,0 +1,18 @@
+{
+  "date": "2026-06-06",
+  "monthDay": "6/6",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "2 Tm 4, 1-8",
+    "psalm": "Tv 70, 8-9. 14-15ab. 16-17. 22",
+    "psalmRefrain": "Miệng con sẽ loan truyền sự Chúa công minh (x. c. 15).",
+    "psalmText": "Đáp: Miệng con sẽ loan truyền sự Chúa công minh (x. c. 15).\n1. Miệng con đầy lời ca ngợi Chúa, và suốt ngày con ca hát vinh quang Ngài. Xin Chúa đừng bỏ con trong lúc tuổi già, khi con đã kiệt sức, xin chớ bỏ rơi con.\n2. Phần con sẽ luôn luôn trông cậy, ngày ngày con sẽ thêm lời ngợi khen Chúa. Miệng con sẽ loan truyền sự Chúa công minh, và suốt ngày con kể ra ơn Ngài giúp đỡ, thực con không sao mà kể cho cùng.\n3. Con sẽ kể ra uy quyền Thiên Chúa, lạy Chúa, con sẽ ca ngợi đức công minh của Ngài. Lạy Chúa, Chúa đã dạy con từ hồi niên thiếu, và tới bây giờ con còn kể những sự lạ của Ngài.\n4. Phần con, với cây cầm thụ, con ca lòng trung thành Ngài; lạy Chúa, với cây huyền cầm, con sẽ hát mừng Chúa, lạy Đấng thánh của Israel.",
+    "gospelAcclamation": "Mt 5:3",
+    "gospelAcclamationText": "Alleluia, alleluia! - Phúc thay ai có tâm hồn nghèo khó, vì Nước Trời là của họ. - Alleluia.",
+    "gospel": "Mc 12, 38-44"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-524",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-524",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/06-06.json"
+}

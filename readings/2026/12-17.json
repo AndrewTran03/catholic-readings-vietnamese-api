@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-17",
+  "monthDay": "12/17",
+  "season": "Advent",
+  "source": "ktcgkpv",
+  "readings": {
+    "firstReading": "St 49,2.8-10",
+    "psalm": "Tv 71,1-2.3-4ab.7-8.17 (Đ. x. c.7)",
+    "psalmRefrain": "Triều đại Người, đua nở hoa công lý và thái bình thịnh trị đến muôn đời.",
+    "psalmText": "Đáp: Triều đại Người, đua nở hoa công lý và thái bình thịnh trị đến muôn đời.\n1. Tâu Thượng Đế, xin ban quyền bính Ngài cho vị Tân Vương, trao công lý Ngài vào tay Thái Tử, để Tân Vương xét xử dân Ngài theo công lý, và bênh vực quyền lợi kẻ nghèo hèn.\n2. Núi đem lại cảnh hoà bình trăm họ, đồi rước về nền công lý vạn dân. Người sẽ bảo toàn quyền lợi dân cùng khổ, ra tay cứu độ kẻ khó nghèo.\n3. Triều đại Người, đua nở hoa công lý và thái bình thịnh trị tới ngày nao tuế nguyệt chẳng còn. Người làm bá chủ từ biển này qua biển nọ, từ Sông Cả đến tận cùng cõi đất.\n4. Danh thơm Người sẽ trường tồn vạn kỷ, nức tiếng gần xa dưới ánh mặt trời. Ước gì mọi sắc tộc trần gian, nhờ Người được chúc lành, và muôn dân thiên hạ ngợi khen Người có phúc.",
+    "gospelAcclamationText": "Ha-lê-lui-a. Ha-lê-lui-a. Lạy Ngôi Lời khôn ngoan của Đấng Tối Cao, Ngài an bài mọi sự, mạnh mẽ nhưng dịu dàng. Xin đến mà chỉ dạy đường khôn ngoan cho chúng con. Ha-lê-lui-a.",
+    "gospel": "Mt 1,1-17"
+  },
+  "sourceLink": "https://ktcgkpv.org/readings/mass-reading",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-718",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/12-17.json"
+}

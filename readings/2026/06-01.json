@@ -1,0 +1,18 @@
+{
+  "date": "2026-06-01",
+  "monthDay": "6/1",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "2 Pr 1, 1-7",
+    "psalm": "Tv 90, 1-2. 14-15ab. 15c-16",
+    "psalmRefrain": "Lạy Chúa con, con tin cậy ở Ngài (x. c. 2b).",
+    "psalmText": "Đáp: Lạy Chúa con, con tin cậy ở Ngài (x. c. 2b).\n1. Bạn sống trong sự che chở của Đấng Tối Cao; bạn cư ngụ dưới bóng của Đấng Toàn Năng. Hãy thưa cùng Chúa:\"Chúa là chiến lũy, là nơi con nương náu, lạy Chúa con, con tin cậy ở Ngài\".\n2. Vì người yêu mến Ta, Ta sẽ giải thoát cho, Ta sẽ che chở người bởi lẽ người nhìn biết danh Ta. Người sẽ kêu cầu Ta và Ta sẽ nhậm lời, Ta sẽ ở cùng người trong lúc gian truân.\n3. Ta sẽ cứu gỡ và làm vinh dự cho người. Ta sẽ làm cho người thoả mãn cuộc đời trường thọ, và cho người nhìn thấy ơn cứu độ của Ta.",
+    "gospelAcclamation": "x. Kh 1:5ab",
+    "gospelAcclamationText": "Alleluia, alleluia! - Lạy Chúa Giêsu Kitô là vị Chứng Nhân trung thành, là Trưởng Tử trong số những người từ cõi chết trỗi dậy, Chúa đã yêu mến chúng con, và đã lấy máu mình rửa sạch tội lỗi chúng con. - Alleluia.",
+    "gospel": "Mc 12, 1-12"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-519",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-519",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/06-01.json"
+}

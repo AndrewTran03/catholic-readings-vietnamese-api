@@ -1,0 +1,18 @@
+{
+  "date": "2026-08-08",
+  "monthDay": "8/8",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Kb 1, 12 - 2, 4",
+    "psalm": "Tv 9, 8-9. 10-11. 12-13",
+    "psalmRefrain": "Lạy Chúa, Chúa không bỏ rơi kẻ kiếm tìm Chúa (c. 11b).",
+    "psalmText": "Đáp: Lạy Chúa, Chúa không bỏ rơi kẻ kiếm tìm Chúa (c. 11b).\n1. Chúa ngự trị tới muôn đời, Người dựng vững ngai vàng ngõ hầu cai trị. Người công minh thống trị địa cầu, Người chính trực xét xử chư dân.\n2. Chúa là chỗ dung thân cho người bị ức, chỗ dung thân dành cho những lúc gian truân, để những ai nhìn biết uy danh, cậy trông vào Chúa, vì lạy Chúa, Chúa không bỏ rơi kẻ kiếm tìm Ngài.\n3. Hãy đàn ca Chúa, Người ngự ở Sion; hãy loan truyền công cuộc Chúa khắp chư dân: vì Đấng đòi nợ máu, Người nhớ họ, Người không quên tiếng kêu của những kẻ cơ bần.",
+    "gospelAcclamation": "2 Tm 1:10",
+    "gospelAcclamationText": "Alleluia, alleluia! - Đấng Cứu Độ chúng ta là Đức Giêsu Kitô đã tiêu diệt thần chết, và đã dùng Tin Mừng mà làm sáng tỏ phúc trường sinh. - Alleluia.",
+    "gospel": "Mt 17, 14-19"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-587",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-587",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/08-08.json"
+}

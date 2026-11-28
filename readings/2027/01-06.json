@@ -1,0 +1,18 @@
+{
+  "date": "2027-01-06",
+  "monthDay": "1/6",
+  "season": "Christmas",
+  "source": "ktcgkpv",
+  "readings": {
+    "firstReading": "1 Ga 4,11-18",
+    "psalm": "Tv 71,1-2.10-11.12-13 (Đ. x. c.11)",
+    "psalmRefrain": "Lạy Chúa, muôn dân nước sẽ thờ lạy Ngài.",
+    "psalmText": "Đáp: Lạy Chúa, muôn dân nước sẽ thờ lạy Ngài.\n1. Tâu Thượng Đế, xin ban quyền bính Ngài cho vị Tân Vương, trao công lý Ngài vào tay Thái Tử, để Tân Vương xét xử dân Ngài theo công lý, và bênh vực quyền lợi kẻ nghèo hèn.\n2. Từ Tác-sít và hải đảo xa xăm, hàng vương giả sẽ về triều cống. Cả những vua Ả-rập, Xơ-va, cũng đều tới tiến dâng lễ vật. Mọi quân vương phủ phục trước bệ rồng, muôn dân nước thảy đều phụng sự.\n3. Người giải thoát bần dân kêu khổ và kẻ khốn cùng không chỗ tựa nương, chạnh lòng thương ai bé nhỏ khó nghèo. Mạng sống dân nghèo, Người ra tay tế độ.",
+    "gospelAcclamation": "x. 1 Tm 3,16",
+    "gospelAcclamationText": "Ha-lê-lui-a. Ha-lê-lui-a. Lạy Chúa Ki-tô, vinh danh Chúa là Đấng được loan truyền giữa muôn dân. Vinh danh Chúa là Đấng cả hoàn cầu tin kính. Ha-lê-lui-a.",
+    "gospel": "Mc 6,45-52"
+  },
+  "sourceLink": "https://ktcgkpv.org/readings/mass-reading",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-739",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2027/01-06.json"
+}

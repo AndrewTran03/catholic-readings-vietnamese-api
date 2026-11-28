@@ -1,0 +1,18 @@
+{
+  "date": "2026-01-09",
+  "monthDay": "1/9",
+  "season": "Christmas",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "1 Ga 5, 5-6. 8-13 (Hl 5-13)",
+    "psalm": "Tv 147, 12-13. 14-15. 19-20",
+    "psalmRefrain": "Giêrusalem hỡi, hãy ngợi khen Chúa (c. 12a).",
+    "psalmText": "Đáp: Giêrusalem hỡi, hãy ngợi khen Chúa (c. 12a).\n1. Giêrusalem hỡi, hãy ngợi khen Chúa! Hãy ngợi khen Thiên Chúa của ngươi, hỡi Sion! Vì Người đã giữ chặt các then cửa thành ngươi; Người đã chúc phúc cho con cái ngươi trong thành nội.\n2. Người sắp đặt bờ cõi ngươi trong thanh bình, cho ngươi hưởng no nê những tinh hoa lúa miến. Người đã sai Lời Người xuống cõi trần ai, và Lời Người lanh chai chạy rảo.\n3. Người đã loan truyền Lời Người cho Giacóp, những thánh chỉ và huấn lệnh Người cho Israel. Người đã không làm cho dân tộc nào như thế; Người đã không công bố cho họ các huấn lệnh của Người.",
+    "gospelAcclamation": "Mt 4:23",
+    "gospelAcclamationText": "Alleluia, alleluia. - Đức Giêsu rao giảng Tin Mừng Nước Trời, và chữa hết mọi kẻ bệnh hoạn tật nguyền trong dân. - Alleluia.",
+    "gospel": "Lc 5, 12-16"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-376",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-376",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/01-09.json"
+}

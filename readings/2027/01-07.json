@@ -1,0 +1,18 @@
+{
+  "date": "2027-01-07",
+  "monthDay": "1/7",
+  "season": "Christmas",
+  "source": "ktcgkpv",
+  "readings": {
+    "firstReading": "1 Ga 4,19 - 5,4",
+    "psalm": "Tv 71,1-2.13b-14 và 15bc.17 (Đ. c.11)",
+    "psalmRefrain": "Lạy Chúa, muôn dân nước sẽ thờ lạy Ngài.",
+    "psalmText": "Đáp: Lạy Chúa, muôn dân nước sẽ thờ lạy Ngài.\n1. Tâu Thượng Đế, xin ban quyền bính Ngài cho vị Tân Vương, trao công lý Ngài vào tay Thái Tử, để Tân Vương xét xử dân Ngài theo công lý, và bênh vực quyền lợi kẻ nghèo hèn.\n2. Mạng sống dân nghèo, Người ra tay tế độ giải thoát cho khỏi áp bức bạo tàn, từng giọt máu họ, Người đều coi là quý. Thiên hạ sẽ đem vàng Ả-rập tiến dâng lên, và cầu xin cho Người luôn mãi.\n3. Danh thơm Người sẽ trường tồn vạn kỷ, nức tiếng gần xa dưới ánh mặt trời. Ước gì mọi sắc tộc trần gian, nhờ Người được chúc lành, và muôn dân thiên hạ ngợi khen Người có phúc.",
+    "gospelAcclamation": "Lc 4,18",
+    "gospelAcclamationText": "Ha-lê-lui-a. Ha-lê-lui-a. Chúa đã sai tôi đi loan báo Tin Mừng cho kẻ nghèo hèn, công bố cho kẻ bị giam cầm biết họ được tha. Ha-lê-lui-a.",
+    "gospel": "Lc 4,14-22a"
+  },
+  "sourceLink": "https://ktcgkpv.org/readings/mass-reading",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-740",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2027/01-07.json"
+}

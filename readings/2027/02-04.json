@@ -1,0 +1,18 @@
+{
+  "date": "2027-02-04",
+  "monthDay": "2/4",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Hr 12, 18-19. 21-24",
+    "psalm": "Tv 47, 2-3a. 3b-4. 9. 10-11.",
+    "psalmRefrain": "Ôi Thiên Chúa, chúng con tưởng nhớ lại lòng thương xót của Chúa, ngay trong nơi đền thánh của Ngài (c. 10).",
+    "psalmText": "Đáp: Ôi Thiên Chúa, chúng con tưởng nhớ lại lòng thương xót của Chúa, ngay trong nơi đền thánh của Ngài (c. 10).\n1. Chúa vĩ đại và rất đáng ngợi khen trong thành trì của Thiên Chúa chúng ta. Núi thánh của Ngài là ngọn đồi duyên dáng, niềm hoan lạc của khắp cả địa cầu.\n2. Núi Sion là cùng kiệt phương bắc, là thành trì của Đức Đại Đế. Thiên Chúa ngự trong thành quách của Ngài, tự chứng tỏ Ngài là an toàn chiến luỹ.\n3. Chúng tôi đã nhìn thấy, như đã nghe kể lại, trong thành trì của Chúa thiên binh, trong thành trì của Thiên Chúa chúng tôi: Thiên Chúa kiên thủ thành đó tới muôn đời.\n4. Ôi Thiên Chúa, chúng con tưởng nhớ lại lòng thương xót của Chúa, ngay trong nơi đền thánh của Ngài. Ôi Thiên Chúa, cũng như thánh danh Ngài, lời khen ngợi Ngài sẽ vang cùng cõi đất. Tay hữu Ngài đầy đức công minh.",
+    "gospelAcclamation": "Mc 1,15",
+    "gospelAcclamationText": "Alleluia, alleluia! - CHÚA nói: Triều đại THIÊN CHÚA đã đến gần. Anh em hãy sám hối và tin vào Tin Mừng. - Alleluia.",
+    "gospel": "Mc 6, 7-13"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-769",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-769",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2027/02-04.json"
+}

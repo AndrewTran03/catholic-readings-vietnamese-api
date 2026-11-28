@@ -1,0 +1,18 @@
+{
+  "date": "2026-06-27",
+  "monthDay": "6/27",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Ac 2, 2. 10-14. 18-19",
+    "psalm": "Tv 73, 1-2. 3-5a. 5b-7. 20-21",
+    "psalmRefrain": "Đời sống con người cơ khổ, xin Chúa đừng nỡ quên hoài (c. 19b).",
+    "psalmText": "Đáp: Đời sống con người cơ khổ, xin Chúa đừng nỡ quên hoài (c. 19b).\n1. Lạy Chúa, tại sao Chúa ruồng bỏ chúng con hoài? Tại sao Chúa nung nấu lửa hận với đoàn chiên Chúa? Xin nhớ lại cộng đồng Chúa thiết lập tự thuở xa xưa, xin nhớ bộ lạc Chúa đã chuộc để làm phần tư hữu, xin nhớ lại núi Sion, nơi Chúa đã đặt ngai toà!\n2. Xin Chúa dời gót tới nơi hoang tàn vĩnh viễn: tên thù đã tàn phá hết trong thánh điện của Ngài. Trong hội đường của Chúa, quân nghịch đã rống lên, chúng đã đặt cờ hiệu của chúng trên đài chiến thắng.\n3. Chúng giống như kẻ trong rừng rậm vung lưỡi rìu! Chúng cũng dùng rìu búa bổ vào cửa hội đường như thế, chúng đã châm lửa đốt thánh điện của Ngài, chúng chà đạp cung lâu danh Ngài tận đất!\n4. Xin Chúa nhìn lại lời minh ước, vì nơi hang hốc và đồng ruộng đầy dẫy bạo hành. Xin đừng để người khiêm cung trở về tủi hổ, xin cho người cơ hàn nghèo khổ được ngợi khen danh Chúa.",
+    "gospelAcclamation": "Mt 8:17",
+    "gospelAcclamationText": "Alleluia, alleluia! - Đức Kitô đã mang lấy các tật nguyền của ta, và gánh lấy các bệnh hoạn của ta. - Alleluia.",
+    "gospel": "Mt 8, 5-17"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-545",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-545",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/06-27.json"
+}

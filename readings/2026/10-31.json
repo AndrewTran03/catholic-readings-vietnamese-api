@@ -1,0 +1,18 @@
+{
+  "date": "2026-10-31",
+  "monthDay": "10/31",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Pl 1, 18b-26",
+    "psalm": "Tv 41, 2. 3. 5bcd",
+    "psalmRefrain": "Hồn tôi khát Chúa Trời, Chúa Trời hằng sống (c. 3a).",
+    "psalmText": "Đáp: Hồn tôi khát Chúa Trời, Chúa Trời hằng sống (c. 3a).\n1. Như nai rừng khát mong nguồn nước, hồn con khát Chúa, ôi Chúa trời con!\n2. Hồn tôi khát Chúa Trời, Chúa Trời hằng sống, ngày nào tôi được tìm về ra mắt Chúa Trời?\n3. Tôi nhớ lúc xưa đi giữa muôn người, tôi đứng đầu đưa dân tiến vào nhà Đức Chúa Trời, giữa muôn tiếng reo mừng, ca ngợi.",
+    "gospelAcclamation": "Mt 11:29ab",
+    "gospelAcclamationText": "Alleluia. Alleluia. Chúa nói: Anh em hãy mang lấy ách của tôi, và hãy học với tôi, vì tôi có lòng hiền hậu và khiêm nhường. Alleluia.",
+    "gospel": "Lc 14, 1. 7-11"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-671",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-671",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/10-31.json"
+}

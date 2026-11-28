@@ -1,0 +1,18 @@
+{
+  "date": "2026-07-20",
+  "monthDay": "7/20",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Mk 6, 1-4. 6-8",
+    "psalm": "Tv 49, 5-6. 8-9. 16bc-17. 21 và 23",
+    "psalmRefrain": "Ai đi đường ngay thẳng, Ta chỉ cho thấy ơn Thiên Chúa cứu độ (c. 23b).",
+    "psalmText": "Đáp: Ai đi đường ngay thẳng, Ta chỉ cho thấy ơn Thiên Chúa cứu độ (c. 23b).\n1.\"Hãy tập họp cho Ta các tín đồ đã ký lời giao ước của Ta cùng hy sinh lễ\". Và trời cao sẽ loan truyền sự công chính của Ngài, vì chính Đức Thiên Chúa, Ngài là thẩm phán.\n2. Ta không khiển trách ngươi về chuyện dâng lễ vật, vì lễ toàn thiêu của ngươi đặt ở trước mặt Ta luôn. Ta không nhận từ nhà ngươi một con bò con, cũng không nhận từ đoàn chiên ngươi những con dê đực.\n3. Tại sao ngươi ưa kể ra những điều huấn lệnh, và miệng ngươi thường nói về minh ước của Ta? Ngươi là kẻ không ưa lời giáo huấn, và ném bỏ lời Ta lại sau lưng.\n4. Ngươi làm thế, mà Ta đành yên lặng? Ngươi đã tưởng rằng Ta cũng giống như ngươi? Ta sẽ bắt lỗi, sẽ phơi bày trước mặt ngươi tất cả. Ai hiến dâng lời khen ngợi, người đó trọng kính Ta; ai đi đường ngay thẳng, Ta chỉ cho thấy ơn Thiên Chúa cứu độ.",
+    "gospelAcclamation": "Tv 95:8",
+    "gospelAcclamationText": "Alleluia, alleluia! - Ngày hôm nay, anh em chớ cứng lòng, nhưng hãy nghe tiếng Chúa. - Alleluia.",
+    "gospel": "Mt 12, 38-42"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-568",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-568",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/07-20.json"
+}

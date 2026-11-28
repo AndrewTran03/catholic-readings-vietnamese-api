@@ -1,0 +1,18 @@
+{
+  "date": "2027-01-04",
+  "monthDay": "1/4",
+  "season": "Christmas",
+  "source": "ktcgkpv",
+  "readings": {
+    "firstReading": "1 Ga 3,22 - 4,6",
+    "psalm": "Tv 2,7-8.10-11 (Đ. c.8a)",
+    "psalmRefrain": "Con cứ xin, rồi Cha ban tặng muôn dân nước làm sản nghiệp riêng.",
+    "psalmText": "Đáp: Con cứ xin, rồi Cha ban tặng muôn dân nước làm sản nghiệp riêng.\n1. Tân vương lên tiếng: Tôi xin đọc sắc phong của Chúa, Người phán bảo tôi rằng: “Con là con của Cha, ngày hôm nay Cha đã sinh ra con. Con cứ xin, rồi Cha ban tặng muôn dân nước làm sản nghiệp riêng, toàn cõi đất làm phần lãnh địa.\n2. Vậy giờ đây, hỡi các vua chúa, hãy biết điều, thủ lãnh trần gian, nào tỉnh ngộ! Đem lòng kính sợ mà phụng thờ Đức Chúa, hãy khiếp run phủ phục dưới chân Người!",
+    "gospelAcclamation": "x. Mt 4,23",
+    "gospelAcclamationText": "Ha-lê-lui-a. Ha-lê-lui-a. Đức Giê-su rao giảng Tin Mừng Nước Trời, và chữa hết mọi kẻ bệnh hoạn tật nguyền trong dân. Ha-lê-lui-a.",
+    "gospel": "Mt 4,12-17.23-25"
+  },
+  "sourceLink": "https://ktcgkpv.org/readings/mass-reading",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-737",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2027/01-04.json"
+}

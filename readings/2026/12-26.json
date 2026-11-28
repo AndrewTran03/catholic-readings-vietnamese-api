@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-26",
+  "monthDay": "12/26",
+  "season": "Christmas",
+  "source": "ktcgkpv",
+  "readings": {
+    "firstReading": "Cv 6,8-10; 7,54-60",
+    "psalm": "Tv 30,3bc-4.6 và 8a.16bc-17 (Đ. c.6a)",
+    "psalmRefrain": "Trong tay Ngài, lạy Chúa, con xin phó thác hồn con.",
+    "psalmText": "Đáp: Trong tay Ngài, lạy Chúa, con xin phó thác hồn con.\n1. Xin Ngài nên như núi đá cho con trú ẩn, như thành trì để cứu độ con. Núi đá và thành luỹ bảo vệ con, chính là Chúa. Vì danh dự Ngài, xin dẫn đường chỉ lối cho con.\n2. Trong tay Ngài, con xin phó thác hồn con, Ngài đã cứu chuộc con, lạy Chúa Trời thành tín. Được Ngài thương, con vui mừng hớn hở, vì Ngài đã đoái nhìn phận con cùng khốn.\n3. Xin giải thoát con khỏi tay địch thủ, khỏi người bách hại con. Xin toả ánh tôn nhan rạng ngời trên tôi tớ Ngài đây, và lấy tình thương mà cứu độ.",
+    "gospelAcclamation": "Tv 117,26a và 27a",
+    "gospelAcclamationText": "Ha-lê-lui-a. Ha-lê-lui-a. Nguyện xin Chúa tuôn đổ phúc lành cho người tiến vào đây nhân danh Chúa; Đức Chúa là Thượng Đế, Người giãi sáng trên ta. Ha-lê-lui-a.",
+    "gospel": "Mt 10,17-22"
+  },
+  "sourceLink": "https://ktcgkpv.org/readings/mass-reading",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-727",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/12-26.json"
+}

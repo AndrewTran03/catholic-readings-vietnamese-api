@@ -1,0 +1,18 @@
+{
+  "date": "2026-06-17",
+  "monthDay": "6/17",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "2 V 2, 1. 6-14",
+    "psalm": "Tv 30, 20. 21. 24",
+    "psalmRefrain": "Lòng chư vị hãy can trường mạnh bạo, hết thảy chư vị là người cậy trông ở Chúa (c. 25).",
+    "psalmText": "Đáp: Lòng chư vị hãy can trường mạnh bạo, hết thảy chư vị là người cậy trông ở Chúa (c. 25).\n1. Lạy Chúa, vĩ đại thay lòng nhân hậu Chúa, lòng nhân hậu Ngài dành để cho những kẻ kính sợ Ngài, lòng nhân hậu Ngài ban cho những ai tìm nương tựa Ngài, ngay trước mặt con cái người ta.\n2. Chúa che chở họ dưới bóng long nhan Ngài, cho khỏi người ta âm mưu làm hại. Chúa giấu họ trong lều trại của Ngài, cho khỏi miệng lưỡi người đời tranh luận.\n3. Chư vị thánh nhân của Chúa, hãy mến yêu Ngài, Ngài gìn giữ những kẻ trung thành. Nhưng Ngài trả miếng thực là đầy đủ cho những ai xử sự kiêu căng.",
+    "gospelAcclamation": "Ga 14:23",
+    "gospelAcclamationText": "Alleluia, alleluia! - Chúa nói: Ai yêu mến Thầy, thì sẽ giữ lời Thầy. Cha Thầy sẽ yêu mến người ấy. Cha Thầy và Thầy sẽ đến với người ấy. - Alleluia.",
+    "gospel": "Mt 6, 1-6. 16-18"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-535",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-535",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/06-17.json"
+}

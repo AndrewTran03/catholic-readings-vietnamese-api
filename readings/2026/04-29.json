@@ -1,0 +1,18 @@
+{
+  "date": "2026-04-29",
+  "monthDay": "4/29",
+  "season": "Easter",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Cv 12, 24 - 13, 5a",
+    "psalm": "Tv 66, 2-3. 5. 6 và 8",
+    "psalmRefrain": "Chư dân, hãy ca tụng Ngài, thân lạy Chúa, hết thảy chư dân hãy ca tụng Ngài (c. 4).",
+    "psalmText": "Đáp: Chư dân, hãy ca tụng Ngài, thân lạy Chúa, hết thảy chư dân hãy ca tụng Ngài (c. 4).\n1. Xin Thiên Chúa xót thương và chúc phúc lành cho chúng con, xin chiếu giãi trên chúng con ánh sáng tôn nhan Chúa, để trên địa cầu người ta nhìn biết đường lối của Ngài, cho chư dân thiên hạ được biết rõ ơn Ngài cứu độ.\n2. Các dân tộc hãy vui mừng hoan hỉ, vì Ngài công bình cai trị chư dân, và Ngài cai quản các nước địa cầu.\n3. Chư dân, hãy ca tụng Ngài, thân lạy Chúa, hết thảy chư dân hãy ca tụng Ngài. Xin Thiên Chúa chúc phúc lành cho chúng con, và cho khắp cùng bờ cõi trái đất kính sợ Ngài.",
+    "gospelAcclamation": "Ga 8:12",
+    "gospelAcclamationText": "Alleluia, alleluia! - Chúa nói:\"Tôi là ánh sáng thế gian. Ai theo Tôi, sẽ nhận được ánh sáng đem lại sự sống.\"- Alleluia.",
+    "gospel": "Ga 12, 44-50"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-486",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-486",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/04-29.json"
+}

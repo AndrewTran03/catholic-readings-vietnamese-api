@@ -1,0 +1,18 @@
+{
+  "date": "2026-02-27",
+  "monthDay": "2/27",
+  "season": "Lent",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Ed 18, 21-28",
+    "psalm": "Tv 129, 1-2. 3-4ab. 4c-6. 7-8",
+    "psalmRefrain": "Nếu Chúa con nhớ hoài sự lỗi, lạy Chúa, nào ai chịu nổi được ư?",
+    "psalmText": "Đáp: Nếu Chúa con nhớ hoài sự lỗi, lạy Chúa, nào ai chịu nổi được ư?\n1.Từ vực sâu, lạy Chúa, con kêu lên Chúa. Lạy Chúa, xin nghe tiếng con cầu; dám xin Chúa hãy lắng tai, hầu nghe thấu tiếng van nài của con..\n2. Nếu Chúa con nhớ hoài sự lỗi, lạy Chúa, nào ai chịu nổi được ư? Nhưng Chúa thường rộng lượng thứ tha, để cho thiên hạ tôn thờ kính yêu.\n3. Tôi hy vọng rất nhiều vào Chúa, linh hồn tôi trông cậy ở lời Ngài. Linh hồn tôi mong đợi Chúa tôi, hơn người lính gác mong trời rạng đông.\n4. Hơn lính gác mong hừng đông dậy, Ít-ra-en đang mong đợi Chúa tôi: Bởi vì Chúa rộng lượng từ bi, và Chúa rất giàu ơn cứu độ. Và chính Ngài sẽ giải thoát Ít-ra-en cho khỏi mọi điều gian ác.",
+    "gospelAcclamation": "Ed 18:31",
+    "gospelAcclamationText": "Đức Chúa phán:\"Hãy quẳng khỏi các ngươi mọi tội phản nghịch các ngươi đã phạm. Hãy tạo cho mình một trái tim mới và một thần khí mới.\"",
+    "gospel": "Mt 5, 20-26"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-425",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-425",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/02-27.json"
+}

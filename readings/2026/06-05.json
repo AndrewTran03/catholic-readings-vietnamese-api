@@ -1,0 +1,18 @@
+{
+  "date": "2026-06-05",
+  "monthDay": "6/5",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "2 Tm 3, 10-17",
+    "psalm": "Tv 118, 157. 160. 161. 165. 166. 168",
+    "psalmRefrain": "Đại bình an cho những ai yêu luật pháp Chúa (c. 165).",
+    "psalmText": "Đáp: Đại bình an cho những ai yêu luật pháp Chúa (c. 165).\n1. Nhiều người bắt bớ và nhiễu hại con, nhưng con chẳng sai trật lời nghiêm huấn của Chúa.\n2. Căn bản lời Chúa là sự thật, mọi chỉ dụ công minh của Chúa tồn tại muôn đời.\n3. Các vua chúa bách hại con vô lý, nhưng lòng con vẫn kính sợ lời Ngài.\n4. Đại bình an cho những ai yêu luật pháp Chúa, không có gì làm cớ cho họ sẩy chân.\n5. Lạy Chúa, con mong ơn Ngài phù trợ, để thực thi những chỉ thị của Ngài.\n6. Con tuân giữ huấn lệnh và những lời truyền của Chúa, vì bao đường lối của con hiện ở trước nhan Ngài.",
+    "gospelAcclamation": "Ga 14:23",
+    "gospelAcclamationText": "Alleluia, alleluia! - Chúa nói: Ai yêu mến Thầy, thì sẽ giữ Lời Thầy. Cha Thầy sẽ yêu mến người ấy. Cha Thầy và Thầy sẽ đến với người ấy. - Alleluia.",
+    "gospel": "Mc 12, 35-37"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-523",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-523",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/06-05.json"
+}
