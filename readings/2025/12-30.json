@@ -1,0 +1,17 @@
+{
+  "date": "2025-12-30",
+  "monthDay": "12/30",
+  "season": "Christmas",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "1 Ga 2, 12-17",
+    "psalm": "Tv 95, 7-8a. 8b-9. 10",
+    "psalmRefrain": "Trời xanh hãy vui mừng và địa cầu hãy hân hoan! (c. 11a).",
+    "psalmText": "Đáp: Trời xanh hãy vui mừng và địa cầu hãy hân hoan! (c. 11a).\n1. Hãy kính tặng Thiên Chúa, hỡi người chư dân bá tánh, hãy kính tặng Thiên Chúa quyền thế với vinh quang; hãy kính tặng Thiên Chúa vinh quang xứng với danh Người.\n2. Hãy mang lễ vật, tiến vào hành lang nhà Chúa, mặc lễ phục, thờ lạy Thiên Chúa. Toàn thể địa cầu, hãy run sợ trước thiên nhan.\n3. Hãy công bố giữa chư dân rằng: Thiên Chúa ngự trị. Người dựng vững địa cầu cho nó khỏi lung lay, Người cai quản chư dân theo đường đoan chính.",
+    "gospelAcclamationText": "Alleluia, alleluia! - Ngày thánh đã bừng lên chiếu rọi chúng ta, muôn dân hỡi, đến mà thờ lạy Chúa. Vì hôm nay, ánh huy hoàng rực rỡ, tỏa xuống khắp cõi trần. - Alleluia.",
+    "gospel": "Lc 2, 36-40"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-365",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-365",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/12-30.json"
+}

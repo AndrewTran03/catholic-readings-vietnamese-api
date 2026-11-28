@@ -1,0 +1,18 @@
+{
+  "date": "2025-02-02",
+  "monthDay": "2/2",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Hr 11, 32-40",
+    "psalm": "Tv 30, 20. 21. 22. 23. 24.",
+    "psalmRefrain": "Lòng chư vị hãy can trường mạnh bạo, hết thảy chư vị là người cậy trông ở Chúa (c. 25).",
+    "psalmText": "Đáp: Lòng chư vị hãy can trường mạnh bạo, hết thảy chư vị là người cậy trông ở Chúa (c. 25).\n1. Lạy Chúa, vĩ đại thay lòng nhân hậu Chúa, lòng nhân hậu Ngài dành để cho những kẻ kính sợ Ngài, lòng nhân hậu Ngài ban cho những ai tìm nương tựa Ngài, ngay trước mặt con cái người ta.\n2. Chúa che chở họ dưới bóng long nhan Ngài cho khỏi người ta âm mưu làm hại. Chúa giấu họ trong lều trại của Ngài, cho khỏi miệng lưỡi người đời tranh luận.\n3. Chúc tụng Chúa, vì Ngài đã tỏ lòng nhân hậu với con, trong nơi thành trì kiên cố.\n4. Phần con, trong lúc gian truân, con đã nói: “Con bị loại ra khỏi long nhan Ngài rồi”. Nhưng Chúa đã nghe lời con khẩn nguyện, khi con lên tiếng kêu cầu tới Chúa.\n5. Chư vị thánh nhân của Chúa, hãy mến yêu Ngài, Ngài gìn giữ những kẻ trung thành. Nhưng Ngài trả miếng thực là đầy đủ cho những ai sử sự kiêu căng.",
+    "gospelAcclamation": "Tv 129, 5",
+    "gospelAcclamationText": "Alleluia, alleluia! – Con hy vọng rất nhiều vào Chúa, linh hồn con trông cậy ở lời Chúa. – Alleluia.",
+    "gospel": "Mc 5, 1-20"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-5",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-5",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/02-02.json"
+}

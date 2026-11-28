@@ -1,0 +1,16 @@
+{
+  "date": "2025-09-16",
+  "monthDay": "9/16",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "1 Tm 3, 14-16",
+    "psalm": "Tv 110, 1-2. 3-4. 5-6",
+    "psalmRefrain": "Vĩ đại thay công cuộc của Chúa (c. 2a).",
+    "psalmText": "Đáp: Vĩ đại thay công cuộc của Chúa (c. 2a).\n1. Tôi sẽ ca tụng Chúa hết lòng, trong nhóm hiền nhân và trong Công hội. Vĩ đại thay công cuộc của Chúa tôi, thực đáng cho những người mến yêu quan tâm học hỏi!\n2. Công cuộc của Chúa là sự hùng vĩ oai nghiêm, và đức công minh của Người muôn đời tồn tại. Chúa đã làm những điều lạ lùng đáng nhớ, Người thực là Đấng nhân hậu từ bi.\n3. Chúa đã ban lương thực cho những ai tôn sợ Người, cho tới muôn đời Người vẫn nhớ lời minh ước. Chúa tỏ cho dân Người thấy công cuộc quyền năng của Người, hầu ban cho họ được phần sản nghiệp của chư dân.\nAlleluia Ga 6:63c, 68c\nAlleluia, alleluia! - Lạy Chúa, Lời Chúa là Thần Khí và là Sự Sống; Chúa có những Lời đem lại sự sống đời đời. - Alleluia.",
+    "gospel": "Lc 7, 31-35"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-262",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-262",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/09-16.json"
+}

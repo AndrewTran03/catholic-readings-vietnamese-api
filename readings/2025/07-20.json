@@ -1,0 +1,18 @@
+{
+  "date": "2025-07-20",
+  "monthDay": "7/20",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Xh 14, 5-18",
+    "psalm": "Xh 15, 1-2. 3-4. 5-6",
+    "psalmRefrain": "Chúng ta hãy ca tụng Chúa, vì Người uy linh cao cả (c. 1a).",
+    "psalmText": "Đáp: Chúng ta hãy ca tụng Chúa, vì Người uy linh cao cả (c. 1a).\n1. Tôi sẽ ca tụng Chúa, vì Người uy linh cao cả. Người đã ném ngựa và người xuống biển khơi. Chúa là sức mạnh và là khúc ca của tôi, chính Người đã cho tôi được cứu thoát. Người là Thiên Chúa tôi, tôi sẽ tôn vinh Người; Người là Chúa tổ phụ tôi, tôi sẽ hát ca mừng Chúa.\n2. Chúa như là người chiến sĩ, danh thánh Người thật toàn năng. Người đã ném xe cộ và đạo binh của Pharaon xuống biển, và dìm xuống Biển Đỏ các tướng lãnh của ông.\n3. Các vực thẳm đã chôn sống họ, họ rơi xuống đáy biển như tảng đá to. Lạy Chúa, tay hữu Chúa biểu dương sức mạnh, lạy Chúa, tay hữu Chúa đánh tan quân thù.",
+    "gospelAcclamation": "Ga 10, 27",
+    "gospelAcclamationText": "Alleluia, alleluia! - Chúa phán:\"Con chiên Ta thì nghe tiếng Ta; Ta biết chúng và chúng theo Ta\". - Alleluia.\n(Alleluia theo phiên bản tiếng Anh)\nAlleluia, alleluia! - Ngày hôm nay, anh em chớ cứng lòng, nhưng hãy nghe tiếng Chúa. - Alleluia.",
+    "gospel": "Mt 12, 38-42"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-204",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-204",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/07-20.json"
+}

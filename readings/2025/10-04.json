@@ -1,0 +1,19 @@
+{
+  "date": "2025-10-04",
+  "monthDay": "10/4",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Kb 1, 2-3; 2, 2-4",
+    "psalm": "Tv 94, 1-2. 6-7. 8-9",
+    "psalmRefrain": "Ước chi hôm nay các bạn nghe tiếng Người:\"Các ngươi đừng cứng lòng!\"(c. 8).",
+    "psalmText": "Đáp: Ước chi hôm nay các bạn nghe tiếng Người:\"Các ngươi đừng cứng lòng!\"(c. 8).\n1. Hãy tới, chúng ta hãy reo mừng Chúa, hãy hoan hô Đá Tảng cứu độ của ta! Hãy ra trước thiên nhan với lời ca ngợi, chúng ta hãy xướng ca để hoan hô Người.\n2. Hãy tiến lên, cúc cung bái và sụp lạy; hãy quỳ gối trước nhan Chúa, Đấng tạo thành ta. Vì chính Người là Thiên Chúa của ta, và ta là dân Người chăn dẫn, là đoàn chiên thuộc ở tay Người.\n3. Ước chi hôm nay các bạn nghe tiếng Người:\"Đừng cứng lòng như ở Meriba, như hôm ở Massa trong khu rừng vắng, nơi mà cha ông các ngươi đã thử thách Ta; họ đã thử Ta mặc dầu đã thấy công cuộc của Ta.",
+    "secondReading": "2 Tm 1, 6-8, 13-14",
+    "gospelAcclamation": "1 Pr 1:25",
+    "gospelAcclamationText": "Alleluia, alleluia! - Lời Chúa vẫn tồn tại đến muôn thuở muôn đời. Đó chính là Lời đã được loan báo cho anh em như một Tin Mừng. - Alleluia.",
+    "gospel": "Lc 17, 5-10"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-280",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-280",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/10-04.json"
+}

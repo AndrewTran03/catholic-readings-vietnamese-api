@@ -1,0 +1,18 @@
+{
+  "date": "2025-11-05",
+  "monthDay": "11/5",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Rm 13, 8-10",
+    "psalm": "Tv 111, 1-2. 4-5. 9",
+    "psalmRefrain": "Phúc đức cho người biết xót thương và cho vay (c. 5a).",
+    "psalmText": "Đáp: Phúc đức cho người biết xót thương và cho vay (c. 5a).\n1. Phúc đức thay người tôn sợ Chúa, người hết lòng ham mộ luật pháp của Ngài. Con cháu người sẽ hùng cường trong đất nước: thiên hạ sẽ chúc phúc cho dòng dõi hiền nhân.\n2. Trong u tối người xuất hiện như sự sáng soi kẻ lòng ngay, người nhân hậu, từ bi và công chính. Phúc đức cho người biết xót thương và cho vay, biết quản lý tài sản mình theo đức công bình.\n3. Người ban phát và bố thí cho những kẻ nghèo, lòng quảng đại của người muôn đời còn mãi, sừng người được ngẩng lên trong vinh quang.",
+    "gospelAcclamation": "1 Pr 4:14",
+    "gospelAcclamationText": "Alleluia, alleluia! - Nếu anh em bị sỉ nhục vì danh Đức Kitô, anh em thật có phúc, bởi lẽ Thần Khí của Thiên Chúa ngự trên anh em. - Alleluia.",
+    "gospel": "Lc 14, 25-33"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-311",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-311",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/11-05.json"
+}

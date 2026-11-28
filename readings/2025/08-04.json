@@ -1,0 +1,18 @@
+{
+  "date": "2025-08-04",
+  "monthDay": "8/4",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Ds 12, 1-13",
+    "psalm": "Tv 50, 3-4. 5-6a. 6bc-7. 12-13",
+    "psalmRefrain": "Lạy Chúa, nguyện thương con theo lòng nhân hậu Chúa, vì con đã phạm tội (c. 3a).",
+    "psalmText": "Đáp: Lạy Chúa, nguyện thương con theo lòng nhân hậu Chúa, vì con đã phạm tội (c. 3a).\n1. Lạy Chúa, nguyện thương con theo lòng nhân hậu Chúa, xoá tội con theo lượng cả đức từ bi. Xin rửa con tuyệt gốc lỗi lầm, và tẩy con sạch lâng tội ác.\n2. Vì sự lỗi con thực là con biết, và tội con ở trước mặt con luôn. Con phạm tội phản nghịch cùng một Thiên Chúa.\n3. Con thi hành điều ác trước thiên nhan, hầu tỏ ra Chúa công bình khi phê phán. Này coi, con đã chào đời trong ô uế, và trong tội, mẹ đã hoài thai con.\n4. Ôi lạy Chúa, xin tạo cho con quả tim trong sạch, và canh tân tinh thần cương nghị trong người con. Xin đừng loại con khỏi thiên nhan Chúa, chớ thu hồi Thánh Thần Chúa ra khỏi con.",
+    "gospelAcclamation": "Ga 1,49b",
+    "gospelAcclamationText": "Alleluia, alleluia! Thưa Thầy, chính Thầy là Con Thiên Chúa, chính Thầy là Vua Ít-ra-en. Alleluia.",
+    "gospel": "Mt 14, 22-36"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-219",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-219",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/08-04.json"
+}

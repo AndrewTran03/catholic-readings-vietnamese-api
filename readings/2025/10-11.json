@@ -1,0 +1,19 @@
+{
+  "date": "2025-10-11",
+  "monthDay": "10/11",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "2 V 5, 14-17",
+    "psalm": "Tv 97, 1. 2-3ab. 3cd-4",
+    "psalmRefrain": "Chúa đã công bố ơn cứu độ của Người trước mặt chư dân (c. 2b).",
+    "psalmText": "Đáp: Chúa đã công bố ơn cứu độ của Người trước mặt chư dân (c. 2b).\n1. Hãy ca tụng Chúa một bài ca mới, vì Người đã làm nên những điều huyền diệu. Tay hữu Người đã tạo cho Người cuộc chiến thắng, cùng với cánh tay thánh thiện của Người.\n2. Chúa đã công bố ơn cứu độ của Người; trước mặt chư dân Người tỏ rõ đức công minh. Người đã nhớ lại lòng nhân hậu và trung thành để sủng ái nhà Israel.\n3. Khắp nơi bờ cõi địa cầu đã nhìn thấy ơn cứu độ của Thiên Chúa chúng ta. Toàn thể địa cầu hãy reo mừng Chúa, hãy hoan hỉ, mừng vui và đàn ca!",
+    "secondReading": "2 Tm 2, 8-13",
+    "gospelAcclamation": "1 Tx 5:18",
+    "gospelAcclamationText": "Alleluia, alleluia! - Anh em hãy tạ ơn trong mọi hoàn cảnh, đó chính là điều Thiên Chúa muốn trong Đức Ki-tô Giê-su. - Alleluia.",
+    "gospel": "Lc 17, 11-19"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-287",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-287",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/10-11.json"
+}

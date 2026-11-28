@@ -1,0 +1,17 @@
+{
+  "date": "2025-12-10",
+  "monthDay": "12/10",
+  "season": "Advent",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Is 40, 25-31",
+    "psalm": "Tv 103: 1-2, 3-4, 8,10",
+    "psalmRefrain": "Hồn tôi ơi, hãy chúc tụng Chúa.",
+    "psalmText": "Đáp: Hồn tôi ơi, hãy chúc tụng Chúa.\n1. Hồn tôi ơi, hãy chúc tụng Chúa, và toàn thể thân tôi, hãy chúc tụng danh Người. Hồn tôi ơi, hãy chúc tụng Chúa, và đừng bao giờ quên các ân huệ của Người.\n2. Người đã thứ tha mọi tội lỗi ngươi, và đã chữa ngươi khỏi tật nguyền. Người đã cứu ngươi khỏi chết và ban cho ngươi hồng ân, nhân ái.\n3. Chúa là Đấng thương xót nhân ái, chậm oán hờn và yêu thương khôn lường. Người không xử với ta như ta đáng tội, và không trả cho ta theo lỗi của ta.",
+    "gospelAcclamationText": "Alleluia, alleluia! - Kìa Chúa đến cứu độ dân Người; phúc thay ai sẵn sàng nghênh đón Chúa. - Alleluia.",
+    "gospel": "Mt 11:28-30"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-346",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-346",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/12-10.json"
+}

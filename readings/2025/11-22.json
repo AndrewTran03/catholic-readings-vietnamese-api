@@ -1,0 +1,18 @@
+{
+  "date": "2025-11-22",
+  "monthDay": "11/22",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "1 Mcb 6, 1-13",
+    "psalm": "Tv 9, 2-3. 4 và 6. 16b và 19",
+    "psalmRefrain": "Lạy Chúa, con mừng rỡ vì ơn Ngài cứu độ (x. c. 16a).",
+    "psalmText": "Đáp: Lạy Chúa, con mừng rỡ vì ơn Ngài cứu độ (x. c. 16a).\n1. Lạy Chúa, con sẽ ca tụng Chúa hết lòng, con sẽ kể ra mọi điều lạ lùng của Chúa. Con sẽ mừng rỡ hân hoan trong Chúa, con sẽ đàn ca danh Ngài, lạy Đấng Tối Cao.\n2. Vì quân thù của con đã tháo lui, chúng chạy trốn và vong mạng trước thiên nhan Chúa. Chúa trách phạt chư dân, diệt vong đứa ác, bôi nhoà tên tuổi chúng tới muôn đời.\n3. Người chư dân rơi chìm xuống hố mà họ đã đào, chân họ mắc vào cạm bẫy mà họ đã che. Vì kẻ cơ bần không bị đời đời quên bỏ, hy vọng người đau khổ không mãi mãi tiêu tan.",
+    "gospelAcclamation": "2 Tm 1:10",
+    "gospelAcclamationText": "Alleluia, alleluia! - Đấng Cứu Độ chúng ta là Đức Giêsu Kitô đã tiêu diệt thần chết, và đã dùng Tin Mừng mà làm sáng tỏ phúc trường sinh. - Alleluia.",
+    "gospel": "Lc 20, 27-40"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-328",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-328",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/11-22.json"
+}

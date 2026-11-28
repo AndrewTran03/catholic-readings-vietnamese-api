@@ -1,0 +1,18 @@
+{
+  "date": "2025-07-10",
+  "monthDay": "7/10",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "St 46, 1-7. 28-30",
+    "psalm": "Tv 36, 3-4. 18-19. 27-28. 39-40",
+    "psalmRefrain": "Người hiền được Chúa ban ơn cứu độ (c. 39a).",
+    "psalmText": "Đáp: Người hiền được Chúa ban ơn cứu độ (c. 39a).\n1. Hãy trông cậy Chúa và hãy làm lành, để được cư ngụ trong đất nước, thọ hưởng an ninh. Hãy hân hoan tin tưởng vào Chúa, Người sẽ ban cho sự lòng bạn thỉnh cầu.\n2. Chúa chăm lo cho mạng sống người nhân đức, và phần gia nghiệp họ còn mãi muôn đời. Ngày tai hoạ, những người đó không tủi hổ, và trong nạn đói, họ sẽ được ăn no.\n3. Hãy tránh ác và hãy làm lành, hầu được an cư tới ngàn thu, bởi vì Chúa yêu điều chân lý, và không bỏ rơi những tôi tớ trung thành.\n4. Người hiền được Chúa ban ơn cứu độ: trong cơn khốn khó, Người là chỗ họ dung thân, Chúa bang trợ và giải thoát họ. Người giải thoát và cứu họ khỏi lũ ác nhân, vì họ đã nương tựa vào Người.",
+    "gospelAcclamation": "Ga 16:13a, 14:26d",
+    "gospelAcclamationText": "Alleluia, alleluia! -Khi nào Thần Khí sự thật đến, Người sẽ dẫn anh em tới sự thật toàn vẹn, và sẽ làm cho anh em nhớ lại mọi điều Thầy đã nói với anh em. - Alleluia.",
+    "gospel": "Mt 10, 16-23"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-194",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-194",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/07-10.json"
+}

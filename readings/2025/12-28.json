@@ -1,0 +1,19 @@
+{
+  "date": "2025-12-28",
+  "monthDay": "12/28",
+  "season": "Christmas",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Hc 3, 3-7. 14-17a",
+    "psalm": "Tv 127, 1-2. 3. 4-5",
+    "psalmRefrain": "Phúc thay những bạn nào tôn sợ Thiên Chúa, bạn nào ăn ở theo đường lối của Người (x. c. 1).",
+    "psalmText": "Đáp: Phúc thay những bạn nào tôn sợ Thiên Chúa, bạn nào ăn ở theo đường lối của Người (x. c. 1).\n1. Phúc thay những bạn nào tôn sợ Thiên Chúa, bạn nào ăn ở theo đường lối của Người! Công quả tay bạn làm ra bạn an hưởng, bạn được hạnh phúc và sẽ gặp may.\n2. Hiền thê bạn như cây nho đầy hoa trái, trong gia thất nội cung nhà bạn. Con cái bạn như những chồi non của khóm ô-liu ở chung quanh bàn ăn của bạn. Đó là phúc lộc dành để cho người biết tôn sợ Đức Thiên Chúa.\n3. Nguyện xin Thiên Chúa từ Sion chúc phúc cho bạn, để bạn nhìn thấy cảnh thịnh đạt của Giêrusalem hết mọi ngày trong đời sống của bạn, và để bạn nhìn thấy lũ cháu đoàn con!",
+    "secondReading": "Cl 3, 12-21",
+    "gospelAcclamation": "Cl 3, 15a. 16a",
+    "gospelAcclamationText": "Alleluia, alleluia! - Nguyện cho bình an của Chúa Kitô làm chủ trong lòng anh em. Nguyện cho lời Chúa Kitô cư ngụ dồi dào trong anh em. - Alleluia.",
+    "gospel": "Mt 2, 13-15. 19-23"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-363",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-363",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/12-28.json"
+}

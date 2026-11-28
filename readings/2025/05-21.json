@@ -1,0 +1,18 @@
+{
+  "date": "2025-05-21",
+  "monthDay": "5/21",
+  "season": "Easter",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Cv 15, 7-21",
+    "psalm": "Tv 95, 1-2a. 2b-3. 10",
+    "psalmRefrain": "Hãy tường thuật phép lạ Chúa giữa chư dân",
+    "psalmText": "Đáp: Hãy tường thuật phép lạ Chúa giữa chư dân\n1. Hãy ca mừng Chúa bài ca mới, hãy ca mừng Chúa đi, toàn thể địa cầu! Hãy ca mừng Chúa, hãy chúc tụng danh Người.\n2. Ngày ngày hãy loan truyền ơn Người cứu độ. Hãy tường thuật vinh quang Chúa giữa chư dân và phép lạ Người ở nơi vạn quốc.\n3. Người giữ vững địa cầu cho nó khỏi lung lay; Người cai quản chư dân theo đường đoan chính.",
+    "gospelAcclamation": "Ga 16, 17 và 13",
+    "gospelAcclamationText": "Alleluia, alleluia! – Chúa nói: “Chiên của tôi thì nghe tiếng tôi; tôi biết chúng, và chúng theo tôi.” – Alleluia.",
+    "gospel": "Ga 15, 9-11"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-144",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-144",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/05-21.json"
+}

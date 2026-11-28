@@ -1,0 +1,18 @@
+{
+  "date": "2025-05-07",
+  "monthDay": "5/7",
+  "season": "Easter",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Cv 8, 26-40",
+    "psalm": "Tv 65, 8-9. 16-17. 20",
+    "psalmRefrain": "Toàn thể đất nước, hãy reo mừng Thiên Chúa",
+    "psalmText": "Đáp: Toàn thể đất nước, hãy reo mừng Thiên Chúa\n1. Hỡi chư dân, hãy chúc tụng Thiên Chúa chúng tôi, và loan truyền lời ca ngợi khen Ngài: là Đấng đã ban cho linh hồn chúng tôi được sống, và không để chân chúng tôi xiêu té.\n2. Phàm ai tôn sợ Chúa, hãy đến, hãy nghe tôi kể lại, Chúa đã làm cho linh hồn tôi những điều trọng đại biết bao! Tôi đã mở miệng kêu lên chính Chúa, và lưỡi tôi đã ngợi khen Ngài.\n3. Chúc tụng Chúa là Đấng không hắt hủi lời tôi nguyện, và không rút lại lòng nhân hậu đối với tôi.",
+    "gospelAcclamation": "Ga 14, 18",
+    "gospelAcclamationText": "Alleluia, alleluia! – Chúa nói: “Tôi là bánh hằng sống từ trời xuống. Ai ăn bánh này sẽ được sống muôn đời” – Alleluia.",
+    "gospel": "Ga 6, 44-51"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-130",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-130",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/05-07.json"
+}

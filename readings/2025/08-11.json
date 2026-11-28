@@ -1,0 +1,18 @@
+{
+  "date": "2025-08-11",
+  "monthDay": "8/11",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Đnl 31, 1-8",
+    "psalm": "Đnl 32, 3-4a. 7. 8. 9 và 12",
+    "psalmRefrain": "Chúa lấy dân Người làm phần riêng mình (c. 9a).",
+    "psalmText": "Đáp: Chúa lấy dân Người làm phần riêng mình (c. 9a).\n1. Tôi sẽ kêu cầu thánh danh Chúa. Các ngươi hãy mang sự uy linh lại cho Chúa chúng ta. Các công trình của Thiên Chúa đều hoàn hảo, và mọi đường lối của Người đều chính trực.\n2. Ngươi hãy nhớ lại những ngày xa xưa, hãy tưởng nghĩ lại mỗi thế hệ: Hãy hỏi cha ngươi, và người sẽ loan báo cho ngươi; hãy hỏi tổ phụ ngươi, và các ngài sẽ chỉ dạy ngươi.\n3. Khi Đấng Tối Cao phân chia các dân tộc, khi Người tách biệt con cái của Ađam, Người đã thiết lập ranh giới của các nước, chiếu theo số con cái Israel.\n4. Nhưng Chúa lấy dân Người làm phần riêng mình, chọn Giacóp làm dây đo cơ nghiệp của Người. Chỉ có một Chúa là Đấng dẫn đưa nó, và chẳng có Chúa nào khác ở với nó.",
+    "gospelAcclamation": "Mt 11,29ab",
+    "gospelAcclamationText": "Alleluia, alleluia! - Chúa nói: Anh em hãy mang lấy ách của tôi, và hãy học với tôi, vì tôi có lòng hiền hậu và khiêm nhường. - Alleluia.",
+    "gospel": "Mt 18, 1-5. 10. 12-14"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-226",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-226",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/08-11.json"
+}

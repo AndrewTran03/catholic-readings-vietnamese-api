@@ -1,0 +1,18 @@
+{
+  "date": "2025-07-01",
+  "monthDay": "7/1",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "St 21, 5.8-20",
+    "psalm": "Tv 33,7-8.10-11,12-13",
+    "psalmRefrain": "Kìa người đau khổ cầu cứu và Chúa đã nghe. (7a)",
+    "psalmText": "Đáp: Kìa người đau khổ cầu cứu và Chúa đã nghe. (7a)\n1. Kìa người đau khổ cầu cứu và Chúa đã nghe, và Người đã cứu họ khỏi mọi điều tai nạn. Thiên thần Chúa hạ trại đồn binh, chung quanh những người sợ Chúa, và bênh chữa họ.\n2. Các thánh nhân của Chúa hãy tôn sợ Chúa, vì người tôn sợ Chúa chẳng thiếu thốn chi. Bọn sang giàu đã sa cơ nghèo đói, nhưng người tìm Chúa chẳng thiếu chi thiện hảo.\n3. Các đệ tử ơi, hãy lại đây, hãy nghe ta, ta sẽ dạy các con biết tôn sợ Chúa. Ai là người yêu quý cuộc đời, mong sống lâu để hưởng nhiều phúc lộc.",
+    "gospelAcclamation": "Gc 1,18",
+    "gospelAcclamationText": "Alleluia, alleluia. - CHÚA Cha đã tự ý dùng lời chân lý mà sinh ra chúng ta, để chúng ta nên như của đầu mùa trong các thọ tạo của Người. - Alleluia.",
+    "gospel": "Mt 8,28-34"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-185",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-185",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/07-01.json"
+}

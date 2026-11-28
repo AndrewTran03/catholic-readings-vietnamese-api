@@ -1,0 +1,18 @@
+{
+  "date": "2025-02-18",
+  "monthDay": "2/18",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "St 6, 5-8; 7, 1-5.10",
+    "psalm": "Tv 28, 1a và 2. 3ac-4. 3b và 9b-10.",
+    "psalmRefrain": "Chúa sẽ chúc phúc cho dân Người trong cảnh thái bình (c. 11b).",
+    "psalmText": "Đáp: Chúa sẽ chúc phúc cho dân Người trong cảnh thái bình (c. 11b).\nXướng:\n1) Các con cái Thiên Chúa, hãy dâng kính Chúa, Hãy dâng kính Chúa vinh quang xứng với danh Người, hãy mang lễ phục thánh để thờ lạy Chúa. - Đáp.\n2) Tiếng Chúa vang dội trên mặt nước, Chúa ngự trên muôn ngàn sóng nước. Tiếng Chúa phán ra trong uy quyền, tiếng Chúa phán ra trong oai vệ. - Đáp.\n3) Thiên Chúa oai nghiêm làm cho sấm sét nổ ran, và trong thánh đài của Chúa mọi người kêu lên: Vinh quang Chúa ngự trị trong cơn hồng thủy, và Chúa làm vua ngự trị tới muôn đời. - Đáp.",
+    "gospelAcclamation": "Tv 118, 27",
+    "gospelAcclamationText": "Alleluia, alleluia! - Xin Chúa cho con hiểu đường lối những huấn lệnh của Chúa, và con suy gẫm các điều lạ lùng của Chúa. - Alleluia.",
+    "gospel": "Mc 8, 14-21"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-21",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-21",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/02-18.json"
+}

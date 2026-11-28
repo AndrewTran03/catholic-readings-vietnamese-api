@@ -1,0 +1,17 @@
+{
+  "date": "2025-04-22",
+  "monthDay": "4/22",
+  "season": "Easter",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Cv 3, 1-10",
+    "psalm": "Tv 104, 1-2. 3-4. 6-7. 8-9",
+    "psalmRefrain": "Tâm hồn những ai tìm Chúa, hãy mừng vui",
+    "psalmText": "Đáp: Tâm hồn những ai tìm Chúa, hãy mừng vui\n1. Hãy ca tụng Chúa, hãy hoan hô danh Ngài, hãy kể ra sự nghiệp Chúa ở giữa chư dân. Hãy xướng ca, đàn hát mừng Ngài, hãy tường thuật mọi điều kỳ diệu của Chúa.\n2. Hãy tự hào vì danh thánh của Ngài, tâm hồn những ai tìm Chúa, hãy mừng vui. Hãy coi trọng Chúa và quyền năng của Chúa, hãy tìm kiếm thiên nhan Chúa luôn luôn.\n3. Hỡi miêu duệ Áp-ra-ham là tôi tớ của Ngài, hỡi con cháu Gia-cóp, những người được Ngài kén chọn. Chính Chúa là Thiên Chúa chúng ta, quyền cai trị của Ngài bao trùm khắp cả địa cầu.\n4. Tới muôn đời Ngài vẫn nhớ lời minh ước, lời hứa mà Ngài đã an bài tới muôn thế hệ, lời minh ước Ngài đã ký cùng Áp-ra-ham, lời thề hứa Ngài đã thề với I-sa-ác.",
+    "gospelAcclamationText": "Alleluia, alleluia! – Đây là ngày Chúa đã thực hiện, chúng ta hãy mừng rỡ hân hoan về ngày đó. – Alleluia.",
+    "gospel": "Lc 24, 13-35"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-114",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-114",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/04-22.json"
+}

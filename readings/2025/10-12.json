@@ -1,0 +1,18 @@
+{
+  "date": "2025-10-12",
+  "monthDay": "10/12",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Rm 1, 1-7",
+    "psalm": "Tv 97, 1. 2-3ab. 3cd-4",
+    "psalmRefrain": "Chúa đã công bố ơn cứu độ của Người (c. 2a).",
+    "psalmText": "Đáp: Chúa đã công bố ơn cứu độ của Người (c. 2a).\n1. Hãy ca mừng Chúa một bài ca mới, vì Người đã làm nên những điều huyền diệu. Tay hữu Người đã tạo cho Người cuộc chiến thắng, cùng với cánh tay thánh thiện của Người.\n2. Chúa đã công bố ơn cứu độ của Người; trước mặt chư dân Người tỏ rõ đức công minh. Người đã nhớ lại lòng nhân hậu và trung thành để sủng ái nhà Israel.\n3. Khắp nơi bờ cõi địa cầu đã nhìn thấy ơn cứu độ của Thiên Chúa chúng ta. Toàn thể địa cầu, hãy reo mừng Chúa, hãy hoan hỉ, mừng vui và đàn ca!",
+    "gospelAcclamation": "Tv 95:8",
+    "gospelAcclamationText": "Alleluia, alleluia! - Ước chi hôm nay các bạn nghe tiếng Chúa, và đừng cứng lòng. - Alleluia.",
+    "gospel": "Lc 11, 29-32"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-288",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-288",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/10-12.json"
+}

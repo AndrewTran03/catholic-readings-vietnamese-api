@@ -1,0 +1,18 @@
+{
+  "date": "2025-05-09",
+  "monthDay": "5/9",
+  "season": "Easter",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Cv 9, 31-42",
+    "psalm": "Tv 115, 12-13. 14-15. 16-17",
+    "psalmRefrain": "Tôi lấy gì dâng lại cho Chúa, để đền đáp những điều Ngài ban tặng cho tôi?",
+    "psalmText": "Đáp: Tôi lấy gì dâng lại cho Chúa, để đền đáp những điều Ngài ban tặng cho tôi?\n1. Tôi lấy gì dâng lại cho Chúa, để đền đáp những điều Ngài ban tặng cho tôi? Tôi sẽ lãnh chén cứu độ, và tôi sẽ kêu cầu danh Chúa.\n2. Tôi sẽ giữ trọn lời khấn xin cùng Chúa, trước mặt toàn thể dân Ngài. Trước mặt Chúa thật là quý hoá, cái chết của những bậc thánh nhân Ngài.\n3. Ôi lạy Chúa, con là tôi tớ Chúa, con là tôi tớ Ngài, con trai của nữ tỳ Ngài, Ngài đã bẻ gãy xiềng xích cho con. Con sẽ hiến dâng Chúa lời ca ngợi làm sinh lễ, và con sẽ kêu cầu danh Chúa.",
+    "gospelAcclamation": "Mt 28, 19 và 20",
+    "gospelAcclamationText": "Alleluia, alleluia! – Các con hãy đi giảng dạy muôn dân: Thầy sẽ ở cùng các con mọi ngày cho đến tận thế. – Alleluia.",
+    "gospel": "Ga 6, 61-70"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-132",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-132",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/05-09.json"
+}

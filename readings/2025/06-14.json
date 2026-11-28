@@ -1,0 +1,19 @@
+{
+  "date": "2025-06-14",
+  "monthDay": "6/14",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Cn 8, 22-31",
+    "psalm": "Tv 8, 4-5. 6-7. 8-9",
+    "psalmRefrain": "Lạy Chúa, lạy Chúa chúng con, lạ lùng thay danh Chúa khắp nơi hoàn cầu (c. 2a).",
+    "psalmText": "Đáp: Lạy Chúa, lạy Chúa chúng con, lạ lùng thay danh Chúa khắp nơi hoàn cầu (c. 2a).\n1. Khi con ngắm cõi trời, công cuộc tay Chúa tạo ra, vầng trăng và muôn tinh tú mà Chúa gầy dựng, thì nhân loại là chi mà Chúa nhớ tới? con người là chi mà Chúa để ý chăm nom?\n2. Chúa dựng nên con người kém thiên thần một chút, Chúa trang sức con người bằng danh dự với vinh quang; Chúa ban cho quyền hành trên công cuộc tay Ngài sáng tạo, Chúa đặt muôn vật dưới chân con người.\n3. Nào chiên, nào bò, thôi thì tất cả, cho tới những muông thú ở đồng hoang, chim trời với cá đại dương, những gì lội khắp nẻo đường biển khơi.",
+    "secondReading": "Rm 5, 1-5",
+    "gospelAcclamation": "Kh 1, 8",
+    "gospelAcclamationText": "Alleluia, alleluia! - Sáng danh Đức Chúa Cha, và Đức Chúa Con, và Đức Chúa Thánh Thần; sáng danh Thiên Chúa, Đấng đang có, đã có và sẽ đến. - Alleluia.",
+    "gospel": "Ga 16, 12-15"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-145",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-145",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/06-14.json"
+}

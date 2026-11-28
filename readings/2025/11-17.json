@@ -1,0 +1,18 @@
+{
+  "date": "2025-11-17",
+  "monthDay": "11/17",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "1 Mcb 1, 11-16. 43-45. 57-60. 65-67",
+    "psalm": "Tv 118, 53. 61. 134. 150. 155. 158",
+    "psalmRefrain": "Lạy Chúa, xin bảo toàn cho con sống, và con sẽ tuân giữ lời nghiêm huấn của Ngài (x. c. 88).",
+    "psalmText": "Đáp: Lạy Chúa, xin bảo toàn cho con sống, và con sẽ tuân giữ lời nghiêm huấn của Ngài (x. c. 88).\n1. Con nổi cơn uất hận vì những người tội lỗi, bọn chúng bỏ rơi luật pháp của Ngài.\n2. Thừng chão bọn ác nhân đã trói buộc con, nhưng con chẳng lãng quên luật pháp của Ngài.\n3. Xin Chúa cứu con khỏi người ta áp bức, để con tuân giữ các huấn lệnh của Ngài.\n4. Những kẻ bách hại con cách độc ác đang tiến lại gần, bọn chúng sống xa pháp luật của Chúa.\n5. Ơn cứu độ của Chúa xa bọn ác nhân, vì chúng chẳng lo giữ những thánh chỉ của Ngài.\n6. Nhìn thấy những kẻ phản bội mà con chán nản, vì chúng không tuân giữ lời sấm của Ngài.",
+    "gospelAcclamation": "Ga 8:12",
+    "gospelAcclamationText": "Alleluia, alleluia! - Chúa nói: Tôi là ánh sáng thế gian. Ai theo tôi, sẽ nhận được ánh sáng đem lại sự sống. - Alleluia.",
+    "gospel": "Lc 18, 35-43"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-323",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-323",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/11-17.json"
+}

@@ -1,0 +1,19 @@
+{
+  "date": "2025-12-12",
+  "monthDay": "12/12",
+  "season": "Advent",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Dcr 2, 14-17",
+    "psalm": "Gđt 13, 23bc-24a. 25abc (Hr 18cde. 19. 20)",
+    "psalmRefrain": "Mẹ là vinh dự của dân tộc chúng con (15, 10d: Hr 9d).",
+    "psalmText": "Đáp: Mẹ là vinh dự của dân tộc chúng con (15, 10d: Hr 9d).\n1. Hỡi con gái ta, con đã được Chúa là Thiên Chúa Tối Cao chúc phúc trên tất cả mọi người nữ sinh ra ở gian trần. Chúc tụng Thiên Chúa là Đấng đã dựng nên đất trời.\n2. Vì hôm nay Thiên Chúa ca tụng danh nàng, miệng người đời không ngớt lời tung hô, và hằng ghi nhớ quyền năng Thiên Chúa đến muôn đời.",
+    "secondReading": "Kh 11, 19; 12, 1-6. 10",
+    "gospelAcclamation": "Lc 1, 28",
+    "gospelAcclamationText": "Alleluia, alleluia! - Kính chào Trinh Nữ Maria đầy ơn phúc, Thiên Chúa ở cùng Trinh Nữ, Trinh Nữ được chúc phúc giữa các người phụ nữ. - Alleluia.",
+    "gospel": "Lc 1, 26-38"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-367",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-367",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/12-12.json"
+}

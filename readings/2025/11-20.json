@@ -1,0 +1,18 @@
+{
+  "date": "2025-11-20",
+  "monthDay": "11/20",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "1 Mcb 2, 15-29",
+    "psalm": "Tv 49, 1-2. 5-6. 14-15",
+    "psalmRefrain": "Ai đi đường ngay thẳng, Ta chỉ cho thấy ơn Thiên Chúa cứu độ (c. 23b).",
+    "psalmText": "Đáp: Ai đi đường ngay thẳng, Ta chỉ cho thấy ơn Thiên Chúa cứu độ (c. 23b).\n1. Chúa là Thiên Chúa đã lên tiếng kêu gọi địa cầu, từ chỗ mặt trời mọc lên tới nơi lặn xuống. Từ Sion đầy mỹ lệ, Thiên Chúa hiển linh huy hoàng.\n2. Hãy tập họp cho Ta các tín đồ đã ký lời giao ước của Ta cùng hy sinh lễ. Và trời cao sẽ loan truyền sự công chính của Người, và chính Thiên Chúa Người là thẩm phán.\n3. Hãy hiến dâng Thiên Chúa lời khen ngợi, và làm trọn điều khấn hứa cùng Đấng Tối Cao. Ngươi hãy kêu cầu Ta trong ngày khốn khó, Ta sẽ giải thoát ngươi và ngươi sẽ kính trọng Ta.",
+    "gospelAcclamation": "Tv 95:8",
+    "gospelAcclamationText": "Alleluia, alleluia! - Ngày hôm nay, anh em chớ cứng lòng, nhưng hãy nghe tiếng Chúa. - Alleluia.",
+    "gospel": "Lc 19, 41-44"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-326",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-326",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/11-20.json"
+}

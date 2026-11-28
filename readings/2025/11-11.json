@@ -1,0 +1,18 @@
+{
+  "date": "2025-11-11",
+  "monthDay": "11/11",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Kn 2, 23 - 3, 9",
+    "psalm": "Tv 33, 2-3. 16-17. 18-19",
+    "psalmRefrain": "Tôi chúc tụng Thiên Chúa trong mọi lúc (c. 2a).",
+    "psalmText": "Đáp: Tôi chúc tụng Thiên Chúa trong mọi lúc (c. 2a).\n1. Tôi chúc tụng Thiên Chúa trong mọi lúc, miệng tôi hằng liên lỉ ngợi khen Người. Trong Thiên Chúa linh hồn tôi hãnh diện, bạn nghèo hãy nghe và hãy mừng vui.\n2. Thiên Chúa để mắt coi người hiền đức, và tai Người lắng nghe tiếng họ cầu. Thiên Chúa ra mặt chống người làm ác, để tẩy trừ di tích chúng nơi trần gian.\n3. Người hiền đức kêu cầu và Chúa nghe lời họ, Người cứ họ khỏi mọi nỗi âu lo. Thiên Chúa gần gũi những kẻ đoạn trường, và cứu chữu những tâm hồn đau thương dập nát.",
+    "gospelAcclamation": "Ga 14:23",
+    "gospelAcclamationText": "Alleluia, alleluia! - Chúa nói: Ai yêu mến Thầy, thì sẽ giữ lời Thầy. Cha Thầy sẽ yêu mến người ấy, Cha Thầy và Thầy sẽ đến với người ấy. - Alleluia.",
+    "gospel": "Lc 17, 7-10"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-317",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-317",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/11-11.json"
+}

@@ -1,0 +1,18 @@
+{
+  "date": "2025-09-30",
+  "monthDay": "9/30",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Nkm 2, 1-8",
+    "psalm": "Tv 136, 1-2. 3. 4-5. 6",
+    "psalmRefrain": "Lưỡi tôi dính vào cuống họng, nếu tôi không nhớ đến ngươi (c. 6a).",
+    "psalmText": "Đáp: Lưỡi tôi dính vào cuống họng, nếu tôi không nhớ đến ngươi (c. 6a).\n1. Trên bờ sông Babylon, chúng tôi ngồi khóc nức nở, khi tưởng nhớ lại thành thánh Sion. Trên những cây dương liễu miền đó, chúng tôi treo các cây lục huyền cầm của chúng tôi.\n2. Vì nơi này, quân canh ngục đòi chúng tôi vui vẻ hát lên. Họ giục chúng tôi rằng: Hãy vui mừng, hãy ca hát cho chúng ta nghe điệu ca Sion.\n3. Lẽ nào chúng tôi ca hát ngợi khen Thiên Chúa trên đất khách quê người? Hỡi Giêrusalem, nếu tôi lại quên ngươi, thì cánh tay tôi sẽ bị khô đét.\n4. Lưỡi tôi dính vào cuống họng nếu tôi không nhớ đến ngươi. Nếu tôi không đặt Giêrusalem trên tất cả mọi niềm vui thoả. - Đáp.",
+    "gospelAcclamation": "Pl 3:8-9",
+    "gospelAcclamationText": "Alleluia, alleluia! - Tôi chấp nhận mất hết, và coi tất cả như rác rưởi, để được Đức Ki-tô, được kết hợp với Người. - Alleluia.",
+    "gospel": "Lc 9, 57-62"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-276",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-276",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/09-30.json"
+}

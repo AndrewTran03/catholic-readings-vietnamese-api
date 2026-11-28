@@ -1,0 +1,17 @@
+{
+  "date": "2025-05-15",
+  "monthDay": "5/15",
+  "season": "Easter",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Cv 13, 26-33",
+    "psalm": "Tv 2, 6-7. 8-9. 10-11",
+    "psalmRefrain": "Con là thái tử của Cha, hôm nay Cha đã sinh thành ra Con",
+    "psalmText": "Đáp: Con là thái tử của Cha, hôm nay Cha đã sinh thành ra Con\n1. Chính Ta đã đặt vương nhi Ta trên Sion, núi thánh của Ta. Ta sẽ tuyên rao thánh chỉ của Chúa: Chúa đã phán bảo cùng Ta: “Con là thái tử của Cha, hôm nay Cha đã sinh thành ra Con”.\n2. Hãy xin Cha và Cha sẽ cho Con được chư dân làm phần sản nghiệp, và cùng kiệt cõi đất làm gia tài. Con sẽ cai trị chúng bằng cây gậy sắt, như bình thợ gốm, Con đem nghiền nát chúng ra.\n3. Giờ đây, hỡi các vua, hãy nên hiểu biết, quân vương mặt đất nên giác ngộ. Hãy kính sợ làm tôi Chúa và hân hoan mừng Người, hãy khiếp run tỏ bày sự vâng phục Chúa.",
+    "gospelAcclamationText": "Alleluia, alleluia! – “Chính Thầy là con đường, là sự thật và là sự sống. Không ai có thể đến với Chúa Cha mà không qua Thầy.” – Alleluia.",
+    "gospel": "Ga 14, 1-6"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-138",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-138",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/05-15.json"
+}

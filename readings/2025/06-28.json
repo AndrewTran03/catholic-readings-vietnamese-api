@@ -1,0 +1,19 @@
+{
+  "date": "2025-06-28",
+  "monthDay": "6/28",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Cv 12, 1-11",
+    "psalm": "Tv 33, 2-3. 4-5. 6-7. 8-9",
+    "psalmRefrain": "Chúa đã cứu tôi khỏi điều lo sợ (c. 5b).",
+    "psalmText": "Đáp: Chúa đã cứu tôi khỏi điều lo sợ (c. 5b).\n1. Tôi chúc tụng Chúa trong mọi lúc; miệng tôi hằng liên lỉ ngợi khen Người. Trong Chúa linh hồn tôi hãnh diện, bạn nghèo hãy nghe và hãy mừng vui.\n2. Các bạn hãy cùng tôi ca ngợi Chúa, cùng nhau ta hãy tán tạ danh Người. Tôi cầu khẩn Chúa, Chúa đã nhậm lời, và Người đã cứu tôi khỏi điều lo sợ.\n3. Hãy nhìn về Chúa để các bạn vui tươi, và các bạn khỏi hổ ngươi bẽ mặt. Kìa người đau khổ cầu cứu và Chúa đã nghe, và Người đã cứu họ khỏi mọi điều tai nạn.\n4. Thiên Thần Chúa hạ trại đồn binh chung quanh những người sợ Chúa và bênh chữa họ. Các bạn hãy nếm thử và hãy nhìn coi, cho biết Chúa thiện hảo nhường bao; phúc đức ai tìm nương tựa ở nơi Người.",
+    "secondReading": "2 Tm 4, 6-8. 17-18",
+    "gospelAcclamation": "Mt 16, 18",
+    "gospelAcclamationText": "Alleluia, alleluia! - Anh là Phê-rô, nghĩa là Tảng Đá, trên tảng đá này, Thầy sẽ xây Hội Thánh của Thầy, và quyền lực tử thần sẽ không thắng nổi. - Alleluia.",
+    "gospel": "Mt 16, 13-19"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-181",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-181",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/06-28.json"
+}

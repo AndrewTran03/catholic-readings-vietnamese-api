@@ -1,0 +1,16 @@
+{
+  "date": "2025-09-23",
+  "monthDay": "9/23",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Esd 9, 5-9",
+    "psalm": "Tb 13, 2. 3-4. 6. 7. 8.",
+    "psalmRefrain": "Lạy Chúa, Chúa cao cả muôn đời (c. 1b).",
+    "psalmText": "Đáp: Lạy Chúa, Chúa cao cả muôn đời (c. 1b).\n1. Chúa trừng phạt, rồi lại tha thứ. Chúa đẩy xuống âm phủ, rồi lại đem ra; và không một ai thoát khỏi tay Chúa.\n2. Bởi vì thế, Chúa đã phân tán các ngươi giữa các dân tộc không nhìn biết Chúa, để các ngươi tường thuật các việc kỳ diệu của Người, để các ngươi làm cho họ biết rằng ngoài Người ra, không có Thiên Chúa toàn năng nào khác.\n3. Hãy ngắm nhìn những việc Chúa làm cho chúng ta, hãy tuyên xưng Người với lòng cung kính và run sợ, hãy suy tôn vua muôn đời trong những việc làm của các ngươi.\n4. Tôi tuyên xưng Người nơi tôi bị lưu đày, vì Người tỏ ra uy quyền trước dân phạm tội.\n5. Hỡi tội nhân, hãy sám hối ăn năn, hãy thực hiện sự công chính trước mặt Thiên Chúa, hãy tin rằng Người tỏ lòng từ bi với các ngươi.\nAlleluia Mc 1:15\nAlleluia, alleluia! - Chúa nói: Triều đại Thiên Chúa đã đến gần. Anh em hãy sám hối và tin vào Tin Mừng. - Alleluia.",
+    "gospel": "Lc 9, 1-6"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-269",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-269",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/09-23.json"
+}

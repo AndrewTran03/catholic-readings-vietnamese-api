@@ -1,0 +1,18 @@
+{
+  "date": "2025-02-03",
+  "monthDay": "2/3",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Hr 12, 1-4",
+    "psalm": "Tv 21, 26b-27. 28 và 30. 31-32",
+    "psalmRefrain": "Lạy Chúa, những kẻ tìm kiếm Chúa sẽ ca khen Chúa (c. 27b).",
+    "psalmText": "Đáp: Lạy Chúa, những kẻ tìm kiếm Chúa sẽ ca khen Chúa (c. 27b).\n1. Tôi sẽ làm trọn những lời khấn hứa của tôi, trước mặt những người tôn sợ Chúa. Bạn cơ bần sẽ ăn và được no nê, những kẻ tìm kiếm Chúa sẽ ca khen Chúa: “Tâm hồn các bạn hãy vui sống tới muôn đời”.\n2. Thiên hạ sẽ ghi lòng và trở về với Chúa, khắp cùng bờ cõi địa cầu; và toàn thể bá tánh chư dân sẽ phủ phục trước thiên nhan Chúa. Bao người ngủ trong lòng đất sẽ tôn thờ duy một Chúa, bao kẻ nằm xuống bụi tro sẽ sấp mình trước thiên nhan. Và linh hồn tôi sẽ sống cho chính Chúa.\n3. Miêu duệ tôi sẽ phục vụ Ngài, sẽ tường thuật về Chúa cho thế hệ tương lai, và chúng kể cho dân hậu sinh biết đức công minh Chúa, rằng “Điều đó Chúa đã làm”.",
+    "gospelAcclamation": "Tv 144, 13cd",
+    "gospelAcclamationText": "Alleluia, alleluia! – Chúa trung thành trong mọi lời Chúa phán, và thánh thiện trong mọi việc Chúa làm. – Alleluia.",
+    "gospel": "Mc 5, 21-43"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-37",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-37",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/02-03.json"
+}

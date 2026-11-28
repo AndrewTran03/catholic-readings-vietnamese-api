@@ -1,0 +1,18 @@
+{
+  "date": "2025-07-02",
+  "monthDay": "7/2",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Ep 2, 19-22",
+    "psalm": "Tv 116, 1. 2",
+    "psalmRefrain": "Hãy đi rao giảng Tin Mừng khắp thế gian (Mc 16, 15).",
+    "psalmText": "Đáp: Hãy đi rao giảng Tin Mừng khắp thế gian (Mc 16, 15).\n1. Hỡi muôn dân, hãy ngợi khen Chúa! Hỡi ngàn dân, hãy ca tụng Người.\n2. Vì lòng từ bi Người vững bền trên chúng ta, và lòng trung kiên Người tồn tại đến muôn đời.",
+    "gospelAcclamation": "Ga 20, 29",
+    "gospelAcclamationText": "Alleluia, alleluia! - Tôma, vì con đã xem thấy Thầy nên con đã tin. Phúc cho những ai đã không thấy mà tin. - Alleluia.",
+    "gospel": "Ga 20, 24-29"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-186",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-186",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/07-02.json"
+}

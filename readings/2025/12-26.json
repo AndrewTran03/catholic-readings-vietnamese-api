@@ -1,0 +1,17 @@
+{
+  "date": "2025-12-26",
+  "monthDay": "12/26",
+  "season": "Christmas",
+  "source": "thanhlinh",
+  "readings": {
+    "psalm": "Tv 30,3cd 4, 6ab và 8a, 17 và 21ab",
+    "psalmRefrain": "Lạy Chúa, tôi xin phó mạng sống tôi trong tay Chúa.",
+    "psalmText": "Đáp: Lạy Chúa, tôi xin phó mạng sống tôi trong tay Chúa.\n1. Xin Chúa nên núi đá tôi nương náu, và nên thành trì cứu thoát tôi, bởi Chúa là núi đá và là thành trì của tôi, vì danh Chúa, xin dẫn đàng chỉ lối cho tôi.\n2. Tôi phó mạng sống tôi trong tay Chúa, Lạy Chúa là Thiên Chúa trung tín, xin cứu thoát tôi.\n3. Còn tôi, tôi trông cậy nơi Chúa, tôi hân hoan vui mừng vì lòng từ bi Chúa.\n4. Xin Chúa tỏ mặt nhân lành với tôi tớ Chúa, và lấy lòng thương xót Chúa cứu thoát tôi. Chúa che chở những ai nấp dưới nhan thánh Chúa khỏi mưu chước của loài người. Chúa giấu họ trong nhà Chúa khỏi miệng lưỡi gian ngoa.",
+    "gospelAcclamation": "Tv 117, 26a và 27a",
+    "gospelAcclamationText": "Alleluia, alleluia - Chúc tụng Đấng nhân danh Chúa mà đến; Chúa là Thiên Chúa đã soi sáng chúng ta. Alleluia.",
+    "gospel": "Mt 10,17-22"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-361",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-361",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/12-26.json"
+}

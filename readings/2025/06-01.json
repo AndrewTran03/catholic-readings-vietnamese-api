@@ -1,0 +1,18 @@
+{
+  "date": "2025-06-01",
+  "monthDay": "6/1",
+  "season": "Easter",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Cv 19, 1-8",
+    "psalm": "Tv 67, 2-3. 4-5ac. 6-7ab",
+    "psalmRefrain": "Chư quốc trần ai, hãy ca khen Thiên Chúa",
+    "psalmText": "Đáp: Chư quốc trần ai, hãy ca khen Thiên Chúa\n1. Thiên Chúa đứng lên, quân thù của Người tan rã, và những kẻ ghét Người chạy trốn khỏi long nhan. Như làn khói toả, chúng rã tan, như mẩu sáp ong gần lửa chảy ra, những đứa ác nhân tiêu vong trước nhan Thiên Chúa.\n2. Những người hiền đức mừng rỡ hỉ hoan, trước nhan Thiên Chúa họ mừng vui sung sướng. Hãy hát mừng Thiên Chúa, hãy đàn ca danh Người, danh hiệu Người là Chúa, hãy mừng rỡ hân hoan trước nhan Người.\n3. Là Cha kẻ mồ côi, là Đấng bênh vực người quả phụ, Thiên Chúa ngự trong thánh điện của Người. Thiên Chúa tạo nhà cửa cho những người bị bỏ rơi, dẫn đưa những người tù tội ra nơi thịnh đạt.",
+    "gospelAcclamation": "Mt 28, 19 và 20",
+    "gospelAcclamationText": "Alleluia, alleluia!. Anh em đã được chỗi dậy cùng với Đức Ki-tô, nen hãy tìm kiễm những gì thuộc thượng giới, nơi Đức Ki-tô đang ngự bên hữu Thiên Chúa. Alleluia.",
+    "gospel": "Ga 16, 29-33"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-157",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-157",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/06-01.json"
+}

@@ -1,0 +1,18 @@
+{
+  "date": "2025-07-25",
+  "monthDay": "7/25",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Xh 24, 3-8",
+    "psalm": "Tv 49, 1-2. 5-6. 14-15",
+    "psalmRefrain": "Hãy hiến dâng Thiên Chúa lời khen ngợi (c. 14a).",
+    "psalmText": "Đáp: Hãy hiến dâng Thiên Chúa lời khen ngợi (c. 14a).\n1. Chúa là Thiên Chúa đã lên tiếng gọi địa cầu, từ chỗ mặt trời mọc lên tới nơi lặn xuống. Từ Sion đầy mỹ lệ, Thiên Chúa hiển linh huy hoàng; Thiên Chúa chúng ta ngự tới, Người sẽ không yên lặng.\n2.\"Hãy tập họp cho Ta các tín đồ đã ký lời giao ước của Ta cùng hy sinh lễ\". Và trời cao sẽ loan truyền sự công chính của Người, vì chính Thiên Chúa, Người là thẩm phán.\n3. Hãy hiến dâng Thiên Chúa lời khen ngợi, và làm trọn điều khấn hứa cùng Đấng Tối Cao. Ngươi hãy kêu cầu Ta trong ngày khốn khó, Ta sẽ giải thoát ngươi và ngươi sẽ kính trọng ta.",
+    "gospelAcclamation": "Gc 1, 21",
+    "gospelAcclamationText": "Alleluia, alleluia. - Anh em hãy khiêm nhu nhận lãnh lời gieo trong lòng, lời đó có thể cứu thoát linh hồn anh em. - Alleluia.",
+    "gospel": "Mt 13, 24-30"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-209",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-209",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/07-25.json"
+}

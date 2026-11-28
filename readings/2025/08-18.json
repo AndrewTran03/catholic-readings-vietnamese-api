@@ -1,0 +1,18 @@
+{
+  "date": "2025-08-18",
+  "monthDay": "8/18",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Tl 6, 11-24a",
+    "psalm": "Tv 84, 9. 11-12. 13-14",
+    "psalmRefrain": "Chúa phán bảo về sự bình an cho dân tộc Người (x. c. 9).",
+    "psalmText": "Đáp: Chúa phán bảo về sự bình an cho dân tộc Người (x. c. 9).\n1. Tôi sẽ nghe Chúa là Thiên Chúa của tôi phán bảo điều chi? Chắc hẳn Người sẽ phán bảo về sự bình an, bình an cho dân tộc và các tín đồ của Chúa, và cho những ai thành tâm trở lại với Người.\n2. Lòng nhân hậu và trung thành gặp gỡ nhau, đức công minh và sự bình an hôn nhau âu yếm. Từ mặt đất, đức trung thành sẽ nở ra, và đức công minh tự trời nhìn xuống.\n3. Vâng Chúa sẽ ban cho mọi điều thiện hảo, và đất Nước chúng tôi sẽ sinh bông trái. Đức công minh sẽ đi trước thiên nhan Chúa, và ơn cứu độ theo sau lốt bước của Ngài.",
+    "gospelAcclamation": "2 Cr 8:9",
+    "gospelAcclamationText": "Alleluia, alleluia! - Đức Giê-su Ki-tô vốn giàu sang phú quý, nhưng đã trở nên khó nghèo, để lấy cái nghèo của mình mà làm cho anh em trở nên giàu có. - Alleluia.",
+    "gospel": "Mt 19, 23-30"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-233",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-233",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/08-18.json"
+}

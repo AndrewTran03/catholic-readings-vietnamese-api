@@ -1,0 +1,19 @@
+{
+  "date": "2025-12-14",
+  "monthDay": "12/14",
+  "season": "Advent",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Is 35, 1-6a. 10",
+    "psalm": "Tv 145, 7. 8-9a. 9bc-10",
+    "psalmRefrain": "Lạy Chúa, xin đến cứu độ chúng con (x. Is 35, 4).",
+    "psalmText": "Đáp: Lạy Chúa, xin đến cứu độ chúng con (x. Is 35, 4).\n1. Thiên Chúa trả lại quyền lợi cho người bị áp bức, và ban cho những kẻ đói được cơm ăn. Thiên Chúa cứu gỡ những người tù tội.\n2. Thiên Chúa mở mắt những kẻ đui mù; Thiên Chúa giải thoát những kẻ bị khòm lưng khuất phục. Thiên Chúa yêu quý các bậc hiền nhân; Thiên Chúa che chở những khách kiều cư.\n3. Thiên Chúa nâng đỡ những người mồ côi quả phụ, và làm rối loạn đường nẻo đứa ác nhân. Thiên Chúa sẽ làm vua tới muôn đời. Sion hỡi, Đức Thiên Chúa của ngươi sẽ làm vua tự đời này sang đời khác.",
+    "secondReading": "Gc 5, 7-10",
+    "gospelAcclamation": "Is 61, 1 (x. Lc 4, 12)",
+    "gospelAcclamationText": "Alleluia, alleluia! - Thánh Thần Chúa ngự trên tôi. Người đã sai tôi đem tin mừng cho người nghèo khó. - Alleluia.",
+    "gospel": "Mt 11, 2-11"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-349",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-349",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/12-14.json"
+}

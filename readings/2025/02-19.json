@@ -1,0 +1,18 @@
+{
+  "date": "2025-02-19",
+  "monthDay": "2/19",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "St 8, 6-13. 20-22",
+    "psalm": "Tv 115, 12-13. 14-15. 18-19",
+    "psalmRefrain": "Lạy Chúa, con sẽ hiến dâng Chúa lời ca ngợi làm sinh lễ (c. 17a).",
+    "psalmText": "Đáp: Lạy Chúa, con sẽ hiến dâng Chúa lời ca ngợi làm sinh lễ (c. 17a).\nXướng:\n1) Con lấy gì dâng lại cho Chúa, để đền đáp những điều Ngài ban tặng cho con? Con sẽ lãnh chén cứu độ, và con sẽ kêu cầu danh Chúa. - Đáp.\n2) Con sẽ giữ trọn lời khấn xin cùng Chúa, trước mặt toàn thể dân Ngài. Trước mặt Chúa thật là quý hoá, cái chết của những bậc thánh nhân Ngài. - Đáp.\n3) Con sẽ giữ trọn lời khấn xin cùng Chúa, trước mặt toàn thể dân Ngài, trong nơi hành lang nhà Chúa, ở giữa lòng ngươi, Giêrusalem hỡi. - Đáp.",
+    "gospelAcclamation": "1 Sm 3, 9",
+    "gospelAcclamationText": "Alleluia, alleluia! - Lạy Chúa, xin hãy phán, vì tôi tớ Chúa đang lắng tai nghe; Chúa có lời ban sự sống đời đời. - Alleluia.",
+    "gospel": "Mc 8, 22-26"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-22",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-22",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/02-19.json"
+}

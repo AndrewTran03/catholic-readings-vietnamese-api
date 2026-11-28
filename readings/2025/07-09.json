@@ -1,0 +1,18 @@
+{
+  "date": "2025-07-09",
+  "monthDay": "7/9",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "St 44, 18-21. 23b-29; 45, 1-5",
+    "psalm": "Tv 104, 16-17. 18-19. 20-21",
+    "psalmRefrain": "Các ngươi hãy nhớ lại những điều kỳ diệu Chúa đã làm (c. 5a).",
+    "psalmText": "Đáp: Các ngươi hãy nhớ lại những điều kỳ diệu Chúa đã làm (c. 5a).\n1. Chúa đã gọi cảnh cơ hàn về trên đất nước, và rút đi mọi sự nâng đỡ bằng cơm bánh. Ngài đã sai một người đi trước họ: Giuse đã bị bán để làm nô lệ.\n2. Thiên hạ đã lấy xiềng để trói chân người, và cổ người bị cột bằng xích sắt, cho tới khi ứng nghiệm lời tiên đoán của người, lời của Chúa đã biện minh cho người.\n3. Vua đã sai cởi trói cho người, Chúa của chư dân cũng đã giải phóng người. Vua đã tôn người làm chủ của mình, và làm chúa trên toàn diện lãnh thổ.",
+    "gospelAcclamation": "Mc 1,15",
+    "gospelAcclamationText": "Alleluia, alleluia! - Chúa nói: Triều đại THIÊN CHÚA đã đến gần. Anh em hãy sám hối và tin vào Tin Mừng. - Alleluia.",
+    "gospel": "Mt 10, 7-15"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-193",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-193",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/07-09.json"
+}

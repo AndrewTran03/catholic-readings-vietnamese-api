@@ -1,0 +1,19 @@
+{
+  "date": "2025-08-30",
+  "monthDay": "8/30",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Hc 3, 19-21. 30-31",
+    "psalm": "Tv 67, 4-5ac. 6-7ab. 10-11",
+    "psalmRefrain": "Ôi Thiên Chúa, do lòng nhân hậu, Chúa đã chuẩn bị chỗ định cư cho kẻ cơ bần (x. c. 11b).",
+    "psalmText": "Đáp: Ôi Thiên Chúa, do lòng nhân hậu, Chúa đã chuẩn bị chỗ định cư cho kẻ cơ bần (x. c. 11b).\n1. Những người hiền đức mừng rỡ hỉ hoan, trước nhan Thiên Chúa họ mừng vui sung sướng. Hãy hát mừng Thiên Chúa, hãy đàn ca danh Người, hãy sửa sang đường lối cho Đấng ngự giá qua hoang địa.\n2. Là Cha kẻ mồ côi, là Đấng bênh vực người quả phụ, Thiên Chúa ngự trong thánh điện của Người. Thiên Chúa tạo nhà cửa cho những người bị bỏ rơi, dẫn đưa những người tù tội ra nơi thịnh đạt.\n3. Ôi Thiên Chúa, Ngài làm mưa ân huệ xuống cho dân Ngài, và khi họ mệt mỏi, Ngài đã bổ dưỡng cho. Ôi Thiên Chúa, đoàn chiên Ngài định cư trong xứ sở, mà do lòng nhân hậu, Ngài chuẩn bị cho kẻ cơ bần.",
+    "secondReading": "Hr 12, 18-19. 22-24a",
+    "gospelAcclamation": "Mt 11:29ab",
+    "gospelAcclamationText": "Alleluia, alleluia! - Chúa nói: Anh em hãy mang lấy ách của tôi, và hãy học với tôi, vì tôi có lòng hiền hậu và khiêm nhường. - Alleluia.",
+    "gospel": "Lc 14, 1. 7-14"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-245",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-245",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/08-30.json"
+}

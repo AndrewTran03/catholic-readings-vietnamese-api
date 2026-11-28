@@ -1,0 +1,18 @@
+{
+  "date": "2025-11-12",
+  "monthDay": "11/12",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Kn 6, 2-12",
+    "psalm": "Tv 81, 3-4. 6-7",
+    "psalmRefrain": "Ôi Thiên Chúa, xin Chúa đứng lên xét xử địa cầu (c. 8a).",
+    "psalmText": "Đáp: Ôi Thiên Chúa, xin Chúa đứng lên xét xử địa cầu (c. 8a).\n1. Hãy bầu chữa kẻ bị ức và người phận nhỏ; hãy bênh vực quyền lợi người khốn khó và kẻ cơ hàn. Hãy cứu chữa người bị áp bức và kẻ bần cùng; hãy giải thoát họ khỏi bàn tay đứa ác.\n2. Ta đã nói: các ngươi là những bậc chúa tể, và hết thảy các ngươi là con Đấng Tối Cao. Tuy nhiên, cũng như người ta, các ngươi sẽ chết, cũng như một quân vương nào đó, các ngươi sẽ té nhào.",
+    "gospelAcclamation": "1 Tx 5:18",
+    "gospelAcclamationText": "Alleluia, alleluia! - Anh em hãy tạ ơn trong mọi hoàn cảnh, đó chính là điều Thiên Chúa muốn trong Đức Kitô Giêsu. - Alleluia.",
+    "gospel": "Lc 17, 11-19"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-318",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-318",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/11-12.json"
+}

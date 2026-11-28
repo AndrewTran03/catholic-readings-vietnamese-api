@@ -1,0 +1,19 @@
+{
+  "date": "2025-05-31",
+  "monthDay": "5/31",
+  "season": "Easter",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Cv 1, 1-11",
+    "psalm": "Tv 46, 2-3. 6-7. 8-9",
+    "psalmRefrain": "Thiên Chúa ngự lên giữa tiếng tưng bừng, Chúa ngự lên trong tiếng kèn vang (c. 6).",
+    "psalmText": "Đáp: Thiên Chúa ngự lên giữa tiếng tưng bừng, Chúa ngự lên trong tiếng kèn vang (c. 6).\n1. Hết thảy chư dân, hãy vỗ tay, hãy reo mừng Thiên Chúa tiếng reo vui! Vì Chúa là Đấng Tối cao, khả uý, Người là Đại Đế trên khắp trần gian.\n2. Thiên Chúa ngự lên giữa tiếng tưng bừng, Chúa ngự lên trong tiếng kèn vang. Hãy ca mừng, ca mừng Thiên Chúa’ hãy ca mừng, ca mừng Vua ta!\n3. Vì Thiên Chúa là Vua khắp cõi trần gian, hãy xướng ca vịnh mừng Người. Thiên Chúa thống trị trên các nước, Thiên Chúa ngự trên ngai thánh của Người.",
+    "secondReading": "Ep 1, 17-23",
+    "gospelAcclamation": "Mt 28, 19 và 20",
+    "gospelAcclamationText": "Alleluia, alleluia! – Chúa phán: “Các con hãy đi giảng dạy muôn dân: Thầy sẽ ở cùng các con mọi ngày cho đến tận thế”. – Alleluia.",
+    "gospel": "Lc 24, 46-53"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-156",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-156",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/05-31.json"
+}

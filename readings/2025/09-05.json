@@ -1,0 +1,18 @@
+{
+  "date": "2025-09-05",
+  "monthDay": "9/5",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Cl 1, 21-23",
+    "psalm": "Tv 53, 3-4. 6 và 8",
+    "psalmRefrain": "Kìa, Thiên Chúa phù trợ tôi (c. 6a).",
+    "psalmText": "Đáp: Kìa, Thiên Chúa phù trợ tôi (c. 6a).\n1. Ôi Thiên Chúa, xin cứu sống con nhân danh Ngài, và xin sử dụng uy quyền phán quyết cho con! Ôi Thiên Chúa, xin nghe tiếng con cầu, xin lắng tai nghe lời miệng con xin.\n2. Kìa, Thiên Chúa phù trợ tôi, Chúa đang nâng đỡ tâm hồn tôi. Con sẽ tự nguyện hiến dâng lễ vật lên Chúa, lạy Chúa, con sẽ ca tụng danh Ngài, vì danh Ngài thiện hảo.",
+    "gospelAcclamation": "Ga 14:6",
+    "gospelAcclamationText": "Alleluia, alleluia! - Thầy là đường, và là sự thật, sự sống, không ai có thể đến với Chúa Cha mà không nhờ Thầy. - Alleluia.",
+    "gospel": "Lc 6, 1-5"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-251",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-251",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/09-05.json"
+}

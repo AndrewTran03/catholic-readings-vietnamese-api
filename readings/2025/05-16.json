@@ -1,0 +1,18 @@
+{
+  "date": "2025-05-16",
+  "monthDay": "5/16",
+  "season": "Easter",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Cv 13, 44-52",
+    "psalm": "Tv 97, 1. 2-3ab. 3cd-4",
+    "psalmRefrain": "Khắp nơi bờ cõi địa cầu đã nhìn thấy ơn cứu độ của Thiên Chúa chúng ta",
+    "psalmText": "Đáp: Khắp nơi bờ cõi địa cầu đã nhìn thấy ơn cứu độ của Thiên Chúa chúng ta\n1. Hãy ca mừng Chúa một bài ca mới, vì Người đã làm nên những điều huyền diệu. Tay hữu Người đã tạo cho Người cuộc chiến thắng, cùng với cánh tay thánh thiện của Người.\n2. Chúa đã công bố ơn cứu độ của Người, trước mặt chư dân Người tỏ rõ đức công minh. Người đã nhớ lại lòng nhân hậu và trung thành để sủng ái nhà Israel.\n3. Khắp nơi bờ cõi địa cầu đã nhìn thấy ơn cứu độ của Thiên Chúa chúng ta. Toàn thể địa cầu hãy reo mừng Chúa, hãy hoan hỉ, mừng vui và đàn ca.",
+    "gospelAcclamation": "Cl 3, 1",
+    "gospelAcclamationText": "Alleluia, alleluia! –“Nếu anh em ở lại trong lời Thầy, thì anh em thật là môn đệ Thầy, và anh em sẽ biết sự thật.” – Alleluia.",
+    "gospel": "Ga 14, 7-14"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-139",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-139",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/05-16.json"
+}

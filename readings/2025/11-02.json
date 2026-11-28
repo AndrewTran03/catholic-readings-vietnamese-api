@@ -1,0 +1,19 @@
+{
+  "date": "2025-11-02",
+  "monthDay": "11/2",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Kn 3, 1-9",
+    "psalm": "Tv 22, 1-3a. 3b-4. 5. 6",
+    "psalmRefrain": "Chúa chăn nuôi tôi, tôi chẳng thiếu thốn chi (c. 5).",
+    "psalmText": "Đáp: Chúa chăn nuôi tôi, tôi chẳng thiếu thốn chi (c. 5).",
+    "secondReading": "Rm 5, 5-11",
+    "gospelAcclamation": "Mt 25:34",
+    "gospelAcclamationText": "Alleluia, alleluia! - Chúa phán:\"Hỡi những kẻ Cha Ta chúc phúc, hãy đến, hãy lãnh lấy phần gia nghiệp là Nước Trời đã chuẩn bị cho các ngươi từ khi tạo dựng vũ trụ\". - Alleluia.",
+    "gospel": "Ga 6:37-40"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-308",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-308",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/11-02.json"
+}

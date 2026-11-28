@@ -1,0 +1,16 @@
+{
+  "date": "2025-09-22",
+  "monthDay": "9/22",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Esd 6, 7-8. 12b. 14-20",
+    "psalm": "Tv 121, 1-2. 3-4a. 4b-5",
+    "psalmRefrain": "Tôi vui mừng khi người ta nói với tôi:\"Chúng ta sẽ tiến vào nhà Chúa\"(c. 1).",
+    "psalmText": "Đáp: Tôi vui mừng khi người ta nói với tôi:\"Chúng ta sẽ tiến vào nhà Chúa\"(c. 1).\n1. Tôi vui mừng khi người ta nói với tôi:\"Chúng ta sẽ tiến vào nhà Chúa\". Hỡi Giêrusalem, chân chúng tôi đang đứng nơi cửa thành rồi.\n2. Giêrusalem được kiến thiết như thành trì, được cấu tạo kiên cố trong toàn thể. Nơi đây các bộ lạc của Chúa tiến lên.\n3. Theo luật pháp của Israel, để ngợi khen danh Chúa. Tại đây đã đặt ngai toà thẩm phán, ngai toà của nhà Đavit.\nAlleluia Lc 11:28\nAlleluia, alleluia! - Phúc thay kẻ lắng nghe và tuân giữ lời Thiên Chúa. - Alleluia.",
+    "gospel": "Lc 8, 19-21"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-268",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-268",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/09-22.json"
+}

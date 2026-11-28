@@ -1,0 +1,18 @@
+{
+  "date": "2025-11-04",
+  "monthDay": "11/4",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Rm 12, 5-16",
+    "psalm": "Tv 130, 1. 2. 3",
+    "psalmRefrain": "Lạy Chúa, xin giữ linh hồn con trong bình an của Chúa.",
+    "psalmText": "Đáp: Lạy Chúa, xin giữ linh hồn con trong bình an của Chúa.\n1. Lạy Chúa, lòng con không tự đắc, và mắt con chẳng liếc nhìn cao, con cũng không lo nghĩ những việc lớn lao hay là những điều quá tầm trí mọn.\n2. Nhưng con lo giữ linh hồn cho thinh lặng và thanh thản. Như trẻ thơ sống trong lòng thân mẫu, linh hồn con cũng như thế ở trong con.\n3. Israel hãy cậy trông vào Chúa, tự bây giờ và cho tới muôn đời.",
+    "gospelAcclamation": "Mt 11:28",
+    "gospelAcclamationText": "Alleluia, alleluia! - Chúa nói: Tất cả những ai đang vất vả mang gánh nặng nề, hãy đến cùng tôi, tôi sẽ cho nghỉ ngơi bồi dưỡng. - Alleluia.",
+    "gospel": "Lc 14, 15-24"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-310",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-310",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/11-04.json"
+}

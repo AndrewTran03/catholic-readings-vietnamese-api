@@ -9,6 +9,7 @@ from pathlib import Path
 from typing import Any, Dict, List, Optional, Tuple
 
 from src.scraper import (
+    ADDITIONAL_READING_KEYS,
     API_BASE,
     BIBLE_BOOKS_FILE,
     CITATION_FIELDS,
@@ -41,6 +42,27 @@ def validate_bible_books(path: Path = BIBLE_BOOKS_FILE) -> List[str]:
     return errors
 
 
+def _validate_citation_and_encoding(
+    block: Dict[str, Any],
+    fields_to_check: Tuple[str, ...],
+    source: str,
+    prefix: str,
+    errors: List[str],
+):
+    for field, val in block.items():
+        if isinstance(val, str) and ("\u00d0" in val or "\u00f0" in val):
+            errors.append(f"{prefix}{field} contains unnormalized U+00D0/U+00F0 character")
+
+    for field in fields_to_check:
+        val = block.get(field)
+        if not val:
+            continue
+        if not re.search(r"\d", val) or BAD_PREFIX_RE.search(val) or BAD_SUFFIX_RE.search(val):
+            errors.append(f"Malformed {prefix}{field}: {val!r}")
+        if resolve_book(val, source=source) is None:
+            errors.append(f"Unknown Bible book in {prefix}{field}: {val!r}")
+
+
 def _validate_readings_block(
     readings: Dict[str, Any],
     source: str,
@@ -55,26 +77,28 @@ def _validate_readings_block(
         if not readings.get(opt):
             warnings.append(f"Missing {prefix}{opt}")
 
-    for field, val in readings.items():
-        if isinstance(val, str) and ("\u00d0" in val or "\u00f0" in val):
-            errors.append(f"{prefix}{field} contains unnormalized U+00D0/U+00F0 character")
+    for field in ADDITIONAL_READING_KEYS:
+        if field in readings:
+            errors.append(f"{prefix}{field} must be nested under additionalReadings")
 
-    for field in CITATION_FIELDS:
-        val = readings.get(field)
-        if not val:
-            continue
-        if not re.search(r"\d", val) or BAD_PREFIX_RE.search(val) or BAD_SUFFIX_RE.search(val):
-            errors.append(f"Malformed {prefix}{field}: {val!r}")
-        if resolve_book(val, source=source) is None:
-            errors.append(f"Unknown Bible book in {prefix}{field}: {val!r}")
+    top_citation_fields = tuple(f for f in CITATION_FIELDS if f not in ADDITIONAL_READING_KEYS)
+    _validate_citation_and_encoding(readings, top_citation_fields, source, prefix, errors)
 
-    for slot in range(3, 8):
-        r_key, p_key, ref_key, txt_key = READING_SLOTS[slot]
-        if readings.get(r_key):
-            if not readings.get(p_key):
-                errors.append(f"Missing {prefix}{p_key} for {r_key}")
-            if not readings.get(ref_key) or not readings.get(txt_key):
-                warnings.append(f"Missing refrain/text for {prefix}{r_key}")
+    additional = readings.get("additionalReadings")
+    if additional is not None:
+        if not isinstance(additional, dict):
+            errors.append(f"{prefix}additionalReadings must be a JSON object")
+            return
+        add_prefix = f"{prefix}additionalReadings."
+        add_citation_fields = tuple(f for f in CITATION_FIELDS if f in ADDITIONAL_READING_KEYS)
+        _validate_citation_and_encoding(additional, add_citation_fields, source, add_prefix, errors)
+        for slot in range(3, 8):
+            r_key, p_key, ref_key, txt_key = READING_SLOTS[slot]
+            if additional.get(r_key):
+                if not additional.get(p_key):
+                    errors.append(f"Missing {add_prefix}{p_key} for {r_key}")
+                if not additional.get(ref_key) or not additional.get(txt_key):
+                    warnings.append(f"Missing refrain/text for {add_prefix}{r_key}")
 
 
 def validate_file(year: int, path: Path) -> Tuple[List[str], List[str]]:

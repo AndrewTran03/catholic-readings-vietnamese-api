@@ -1,0 +1,18 @@
+{
+  "date": "2025-07-16",
+  "monthDay": "7/16",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Xh 3, 13-20",
+    "psalm": "Tv 104, 1và 5. 8-9. 24-25. 26-27",
+    "psalmRefrain": "Tới muôn đời Chúa vẫn nhớ lời minh ước (c. 8a).",
+    "psalmText": "Đáp: Tới muôn đời Chúa vẫn nhớ lời minh ước (c. 8a).\nHoặc đáp: Alleluia.\n1. Hãy ca tụng Chúa, hãy hoan hô danh Người; hãy kể ra sự nghiệp Chúa ở giữa chư dân. Hãy nhớ lại những điều kỳ diệu Chúa đã làm, những phép lạ, và những điều miệng Người phán quyết.\n2. Tới muôn đời Người vẫn nhớ lời minh ước, lời hứa mà Người đã an bài tới muôn thế hệ, lời minh ước Người đã ký cùng Abraham, lời thề hứa Người đã thề với Isaac.\n3. Chúa đã khiến dân Người sinh sản rất đông, và làm cho họ uy dũng hơn cả quân thù. Người đã đổi lòng chúng để chúng ghét dân Người, và đối xử gian ngoan với các tôi tớ của Người.\n4. Bấy giờ Người đã sai Môsê là tôi tớ của Người và Aaron mà Người đã chọn. Các ông thực hiện những phép lạ của Người giữa bọn chúng, và những điều kỳ diệu trong lãnh thổ họ Cam.",
+    "gospelAcclamation": "Tv 118, 27",
+    "gospelAcclamationText": "Alleluia, alleluia! - Xin Chúa cho con hiểu đường lối những huấn lệnh của Chúa, và con suy gẫm các điều lạ lùng của Chúa. - Alleluia.\n(Alleluia theo phiên bản tiếng Anh)\nAlleluia, alleluia! - Chúa nói: Tất cả những ai đang vất vả mang gánh nặng nề, hãy đến cùng tôi, tôi sẽ cho nghỉ ngơi bồi dưỡng. - Alleluia.",
+    "gospel": "Mt 11, 28-30"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-200",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-200",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/07-16.json"
+}

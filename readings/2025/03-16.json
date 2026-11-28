@@ -1,0 +1,18 @@
+{
+  "date": "2025-03-16",
+  "monthDay": "3/16",
+  "season": "Lent",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Đn 9, 4b-10",
+    "psalm": "Tv 78, 8. 9. 11 và 13",
+    "psalmRefrain": "Lạy Chúa, xin đừng xử với chúng con như chúng con đáng tội (Tv 102, 10a).",
+    "psalmText": "Đáp: Lạy Chúa, xin đừng xử với chúng con như chúng con đáng tội (Tv 102, 10a).\n1. Xin đừng nhớ lỗi tiền nhân để trị chúng con; xin kíp mở lòng từ bi đón nhận chúng con, vì chúng con lầm than quá đỗi!\n2. Ôi Thiên Chúa, Đấng cứu độ chúng con, xin phù trợ chúng con vì vinh quang danh Chúa; xin giải thoát và tha tội chúng con vì danh Ngài.\n3. Xin cho tiếng tù binh rên siết vọng tới thiên nhan; xin ra tay thần lực giải thoát người mang án tử. Phần chúng con là thần dân Chúa, là đoàn chiên Chúa chăn nuôi, chúng con sẽ ca tụng Chúa tới muôn đời; đời nọ sang đời kia, chúng con loan truyền lời ca khen Chúa.",
+    "gospelAcclamation": "Ga 3, 16",
+    "gospelAcclamationText": "Thiên Chúa đã yêu thương thế gian đến nỗi ban Con Một của Người; mọi kẻ tin Ngài, thì được sống đời đời.",
+    "gospel": "Lc 6, 36-38"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-78",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-78",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/03-16.json"
+}

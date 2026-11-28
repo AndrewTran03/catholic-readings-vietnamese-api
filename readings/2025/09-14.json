@@ -1,0 +1,17 @@
+{
+  "date": "2025-09-14",
+  "monthDay": "9/14",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "1 Tm 2, 1-8",
+    "psalm": "Tv 27, 2. 7. 8-9",
+    "psalmRefrain": "Chúc tụng Chúa, bởi Ngài đã nghe tiếng tôi van nài (c. 6).",
+    "psalmText": "Đáp: Chúc tụng Chúa, bởi Ngài đã nghe tiếng tôi van nài (c. 6).\n1. Xin nghe tiếng con van nài, khi con kêu cầu tới Chúa, khi con giang tay hướng về thánh điện của Ngài.\n2. Chúa là mãnh lực và là khiên thuẫn của tôi, lòng tôi tin cậy vào Ngài và đã được Ngài cứu trợ, bởi thế tâm hồn tôi hoan hỉ và tôi xướng ca ngợi khen Ngài.\n3. Chúa là mãnh lực của dân Ngài, là chiến lũy bảo vệ mạng sống người Chúa đã xức dầu. Xin cứu sống dân tộc và chúc phúc cho phần gia nghiệp Chúa, xin hãy chăn nuôi họ, vinh thăng họ tới muôn đời.",
+    "gospelAcclamationText": "Alleluia, alleluia! - Đức Trinh Nữ Maria là người có phúc, Bà xứng đáng lãnh nhận ngành lá tử đạo dưới chân Thập giá Chúa mà không phải chết. - Alleluia.",
+    "gospel": "Ga 19, 25-27"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-260",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-260",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/09-14.json"
+}

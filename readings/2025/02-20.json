@@ -1,0 +1,18 @@
+{
+  "date": "2025-02-20",
+  "monthDay": "2/20",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "St 9, 1-13",
+    "psalm": "Tv 101, 16-18. 19-21. 29 và 22-23",
+    "psalmRefrain": "Từ trời cao Chúa đã nhìn xuống trần thế (c. 20b).",
+    "psalmText": "Đáp: Từ trời cao Chúa đã nhìn xuống trần thế (c. 20b).\nXướng:\n1) Lạy Chúa, muôn dân sẽ kính tôn danh thánh Chúa, và mọi vua trên địa cầu sẽ quý trọng vinh quang Ngài, khi Chúa sẽ tái lập Sion, Chúa xuất hiện trong vinh quang xán lạn, Chúa sẽ đoái nghe lời nguyện kẻ túng nghèo, và không chê lời họ kêu van. - Đáp.\n2) Những điều này được ghi lại cho thế hệ mai sau, và dân tộc được tác tạo sẽ ca tụng Thiên Chúa. Từ thánh điện cao sang Chúa đã đoái nhìn, từ trời cao Chúa đã nhìn xuống trần thế, để nghe tiếng than khóc của tù nhân, để giải thoát kẻ bị lên án tử. - Đáp.\n3) Con cháu của bầy tôi Chúa sẽ được an cư, và miêu duệ chúng sẽ tồn tại trước thiên nhan, để người ta truyền bá danh Chúa tại Sion, và lời khen ngợi Ngài ở Giêrusalem, khi chư dân cùng nhau quy tụ và các vua nhóm họp để phụng thờ Chúa. - Đáp.",
+    "gospelAcclamation": "Ga 14, 5",
+    "gospelAcclamationText": "Alleluia, alleluia! - Chúa phán:\"Thầy là đường, là sự thật và là sự sống, không ai đến được với Cha mà không qua Thầy\". - Alleluia.",
+    "gospel": "Mc 8, 27-33"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-23",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-23",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/02-20.json"
+}

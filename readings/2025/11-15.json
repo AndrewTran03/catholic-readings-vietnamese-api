@@ -1,0 +1,18 @@
+{
+  "date": "2025-11-15",
+  "monthDay": "11/15",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Kn 18, 14-16; 19, 6-9",
+    "psalm": "Tv 104, 2-3. 36-37. 42-43",
+    "psalmRefrain": "Hãy nhớ lại những điều kỳ diệu Chúa đã làm (c. 5a).",
+    "psalmText": "Đáp: Hãy nhớ lại những điều kỳ diệu Chúa đã làm (c. 5a).\n1. Hãy xướng ca, đàn hát mừng Người; hãy tường thuật mọi điều kỳ diệu của Chúa. Hãy tự hào vì danh thánh của Người; tâm hồn những ai tìm Chúa, hãy mừng vui.\n2. Chúa sát phạt mọi con đầu lòng trong lãnh thổ, của đầu mùa do sức lực cường tráng chúng sinh ra. Người dẫn họ ra đi cùng với bạc với vàng, và trong các bộ lạc của họ, không một ai đau yếu.\n3. Vì Người đã nhớ lời thánh thiện của Người, lời Người đã ban bố cùng Abraham là tôi tớ Người. Người đã đưa dân tộc Người ra đi trong niềm vui vẻ, đưa những kẻ Người kén chọn ra đi trong tiếng hân hoan.",
+    "gospelAcclamation": "2 Tx 2:14",
+    "gospelAcclamationText": "Alleluia, alleluia! - Thiên Chúa đã dùng Tin Mừng mà kêu gọi chúng ta, để chúng ta được hưởng vinh quang của Chúa chúng ta là Đức Giêsu Kitô. - Alleluia.",
+    "gospel": "Lc 18, 1-8"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-321",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-321",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/11-15.json"
+}

@@ -1,0 +1,17 @@
+{
+  "date": "2025-02-28",
+  "monthDay": "2/28",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Hc 6, 5-17",
+    "psalm": "Tv 118, 12. 16. 18. 27. 34. 35.",
+    "psalmRefrain": "Lạy Chúa, xin hướng dẫn con vào đường lối chỉ thị Ngài",
+    "psalmText": "Đáp: Lạy Chúa, xin hướng dẫn con vào đường lối chỉ thị Ngài\n1. Thân lạy Chúa, Ngài muôn phúc đức, xin dạy con các thánh chỉ của Ngài.\n2. Con lấy thánh chỉ Ngài làm hoan lạc, và lời Ngài dạy, con chẳng dám quên.\n3. Xin mở rộng tầm con mắt của con, để quan chiêm những điều kỳ diệu trong luật Chúa.\n4. Xin cho con am hiểu đường lối huấn lệnh của Chúa, để con suy gẫm các điều kỳ diệu của Ngài.\n5. Xin dạy con, để con vâng theo luật pháp Ngài, và để con hết lòng tuân giữ luật đó.\n6. Xin hướng dẫn con vào đường lối chỉ thị Ngài, vì chính trong đường lối này con sung sướng.",
+    "gospelAcclamationText": "Alleluia, alleluia! – Con hy vọng rất nhiều vào Chúa, linh hồn con trông cậy ở lời Chúa. – Alleluia.",
+    "gospel": "Mc 10, 1-12"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-31",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-31",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/02-28.json"
+}

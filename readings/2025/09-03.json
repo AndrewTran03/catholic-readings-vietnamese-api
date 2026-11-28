@@ -1,0 +1,18 @@
+{
+  "date": "2025-09-03",
+  "monthDay": "9/3",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Cl 1, 9-14",
+    "psalm": "Tv 97, 2-3ab. 3cd-4. 5-6",
+    "psalmRefrain": "Chúa đã công bố ơn cứu độ của Người (c. 2a).",
+    "psalmText": "Đáp: Chúa đã công bố ơn cứu độ của Người (c. 2a).\n1. Chúa đã công bố ơn cứu độ của Người, trước mặt chư dân Người tỏ rõ đức công minh. Người nhớ lại lòng nhân hậu và trung thành để sủng ái nhà Israel.\n2. Khắp nơi bờ cõi địa cầu đã nhìn thấy ơn cứu độ của Thiên Chúa chúng ta. Toàn thể địa cầu hãy reo mừng Chúa, hãy hoan hỉ, mừng vui và đàn ca.\n3. Hãy ca mừng Chúa với cây đàn cầm, với cây đàn cầm với điệu nhạc du dương, cùng với tiếng kèn râm ran, tiếng tù và rúc, hãy hoan hô trước thiên nhan Chúa là Vua.",
+    "gospelAcclamation": "Mt 4:19",
+    "gospelAcclamationText": "Alleluia, alleluia! - Chúa nói: Các anh hãy theo tôi, tôi sẽ làm cho các anh thành những kẻ lưới người như lưới cá. - Alleluia.",
+    "gospel": "Lc 5, 1-11"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-249",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-249",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/09-03.json"
+}

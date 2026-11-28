@@ -1,0 +1,18 @@
+{
+  "date": "2025-08-03",
+  "monthDay": "8/3",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Ds 11, 4b-15",
+    "psalm": "Tv 80, 12-13. 14-15. 16-17",
+    "psalmRefrain": "Hãy reo mừng Thiên Chúa là Đấng phù trợ chúng ta (c. 2a).",
+    "psalmText": "Đáp: Hãy reo mừng Thiên Chúa là Đấng phù trợ chúng ta (c. 2a).\n1. Dân tộc của Ta chẳng có nghe Ta; Israel đã không vâng lời Ta răn bảo. Bởi thế nên Ta để mặc cho chúng cứng lòng, để chúng sinh hoạt tuỳ theo sở thích.\n2. Phải chi dân tộc của Ta biết nghe lời Ta, Israel biết theo đường lối của Ta mà ăn ở, thì lập tức Ta sẽ triệt hạ kẻ thù của chúng, và để đập tan quân địch của chúng, Ta sẽ trở tay.\n3. Quân thù của chúng sẽ phải xưng tụng chúng, và vận mạng của chúng sẽ bền vững muôn đời. Ta sẽ lấy tinh hoa lúa mì nuôi dưỡng chúng, và cho chúng ăn no mật từ hốc đá chảy ra.",
+    "gospelAcclamation": "Mt 4, 4b",
+    "gospelAcclamationText": "Alleluia, alleluia! - Người ta sống không nguyên bởi bánh, nhưng bởi mọi lời do miệng Thiên Chúa phán ra. - Alleluia.",
+    "gospel": "Mt 14, 13-21"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-218",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-218",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/08-03.json"
+}

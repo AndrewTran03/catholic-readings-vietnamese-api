@@ -1,0 +1,18 @@
+{
+  "date": "2025-11-26",
+  "monthDay": "11/26",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Đn 5, 1-6, 13-14, 16-17, 23-28",
+    "psalm": "Đn 3, 62. 63. 64. 65. 66. 67",
+    "psalmRefrain": "Hãy ngợi khen và tán tạ Chúa tới muôn đời (c. 57b).",
+    "psalmText": "Đáp: Hãy ngợi khen và tán tạ Chúa tới muôn đời (c. 57b).\n1. Chúc tụng Chúa đi, mặt trời cùng với mặt trăng.\n2. Chúc tụng Chúa đi, trên trời cao, muôn tinh tú.\n3. Chúc tụng Chúa đi, mưa móc với sương sa.\n4. Chúc tụng Chúa đi, muôn ngàn ngọn gió.\n5. Chúc tụng Chúa đi, lửa đỏ với than hồng.\n6. Chúc tụng Chúa đi, rét mướt và lạnh lẽo.",
+    "gospelAcclamation": "Kh 2:10c",
+    "gospelAcclamationText": "Alleluia, alleluia! - Chúa phán: Hãy trung thành cho đến chết, và Ta sẽ ban cho ngươi triều thiên sự sống. - Alleluia.",
+    "gospel": "Lc 21, 12-19"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-332",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-332",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/11-26.json"
+}

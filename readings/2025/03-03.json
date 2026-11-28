@@ -1,0 +1,17 @@
+{
+  "date": "2025-03-03",
+  "monthDay": "3/3",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Hc 35, 1-15 (Gr 1-12)",
+    "psalm": "Tv 49, 5-6. 7-8. 14 và 23",
+    "psalmRefrain": "Ai đi đường ngay thẳng, Ta chỉ cho thấy ơn Thiên Chúa cứu độ",
+    "psalmText": "Đáp: Ai đi đường ngay thẳng, Ta chỉ cho thấy ơn Thiên Chúa cứu độ\n1. “Hãy tập họp cho Ta các tín đồ đã ký lời giao ước của Ta cùng hy sinh lễ”. Và trời cao sẽ loan truyền sự công chính của Người, vì chính Thiên Chúa, Người là thẩm phán.\n2. Hỡi dân tộc của Ta, hãy nghe Ta nói, hỡi Israel, Ta sẽ chứng tỏ lời phản đối ngươi: Ta là Thiên Chúa, Đức Thiên Chúa của ngươi. Ta không khiển trách ngươi về chuyện dâng lễ vật, vì lễ toàn thiêu của ngươi đặt ở trước mặt Ta luôn.\n3. Hãy hiến dâng Thiên Chúa lời khen ngợi, và làm trọn điều khấn hứa cùng Đấng Tối Cao. Ai hiến dâng lời khen ngợi, người đó trọng kính Ta, ai đi đường ngay thẳng, Ta chỉ cho thấy ơn Thiên Chúa cứu độ.",
+    "gospelAcclamationText": "Alleluia, alleluia! – Xin Chúa cho con hiểu đường lối những huấn lệnh của Chúa, và con suy gẫm các điều lạ lùng của Chúa. – Alleluia.",
+    "gospel": "Mc 10, 28-31"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-65",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-65",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/03-03.json"
+}

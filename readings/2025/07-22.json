@@ -1,0 +1,18 @@
+{
+  "date": "2025-07-22",
+  "monthDay": "7/22",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Xh 16, 1-5. 9-15",
+    "psalm": "Tv 77, 18-19. 23-24. 25-26. 27-28",
+    "psalmRefrain": "Chúa đã ban cho họ được bánh bởi trời (c. 24b).",
+    "psalmText": "Đáp: Chúa đã ban cho họ được bánh bởi trời (c. 24b).\n1. Họ đã thử thách Thiên Chúa trong lòng, bằng cách đòi lương thực theo sở thích. Họ buông lời nói nghịch cùng Thiên Chúa, rằng:\"Thiên Chúa dọn được bàn ăn trong hoang địa này chăng?\"\n2. Nhưng Người đã ra lệnh cho ngàn mây trên cõi cao xanh, và Người đã mở rộng các cửa trời, Người đã làm mưa Manna xuống để họ ăn, và Người ban cho họ được bánh bởi trời.\n3. Con người được ăn bánh của những bậc hùng anh; Người đã ban cho họ lương thực ăn tới no nê. Người đã khiến gió đông từ trời nổi dậy, và trổ quyền năng dẫn luồng gió Nam thổi tới.\n4. Người làm cho thịt mưa xuống trên họ như thể bụi tro, và những loài cầm điểu rơi xuống tựa hồ cát biển. Chúng đã rơi rớt vào trong dinh trại, chung quanh mọi nơi cư xá của họ.",
+    "gospelAcclamation": "Ga 14, 23",
+    "gospelAcclamationText": "Alleluia, alleluia! - Nếu ai yêu mến Thầy, thì sẽ giữ lời Thầy, và Cha Thầy sẽ yêu mến người ấy, và Chúng Ta sẽ đến và ở trong người ấy. - Alleluia.\n(Alleluia theo phiên bản tiếng Anh)\nAlleluia. Alleluia. - Hạt giống là lời THIÊN CHÚA, người gieo giống là Đức Ki-tô. Ai tuân giữ lời Người, sẽ muôn đời tồn tại. Alleluia.",
+    "gospel": "Mt 13, 1-9"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-206",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-206",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/07-22.json"
+}

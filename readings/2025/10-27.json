@@ -1,0 +1,18 @@
+{
+  "date": "2025-10-27",
+  "monthDay": "10/27",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Rm 8, 12-17",
+    "psalm": "Tv 67, 2 và 4. 6-7ab. 20-21",
+    "psalmRefrain": "Thiên Chúa chúng tôi là Thiên Chúa cứu độ (c. 21a).",
+    "psalmText": "Đáp: Thiên Chúa chúng tôi là Thiên Chúa cứu độ (c. 21a).\n1. Thiên Chúa đứng lên, quân thù của Người tan rã, và những kẻ ghét Người chạy trốn khỏi long nhan. Nhưng người hiền đức mừng rỡ hỉ hoan, trước nhan Thiên Chúa, họ mừng vui sung sướng.\n2. Là Cha kẻ mồ côi, là Đấng bênh vực người quả phụ, Thiên Chúa ngự trong thánh điện của Người. Thiên Chúa tạo nhà cửa cho những người bị bỏ rơi, dẫn đưa những người tù tội ra nơi thịnh đạt.\n3. Chúc tụng Chúa ngày nọ qua ngày kia! Thiên Chúa là Đấng cứu độ, Người vác đỡ gánh nặng chúng tôi. Thiên Chúa chúng tôi là Thiên Chúa cứu độ, Chúa là Thiên Chúa ban ơn giải thoát khỏi tay tử thần.",
+    "gospelAcclamation": "Ga 17:17b, 17a",
+    "gospelAcclamationText": "Alleluia, alleluia! - Lạy Chúa, Lời Chúa là sự thật; xin Chúa lấy sự thật mà thánh hiến chúng con. - Alleluia.",
+    "gospel": "Lc 13, 10-17"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-302",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-302",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/10-27.json"
+}

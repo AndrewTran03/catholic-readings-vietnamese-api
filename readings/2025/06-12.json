@@ -1,0 +1,18 @@
+{
+  "date": "2025-06-12",
+  "monthDay": "6/12",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "2 Cr 4, 7-15",
+    "psalm": "Tv 115, 10-11. 15-16. 17-18",
+    "psalmRefrain": "Lạy Chúa, con sẽ hiến dâng lời ca ngợi làm sinh lễ",
+    "psalmText": "Đáp: Lạy Chúa, con sẽ hiến dâng lời ca ngợi làm sinh lễ\n1. Tôi đã tin cậy ngay cả trong lúc tôi nói: “Tấm thân tôi trăm phần khổ cực!” Trong lúc kinh hoàng tôi đã thốt ra: “Hết mọi người đều giả dối”.\n2. Trước mặt Chúa thật là quý hoá cái chết của những bậc thánh nhân Ngài. Ôi lạy Chúa, con là tôi tớ Chúa, tôi tớ Ngài, con trai của nữ tì Ngài, Ngài đã bẻ gãy xiềng xích cho con.\n3. Con sẽ hiến dâng lời ca ngợi làm sinh lễ, và con sẽ kêu cầu danh Chúa. Tôi sẽ giữ trọn lời khấn xin cùng Chúa, trước mặt toàn thể dân Ngài.",
+    "gospelAcclamation": "Ga 1, 14 và 22b",
+    "gospelAcclamationText": "Alleluia, alleluia! – Giữa thế gian, anh em phải chiếu sáng như những vì sao trên vòm trời, là làm sáng tỏ lời ban sự sống. – Alleluia.",
+    "gospel": "Mt 5, 27-32"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-168",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-168",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/06-12.json"
+}

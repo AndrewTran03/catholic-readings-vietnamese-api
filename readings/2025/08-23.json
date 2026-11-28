@@ -1,0 +1,19 @@
+{
+  "date": "2025-08-23",
+  "monthDay": "8/23",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Is 66, 18-21",
+    "psalm": "Tv 116, 1. 2",
+    "psalmRefrain": "Hãy đi rao giảng Tin Mừng khắp thế gian (Mc 16, 15).",
+    "psalmText": "Đáp: Hãy đi rao giảng Tin Mừng khắp thế gian (Mc 16, 15).\n1. Toàn thể chư dân, hãy khen ngợi Chúa! Hết thảy các nước, hãy chúc tụng Người.\n2. Vì tình thương Chúa dành cho chúng tôi thực là mãnh liệt, và lòng trung thành của Chúa tồn tại muôn đời.",
+    "secondReading": "Hr 12, 5-7, 11-13",
+    "gospelAcclamation": "Ga 14, 6",
+    "gospelAcclamationText": "Alleluia, alleluia! - Chúa nói: “Chính Thầy là con đường, là sự thật và là sự sống. Không ai có thể đến với CHÚA Cha mà không qua Thầy.” - Alleluia.",
+    "gospel": "Lc 13, 22-30"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-238",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-238",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/08-23.json"
+}

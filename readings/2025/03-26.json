@@ -1,0 +1,18 @@
+{
+  "date": "2025-03-26",
+  "monthDay": "3/26",
+  "season": "Lent",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Gr 7, 23-28",
+    "psalm": "Tv 94, 1-2. 6-7. 8-9",
+    "psalmRefrain": "Ước chi hôm nay các bạn nghe tiếng Người: Các bạn đừng cứng lòng (c. 8).",
+    "psalmText": "Đáp: Ước chi hôm nay các bạn nghe tiếng Người: Các bạn đừng cứng lòng (c. 8).\n1. Hãy tới, chúng ta hãy reo mừng Chúa, hãy hoan hô Đá Tảng cứu độ của ta! Hãy ra trước thiên nhan với lời ca ngợi; chúng ta hãy xướng ca để hoan hô Người.\n2. Hãy tiến lên, cúc cung bái và sụp lạy; hãy quỳ gối trước nhan Chúa, Đấng tạo thành ta. Vì chính Người là Thiên Chúa của ta, và ta là dân Người chăn dẫn, là đoàn chiên thuộc ở tay Người.\n3. Ước chi hôm nay các bạn nghe tiếng Người:\"Đừng cứng lòng như ở Mêriba, như hôm ở Massa trong khu rừng vắng, nơi mà cha ông các ngươi đã thử thách Ta, họ đã thử Ta mặc dầu đã thấy công cuộc của Ta\".",
+    "gospelAcclamation": "2 Cr 6, 2",
+    "gospelAcclamationText": "Đây là lúc thuận tiện, đây là ngày cứu độ.",
+    "gospel": "Lc 11, 14-23"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-88",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-88",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/03-26.json"
+}

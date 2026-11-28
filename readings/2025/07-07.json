@@ -1,0 +1,18 @@
+{
+  "date": "2025-07-07",
+  "monthDay": "7/7",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "St 32, 22-32",
+    "psalm": "Tv 16, 1. 2-3. 6-7. 8b và15",
+    "psalmRefrain": "Phần con, nhờ công chính, sẽ được thấy thiên nhan (c. 15a).",
+    "psalmText": "Đáp: Phần con, nhờ công chính, sẽ được thấy thiên nhan (c. 15a).\n1. Lạy Chúa, xin nghe điều chính nghĩa của con; xin để ý đến lời con kêu cứu, lắng tai nghe con thốt ra từ cặp môi chân thành!\n2. Từ cái nhìn của Chúa hãy diễn ra sự phán quyết về con: vì mắt Ngài thấy rõ điều chân chính. Nếu Ngài lục soát lòng con, nếu ban đêm Ngài thăm viếng, nếu Ngài thử con trong lửa, Ngài sẽ không gặp điều gian ác ở nơi con.\n3. Con kêu van Ngài, bởi Ngài nhậm lời con; lạy Chúa, xin lắng tai về bên con, xin nghe rõ tiếng con. Xin tỏ ra đức từ bi lạ lùng của Chúa, là Đấng giải thoát khỏi bọn đối phương những ai tìm nương tựa tay hữu của Ngài.\n4) Xin che chở con trong bóng cánh tay Ngài. Phần con, nhờ công chính, sẽ được thấy thiên nhan; khi thức giấc, con no thoả nhìn chân dung Chúa.",
+    "gospelAcclamation": "Ga 10,14",
+    "gospelAcclamationText": "Alleluia, alleluia! - Chúa nói: Tôi chính là Mục Tử nhân lành. Tôi biết chiên của tôi, và chiên của tôi biết tôi. - Alleluia.",
+    "gospel": "Mt 9, 32-38"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-191",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-191",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/07-07.json"
+}

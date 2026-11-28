@@ -1,0 +1,19 @@
+{
+  "date": "2025-03-01",
+  "monthDay": "3/1",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Hc 27, 5-8",
+    "psalm": "Tv 91, 2-3. 13-14. 15-16",
+    "psalmRefrain": "Lạy Chúa, thiện hảo thay việc khen ngợi Chúa! (x. c. 2a).",
+    "psalmText": "Đáp: Lạy Chúa, thiện hảo thay việc khen ngợi Chúa! (x. c. 2a).\n1. Thiện hảo thay việc khen ngợi Chúa, và đàn ca danh Ngài, ôi Đấng Tối Cao, hầu loan truyền tình thương Ngài vào buổi sớm, và lòng trung tín Ngài vào lúc ban đêm.\n2. Người hiền đức như cây chà là nở hoa tươi tốt, vươn mình lên như cây hương bá đất Liban. Họ được vun trồng trong nhà Chúa, trong hành lang nhà Thiên Chúa chúng tôi họ nở bông.\n3. Ngay trong tuổi già họ còn sinh trái, họ đầy nhựa sống và họ sống xanh tươi, để họ loan truyền Chúa nhường bao công chính, Chúa là Đá Tảng của tôi, nơi Chúa chẳng có gian tà!",
+    "secondReading": "1 Cr 15, 54-58",
+    "gospelAcclamation": "Lc 19, 38",
+    "gospelAcclamationText": "Alleluia, alleluia! – Chúc tụng Đức Vua, Đấng nhân danh Chúa mà đến! Bình an trên trời và vinh quang trên các tầng trời. – Alleluia.",
+    "gospel": "Lc 6, 39-45"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-63",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-63",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/03-01.json"
+}

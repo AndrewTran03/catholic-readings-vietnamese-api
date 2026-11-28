@@ -1,0 +1,19 @@
+{
+  "date": "2025-07-26",
+  "monthDay": "7/26",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "St 18, 20-32",
+    "psalm": "Tv 137, 1-2a. 2bc-3. 6-7ab. 7c-8",
+    "psalmRefrain": "Lạy Chúa, khi con kêu cầu, Chúa đã nhậm lời con (c. 3a).",
+    "psalmText": "Đáp: Lạy Chúa, khi con kêu cầu, Chúa đã nhậm lời con (c. 3a).\n1. Lạy Chúa, con sẽ ca tụng Chúa hết lòng, vì Chúa đã nghe lời miệng con xin: trước mặt các Thiên Thần, con đàn ca mừng Chúa; con sấp mình thờ lạy bên thánh điện Ngài.\n2. Và con sẽ ca tụng uy danh Chúa, vì lòng nhân hậu và trung thành của Chúa. Khi con kêu cầu, Chúa đã nhậm lời con; Chúa đã ban cho tâm hồn con nhiều sức mạnh.\n3. Quả thật Chúa cao cả và thương nhìn kẻ khiêm cung; còn người kiêu ngạo thì Ngài ngó tự đàng xa. Nếu con đi giữa cảnh gian truân, Chúa giữ gìn con sống; Chúa ra tay phản đối quân thù giận dữ.\n4. Tay hữu Chúa khiến con được sống an lành. Chúa sẽ hoàn tất cho con những điều đã khởi sự. Lạy Chúa, lòng nhân hậu Chúa tồn tại muôn đời; xin đừng bỏ rơi công cuộc tay Ngài.",
+    "secondReading": "Cl 2, 12-14",
+    "gospelAcclamation": "Lc 19, 38",
+    "gospelAcclamationText": "Alleluia, alleluia! - Chúc tụng Đức Vua, Đấng nhân danh Chúa mà đến, bình an trên trời, và vinh quang trên các tầng trời. - Alleluia.\n(Alleluia theo phiên bản tiếng Anh)\nAlleluia. Alleluia. - Anh em đã nhận được Thần Khí làm cho nên nghĩa tử, nhờ đó chúng ta được kêu lên rằng: “Áp-ba! Cha ơi!”. Alleluia.",
+    "gospel": "Lc 11, 1-13"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-210",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-210",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/07-26.json"
+}

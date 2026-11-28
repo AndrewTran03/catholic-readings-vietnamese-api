@@ -1,0 +1,18 @@
+{
+  "date": "2025-06-20",
+  "monthDay": "6/20",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "2 Cr 12, 1-10",
+    "psalm": "Tv 33, 8-9. 10-11. 12-13",
+    "psalmRefrain": "Các bạn hãy nếm thử và hãy nhìn coi, cho biết Chúa thiện hảo nhường bao (c. 9a).",
+    "psalmText": "Đáp: Các bạn hãy nếm thử và hãy nhìn coi, cho biết Chúa thiện hảo nhường bao (c. 9a).\n1. Thiên Thần Chúa hạ trại đồn binh, chung quanh những người sợ Chúa và bênh chữa họ. Các bạn hãy nếm thử và hãy nhìn coi, cho biết Chúa thiện hảo nhường bao, phúc đức ai tìm nương tựa ở nơi Người.\n2. Các thánh nhân của Chúa, hãy tôn sợ Chúa, vì người tôn sợ Chúa chẳng thiếu thốn chi. Bọn sang giàu đã sa cơ nghèo đói, nhưng người tìm Chúa chẳng thiếu chi thiện hảo.\n3. Các đệ tử ơi, hãy lại đây, hãy nghe ta, ta sẽ dạy cho các con biết tôn sợ Chúa. Ai là người yêu quý cuộc đời, mong sống lâu để hưởng nhiều phúc lộc.",
+    "gospelAcclamation": "2 Cr 8:9",
+    "gospelAcclamationText": "Alleluia, alleluia! –Đức Giê-su Ki-tô vốn giàu sang phú quý, nhưng đã trở nên khó nghèo, để lấy cái nghèo của mình mà làm cho anh em trở nên giàu có. – Alleluia.",
+    "gospel": "Mt 6, 24-34"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-174",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-174",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/06-20.json"
+}

@@ -1,0 +1,18 @@
+{
+  "date": "2025-07-15",
+  "monthDay": "7/15",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Xh 3, 1-6. 9-12",
+    "psalm": "Tv 102, 1-2. 3-4. 6-7",
+    "psalmRefrain": "Chúa là Đấng từ bi và hay thương xót (c. 8a).",
+    "psalmText": "Đáp: Chúa là Đấng từ bi và hay thương xót (c. 8a).\n1. Linh hồn tôi ơi, hãy chúc tụng Chúa, toàn thể con người tôi, hãy chúc tụng thánh danh Người. Linh hồn tôi ơi, hãy chúc tụng Chúa, và chớ khá quên mọi ân huệ của Người.\n2. Người đã tha thứ cho mọi điều sai lỗi, và chữa ngươi khỏi mọi tật nguyền. Người chuộc mạng ngươi khỏi chỗ vong thân, Người đội đầu ngươi bằng mão từ bi, ân sủng.\n3. Chúa thi hành những việc công minh, và trả lại quyền lợi cho những người bị ức. Người tỏ cho Môsê được hay đường lối, tỏ công cuộc Người cho con cái Israel.",
+    "gospelAcclamation": "Tv 94, 8ab",
+    "gospelAcclamationText": "Alleluia, alleluia! - Ước chi hôm nay các bạn nghe tiếng Chúa và đừng cứng lòng. - Alleluia.\n(Alleluia theo phiên bản tiếng Anh)\nAlleluia, alleluia! - Lạy Cha là Chúa Tể trời đất, con xin ngợi khen Cha, vì Cha đã mặc khải mầu nhiệm Nước Trời cho những người bé mọn. - Alleluia.",
+    "gospel": "Mt 11, 25-27"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-199",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-199",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/07-15.json"
+}

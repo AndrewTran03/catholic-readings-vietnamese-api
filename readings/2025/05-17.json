@@ -1,0 +1,19 @@
+{
+  "date": "2025-05-17",
+  "monthDay": "5/17",
+  "season": "Easter",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Cv 14, 20b-26",
+    "psalm": "Tv 144, 8-9. 10-11. 12-13ab",
+    "psalmRefrain": "Lạy Chúa con, lạy Thiên Chúa, con sẽ chúc tụng danh Chúa đến muôn đời (c. 1).",
+    "psalmText": "Đáp: Lạy Chúa con, lạy Thiên Chúa, con sẽ chúc tụng danh Chúa đến muôn đời (c. 1).\n1. Chúa nhân ái và từ bi, chậm bất bình và giàu ân sủng. Chúa hảo tâm với hết mọi loài, và từ bi với mọi công cuộc của Chúa.\n2. Lạy Chúa, mọi công cuộc của Chúa hãy ca ngợi Chúa, và các thánh nhân của Ngài hãy chúc tụng Ngài. Thiên hạ hãy nói lên vinh quang nước Chúa, và hãy đề cao quyền năng của Ngài.\n3. Để con cái loài người nhận biết quyền năng và vinh quang cao cả nước Chúa. Nước Ngài là nước vĩnh cửu muôn đời, chủ quyền Ngài tồn tại qua muôn thế hệ.",
+    "secondReading": "Kh 21, 1-5a",
+    "gospelAcclamation": "Ga 13, 34",
+    "gospelAcclamationText": "Alleluia, alleluia! – Chúa phán: “Thầy ban cho các con điều răn mới, là các con hãy yêu thương nhau, như Thầy đã yêu thương các con”. – Alleluia.",
+    "gospel": "Ga 13, 31-33a. 34-35"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-140",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-140",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/05-17.json"
+}
