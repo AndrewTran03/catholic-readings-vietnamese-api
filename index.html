@@ -17,7 +17,6 @@
           return response.text();
         })
         .then((data) => {
-          //   document.getElementById("frontpage-placeholder").innerHTML = data;
           const doc = new DOMParser().parseFromString(data, "text/html");
           document.getElementById("frontpage-placeholder").innerHTML =
             doc.body.innerHTML;
