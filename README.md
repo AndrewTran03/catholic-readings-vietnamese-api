@@ -38,9 +38,60 @@ Base URL: `https://andrewtran03.github.io/catholic-readings-vietnamese-api/`
 }
 ```
 
+### Example Response: Holy Saturday / Easter Vigil (`/readings/2026/04-04.json`)
+
+```json
+{
+  "date": "2026-04-04",
+  "monthDay": "4/4",
+  "season": "Holy Week",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "St 1, 1 – 2, 2 {hoặc 1, 1. 26-31a}",
+    "psalm": "Tv 32, 4-5. 6-7. 12-13. 20 và 22",
+    "psalmRefrain": "Địa cầu đầy ân sủng Chúa",
+    "psalmText": "Đáp: Địa cầu đầy ân sủng Chúa\n1. ...",
+    "secondReading": "St 22, 1-18 (Bài dài)",
+    "additionalReadings": {
+      "secondPsalm": "Tv 15, 5 và 8. 9-10. 11",
+      "secondPsalmRefrain": "Lạy Chúa, xin bảo toàn con, vì con tìm nương tựa Chúa",
+      "secondPsalmText": "Đáp: Lạy Chúa, xin bảo toàn con, vì con tìm nương tựa Chúa\n1. ...",
+      "thirdReading": "Xh 14, 15 – 15, 1",
+      "thirdPsalm": "Xh 15, 1-2. 3-4. 5-6. 17-18",
+      "thirdPsalmRefrain": "Tôi sẽ ca tụng Chúa, vì Người uy linh cao cả",
+      "thirdPsalmText": "Đáp: Tôi sẽ ca tụng Chúa, vì Người uy linh cao cả\n1. ...",
+      "fourthReading": "Is 54, 5-14",
+      "fourthPsalm": "Tv 29, 2 và 4. 5-6. 11 và 12a và 13b",
+      "fourthPsalmRefrain": "Lạy Chúa, con ca tụng Chúa vì đã giải thoát con",
+      "fourthPsalmText": "Đáp: Lạy Chúa, con ca tụng Chúa vì đã giải thoát con\n1. ...",
+      "fifthReading": "Is 55, 1-11",
+      "fifthPsalm": "Is 12, 2-3. 4bcd. 5-6",
+      "fifthPsalmRefrain": "Các ngươi sẽ hân hoan múc nước nơi suối Đấng Cứu Độ",
+      "fifthPsalmText": "Đáp: Các ngươi sẽ hân hoan múc nước nơi suối Đấng Cứu Độ\n1. ...",
+      "sixthReading": "Br 3, 9-15. 32 – 4, 4",
+      "sixthPsalm": "Tv 18, 8. 9. 10. 11",
+      "sixthPsalmRefrain": "Lạy Chúa, Chúa có lời ban sự sống đời đời",
+      "sixthPsalmText": "Đáp: Lạy Chúa, Chúa có lời ban sự sống đời đời\n1. ...",
+      "seventhReading": "Ed 36, 16-17a. 18-28",
+      "seventhPsalm": "Tv 41, 3. 5bcd; Tv 42, 3. 4",
+      "seventhPsalmRefrain": "Như nai rừng khát mong nguồn nước, hồn con khát Chúa, Chúa Trời ôi!",
+      "seventhPsalmText": "Đáp: Như nai rừng khát mong nguồn nước, hồn con khát Chúa, Chúa Trời ôi!\n1. ...",
+      "epistle": "Rm 6, 3-11"
+    },
+    "gospelAcclamation": "Tv 117, 1-2. 16ab-17. 22-23",
+    "gospelAcclamationText": "Đáp: Alleluia, alleluia, alleluia.\n1. ...",
+    "gospel": "Mt 28, 1-10"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-461",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-461",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/04-04.json"
+}
+```
+
 ### Special Liturgical Days & Source Formatting
+- **Liturgical Season (`season`):** `"Advent" | "Christmas" | "Lent" | "Holy Week" | "Easter" | "Ordinary Time"`.
 - **Holy Week** (Palm Sunday through Holy Saturday): labeled `"season": "Holy Week"`.
-- **Holy Saturday / Easter Vigil** (e.g., `/readings/2026/04-04.json`): `readings` extends with `secondPsalm*` through `seventhReading`/`seventhPsalm*` plus `epistle`.
+- **Holy Saturday / Easter Vigil** (e.g., `/readings/2026/04-04.json`): `readings.additionalReadings` nests `secondPsalm*`, `thirdReading`/`thirdPsalm*` through `seventhReading`/`seventhPsalm*`, and `epistle`.
 - **Christmas Eve (`12-24`) & Christmas Day (`12-25`)**: top-level `readings` matches USCCB (Morning Mass on `12-24`; Mass during the Day on `12-25`), and secondary Masses (`Lễ Vọng`, `Lễ Ban Đêm`, `Lễ Rạng Đông`) are included in `additionalMasses[]`.
 - **Cross-source formatting:** Check the `"source"` field (`"ktcgkpv"` vs. `"thanhlinh"`). `ktcgkpv` records use compact commas (`Ds 6,22-27`), append `(Đ. c.2a)` to `psalm`, and use `Ha-lê-lui-a` / KTCGKPV psalm wording; `thanhlinh` records use spaced commas (`Ds 6, 22-27`), omit `(Đ. ...)`, and use `Alleluia` / `thanhlinh.net` psalm wording. Both resolve cleanly via `mappings/bible_books.json`.
 

@@ -67,6 +67,11 @@ CITATION_FIELDS: Tuple[str, ...] = (
     "gospelAcclamation",
     "gospel",
 )
+PRIMARY_READING_KEYS: Tuple[str, ...] = READING_SLOTS[1] + ("secondReading",)
+ADDITIONAL_READING_KEYS: Tuple[str, ...] = (
+    READING_SLOTS[2][1:] + tuple(k for slot in range(3, 8) for k in READING_SLOTS[slot]) + ("epistle",)
+)
+CLOSING_READING_KEYS: Tuple[str, ...] = ("gospelAcclamation", "gospelAcclamationText", "gospel")
 ROMAN_TO_INT: Dict[str, int] = {
     "I": 1,
     "1": 1,
@@ -614,7 +619,22 @@ def _extract_lines(body: Tag) -> List[str]:
     return lines
 
 
-def _parse_single_mass_lines(lines: Sequence[str]) -> Dict[str, str]:
+def _order_readings(fields: Dict[str, Any]) -> Dict[str, Any]:
+    """Order a readings dictionary canonically, nesting slots 3..7 and epistle under `additionalReadings`."""
+    nested = fields.get("additionalReadings") if isinstance(fields.get("additionalReadings"), dict) else {}
+    additional = {
+        k: nested[k] if k in nested else fields[k] for k in ADDITIONAL_READING_KEYS if k in nested or k in fields
+    }
+    ordered: Dict[str, Any] = {k: fields[k] for k in PRIMARY_READING_KEYS if k in fields}
+    if additional:
+        ordered["additionalReadings"] = additional
+    for k in CLOSING_READING_KEYS:
+        if k in fields:
+            ordered[k] = fields[k]
+    return ordered
+
+
+def _parse_single_mass_lines(lines: Sequence[str]) -> Dict[str, Any]:
     """Parse one Mass section's lines into an ordered Vietnamese readings dictionary."""
     fields: Dict[str, str] = {}
     psalm_lines: Dict[int, List[str]] = {}
@@ -735,13 +755,7 @@ def _parse_single_mass_lines(lines: Sequence[str]) -> Dict[str, str]:
     if accl_lines:
         fields["gospelAcclamationText"] = "\n".join(accl_lines).strip()
 
-    ordered_keys = [k for slot in range(1, 8) for k in READING_SLOTS[slot]] + [
-        "epistle",
-        "gospelAcclamation",
-        "gospelAcclamationText",
-        "gospel",
-    ]
-    return {k: fields[k] for k in ordered_keys if k in fields}
+    return _order_readings(fields)
 
 
 def _split_named_masses(lines: Sequence[str]) -> List[Tuple[str, List[str]]]:
@@ -812,7 +826,9 @@ def parse_thanhlinh_html(html: str, slug: int) -> Tuple[Optional[date], Optional
             continue
         ov_field = str(entry["field"])
         expected_raw = entry.get("expectedRaw")
-        current_val = readings.get(ov_field)
+        is_additional = ov_field in ADDITIONAL_READING_KEYS
+        target = readings.setdefault("additionalReadings", {}) if is_additional else readings
+        current_val = target.get(ov_field)
         if expected_raw is None and current_val is not None:
             print(f"  [WARN] Stale override loi-chua-{slug}.{ov_field}: upstream now has {current_val!r}")
         elif expected_raw is not None and current_val != normalize_citation(str(expected_raw)):
@@ -821,16 +837,10 @@ def parse_thanhlinh_html(html: str, slug: int) -> Tuple[Optional[date], Optional
                     f"  [WARN] Stale override loi-chua-{slug}.{ov_field}: "
                     f"expected {expected_raw!r}, upstream now has {current_val!r}"
                 )
-        readings[ov_field] = normalize_citation(str(entry["override"])) or str(entry["override"])
+        target[ov_field] = normalize_citation(str(entry["override"])) or str(entry["override"])
 
     # Preserve canonical key ordering after overrides
-    ordered_keys = [k for slot in range(1, 8) for k in READING_SLOTS[slot]] + [
-        "epistle",
-        "gospelAcclamation",
-        "gospelAcclamationText",
-        "gospel",
-    ]
-    readings = {k: readings[k] for k in ordered_keys if k in readings}
+    readings = _order_readings(readings)
 
     combined_sub = " ".join(h.lower() for h in subheadings)
     if is_holy_week(parsed_date):

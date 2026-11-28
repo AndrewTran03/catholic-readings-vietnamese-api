@@ -113,14 +113,17 @@ def test_fixture_easter_vigil_all_seven_readings_and_holy_week():
     r = rec["readings"]
     assert r["firstReading"] == "St 1, 1 – 2, 2 {hoặc 1, 1. 26-31a}"
     assert r["secondReading"] == "St 22, 1-18 (Bài dài)"
-    assert r["secondPsalm"] == "Tv 15, 5 và 8. 9-10. 11"
-    assert r["thirdReading"] == "Xh 14, 15 – 15, 1"
-    assert r["fourthReading"] == "Is 54, 5-14"
-    assert r["fifthReading"] == "Is 55, 1-11"
-    assert r["sixthReading"] == "Br 3, 9-15. 32 – 4, 4"
-    assert r["seventhReading"] == "Ed 36, 16-17a. 18-28"
-    assert "quả tim trong sạch" not in r["seventhPsalmText"]
-    assert r["epistle"] == "Rm 6, 3-11"
+    add = r["additionalReadings"]
+    assert add["secondPsalm"] == "Tv 15, 5 và 8. 9-10. 11"
+    assert add["thirdReading"] == "Xh 14, 15 – 15, 1"
+    assert add["fourthReading"] == "Is 54, 5-14"
+    assert add["fifthReading"] == "Is 55, 1-11"
+    assert add["sixthReading"] == "Br 3, 9-15. 32 – 4, 4"
+    assert add["seventhReading"] == "Ed 36, 16-17a. 18-28"
+    assert "quả tim trong sạch" not in add["seventhPsalmText"]
+    assert add["epistle"] == "Rm 6, 3-11"
+    assert "secondPsalm" not in r and "thirdReading" not in r and "epistle" not in r
+    assert list(r.keys()).index("additionalReadings") < list(r.keys()).index("gospelAcclamation")
     assert r["gospelAcclamation"] == "Tv 117, 1-2. 16ab-17. 22-23"
     assert "1. Hãy cảm tạ Chúa" in r["gospelAcclamationText"]
     assert r["gospel"] == "Mt 28, 1-10"
