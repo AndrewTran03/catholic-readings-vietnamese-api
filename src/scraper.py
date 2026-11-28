@@ -128,16 +128,16 @@ ACCL_VERSE_RE = re.compile(
     r"^(?:Câu\s+Xướng\s+Trước\s+(?:Phúc\s+Âm|Tin\s+Mừng)|Tung\s+Hô\s+(?:Tin\s+Mừng|Phúc\s+Âm))\s*[:.\-–]?\s*(.*)$",
     re.I,
 )
-ALLELUIA_HDR_RE = re.compile(r"^(?:Alleluia|Hal[eê]luia)\s*(?::\s*(.*)|$)", re.I)
+ALLELUIA_HEADER_RE = re.compile(r"^(?:Alleluia|Hal[eê]luia)(?:\s*[:.\-–]\s*(.*)|\s+(?=[^\n]*\d)(.*)|\s*)$", re.I)
 ALLELUIA_BODY_RE = re.compile(r"^(?:Alleluia|Hal[eê]luia)\s*[,!.]+", re.I)
 PROCESSION_RE = re.compile(r"^Công\s+bố\s+Tin\s+Mừng\b", re.I)
-GOSPEL_HDR_RE = re.compile(
+GOSPEL_HEADER_RE = re.compile(
     r"^(?:Phúc\s+Âm|Tin\s+Mừng|Bài\s+Thương\s+Khó)(?:\s+Năm\s+[ABC])?"
     r"(?:\s*:\s*(.*)|\s+((?:[1-3]\s*)?[A-ZĐ][a-zA-ZđĐà-ỹ\.]{0,5}\s*\d.*))$",
     re.I,
 )
 SEPARATOR_RE = re.compile(r"^(?:\+{3,}|[-–—\s]{5,}|\*{3,}|={3,})$")
-NAMED_MASS_HDR_RE = re.compile(
+NAMED_MASS_HEADER_RE = re.compile(
     r"^(?:Thánh\s+)?(Lễ\s+(?:Vọng|Nửa\s+Đêm|Ban\s+Đêm|Rạng\s+Đông|Ban\s+Ngày|Chính\s+Ngày))\b",
     re.I,
 )
@@ -709,20 +709,20 @@ def _parse_single_mass_lines(lines: Sequence[str]) -> Dict[str, Any]:
             continue
 
         m_accl = ACCL_VERSE_RE.match(line) or (
-            ALLELUIA_HDR_RE.match(line) if not ALLELUIA_BODY_RE.match(line) else None
+            ALLELUIA_HEADER_RE.match(line) if not ALLELUIA_BODY_RE.match(line) else None
         )
         if m_accl:
             lock_psalm()
             if not accl_locked and "gospel" not in fields:
                 if (
-                    (raw_c := m_accl.group(1))
+                    (raw_c := next((g for g in m_accl.groups() if g), None))
                     and (cit := normalize_citation(raw_c))
                     and "gospelAcclamation" not in fields
                 ):
                     fields["gospelAcclamation"] = cit
                 section = "acclamation"
             continue
-        if m := GOSPEL_HDR_RE.match(line):
+        if m := GOSPEL_HEADER_RE.match(line):
             lock_psalm()
             if section in ("acclamation", "vigil_alleluia"):
                 accl_locked = True
@@ -764,7 +764,7 @@ def _split_named_masses(lines: Sequence[str]) -> List[Tuple[str, List[str]]]:
     cur_name: Optional[str] = None
     cur_lines: List[str] = []
     for line in lines:
-        if m := NAMED_MASS_HDR_RE.match(line):
+        if m := NAMED_MASS_HEADER_RE.match(line):
             if cur_name and cur_lines:
                 chunks.append((cur_name, cur_lines))
             cur_name = m.group(1)

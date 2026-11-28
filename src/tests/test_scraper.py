@@ -152,6 +152,26 @@ def test_fixture_colonless_gospel_heading():
 
 
 @pytest.mark.unit()
+def test_colonless_alleluia_heading():
+    html = (
+        '<div class="sub-heading"><h4>Thứ tư 28/10/2026</h4><h4>Mùa thường niên</h4></div>'
+        '<div class="article-body-content"><div class="field--name-body">'
+        "<p>Bài Đọc I: Ep 2, 19-22</p>"
+        "<p>Đáp Ca: Tv 18, 2-3</p><p>Đáp: Tiếng họ vang.</p><p>1. Trời xanh.</p>"
+        "<p>Alleluia Mc 10:45</p>"
+        "<p>Alleluia, alleluia! - Con Người đến để phục vụ, và hiến mạng sống làm giá chuộc muôn người. - Alleluia.</p>"
+        "<p>Phúc Âm: Lc 6, 12-19</p>"
+        "</div></div>"
+    )
+    _, rec = parse_thanhlinh_html(html, slug=275)
+    assert rec is not None
+    r = rec["readings"]
+    assert r["gospelAcclamation"] == "Mc 10:45"
+    assert "Con Người đến để phục vụ" in r["gospelAcclamationText"]
+    assert "Alleluia Mc 10:45" not in r["psalmText"]
+
+
+@pytest.mark.unit()
 def test_fixture_christmas_eve_captures_additional_masses():
     parsed_date, rec = parse_thanhlinh_html(_load_fixture(725), slug=725)
     assert parsed_date == date(2026, 12, 24) and rec is not None
