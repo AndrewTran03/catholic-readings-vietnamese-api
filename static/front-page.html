@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Catholic Readings Vietnamese API - Free Static REST API</title>
+    <meta
+      name="description"
+      content="Free, open-source static REST API providing daily Vietnamese Catholic Mass readings, responsorial psalms, and gospel acclamations from thanhlinh.net via GitHub Pages."
+    />
+  </head>
+
+  <body>
+    <header>
+      <div class="container">
+        <h1>Catholic Readings Vietnamese API</h1>
+        <p>
+          Free, static JSON REST API for daily Vietnamese Catholic Mass
+          readings, responsorial psalms, and Gospel acclamations sourced from
+          thanhlinh.net.
+        </p>
+        <div class="badges">
+          <span class="badge">GitHub Pages</span>
+          <span class="badge">CORS Enabled</span>
+          <span class="badge">Python Powered</span>
+          <span class="badge">Auto-Synced Monthly</span>
+        </div>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="section">
+        <h2>API Endpoint</h2>
+        <p>Fetch any available day using <code>{YYYY}/{MM-DD}.json</code>:</p>
+        <div class="endpoint">
+          GET
+          https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/{YYYY}/{MM-DD}.json
+        </div>
+        <p>
+          You can also fetch the coverage manifest at
+          <code>./readings/index.json</code>.
+        </p>
+      </section>
+
+      <section class="section">
+        <h2>Live API Explorer</h2>
+        <p>
+          Select a date to fetch the live JSON directly from this static API:
+        </p>
+        <div class="controls">
+          <input id="reading-date" type="date" />
+          <button id="fetch-btn" type="button">Fetch Readings</button>
+        </div>
+        <div class="controls">
+          <h3>
+            Note: We only support dates starting from
+            <b><u>01-30-2025</u></b> and after!!!
+          </h3>
+        </div>
+        <div id="status"></div>
+        <div id="rendered-card" class="preview-card" hidden></div>
+        <pre><code id="raw-json">Select a date and click "Fetch Readings".</code></pre>
+      </section>
+
+      <section class="section">
+        <h2>Quick Start (Python)</h2>
+        <pre><code>import requests
+
+url = "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/01-01.json"
+data = requests.get(url, timeout=10).json()
+print(data["date"], data["season"])
+print("Bài Đọc I:", data["readings"]["firstReading"])
+print("Đáp Ca:", data["readings"]["psalm"])
+print("Phúc Âm:", data["readings"]["gospel"])</code></pre>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container">
+        <p>
+          Source code on
+          <a
+            href="https://github.com/AndrewTran03/catholic-readings-vietnamese-api"
+            target="_blank"
+            rel="noopener"
+            >GitHub</a
+          >
+          &middot; Readings sourced from
+          <a href="https://thanhlinh.net/" target="_blank" rel="noopener"
+            >thanhlinh.net</a
+          >
+          &middot; Inspired by
+          <a
+            href="https://github.com/cpbjr/catholic-readings-api"
+            target="_blank"
+            rel="noopener"
+            >cpbjr/catholic-readings-api</a
+          >
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>
