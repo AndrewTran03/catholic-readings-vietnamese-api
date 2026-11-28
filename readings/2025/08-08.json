@@ -1,0 +1,18 @@
+{
+  "date": "2025-08-08",
+  "monthDay": "8/8",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Đnl 6, 4-13",
+    "psalm": "Tv 17, 2-3a. 3bc-4. 47 và 51ab",
+    "psalmRefrain": "Lạy Chúa là dũng lực con, con yêu mến Chúa (c. 2).",
+    "psalmText": "Đáp: Lạy Chúa là dũng lực con, con yêu mến Chúa (c. 2).\n1. Lạy Chúa là dũng lực con, con yêu mến Chúa, lạy Chúa là Đá Tảng, chiến lũy, và cứu tinh.\n2. Lạy Chúa là Thiên Chúa, là sơn động chỗ con nương mình, là khiên thuẫn, là uy quyền cứu độ, là sức hộ phù con. Con xướng ca khen ngợi cầu cứu Chúa, và con sẽ được cứu thoát khỏi tay quân thù.\n3. Chúa hằng sống, chúc tụng Đá Tảng của con, tán tụng Thiên Chúa là Đấng cứu độ con. Ngài đã ban cho vương nhi Ngài đại thắng, đã tỏ lòng từ bi với Đấng được xức dầu của Ngài.",
+    "gospelAcclamation": "x. 2 Tm 1,10",
+    "gospelAcclamationText": "Alleluia, alleluia! - Đấng Cứu Độ chúng ta là Đức Giê-su Ki-tô đã tiêu diệt thần chết, và đã dùng Tin Mừng mà làm sáng tỏ phúc trường sinh. - Alleluia.",
+    "gospel": "Mt 17, 14-19"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-223",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-223",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/08-08.json"
+}

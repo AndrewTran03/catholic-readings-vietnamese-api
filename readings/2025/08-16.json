@@ -1,0 +1,19 @@
+{
+  "date": "2025-08-16",
+  "monthDay": "8/16",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Gr 38, 4-6. 8-10",
+    "psalm": "Tv 39, 2. 3. 4. 18",
+    "psalmRefrain": "Lạy Chúa, xin cấp tốc trợ phù con (c. 14b).",
+    "psalmText": "Đáp: Lạy Chúa, xin cấp tốc trợ phù con (c. 14b).\n1. Tôi đã cậy trông, tôi đã cậy trông ở Chúa, Người đã nghiêng mình về bên tôi, và Người đã nghe tiếng tôi kêu cầu.\n2. Người đã kéo tôi ra khỏi hố diệt vong, khỏi chỗ bùn nhơ; Người đã đặt chân tôi trên đá cứng, và đã làm vững bước chân tôi.\n3. Và Người đã đặt trong miệng tôi một bài ca mới, bài ca mừng Thiên Chúa chúng ta; nhiều người đã chứng kiến và tôn sợ, và họ sẽ cậy trông vào Chúa.\n4) Phần con, khốn khổ cơ bần, nhưng mà có Chúa ân cần chăm nom. Người là Đấng phù trợ và giải thoát con, ôi lạy Chúa, xin Ngài đừng chậm trễ. - Đáp.",
+    "secondReading": "Hr 12, 1-4",
+    "gospelAcclamation": "Ga 10,27",
+    "gospelAcclamationText": "Alleluia, alleluia! - Chúa nói: Chiên của tôi thì nghe tiếng tôi; tôi biết chúng, và chúng theo tôi. - Alleluia.",
+    "gospel": "Lc 12, 49-53"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-231",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-231",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/08-16.json"
+}

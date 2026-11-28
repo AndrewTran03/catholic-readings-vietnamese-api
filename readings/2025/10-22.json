@@ -1,0 +1,18 @@
+{
+  "date": "2025-10-22",
+  "monthDay": "10/22",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Rm 6, 12-18",
+    "psalm": "Tv 123, 1-3. 4-6. 7-8",
+    "psalmRefrain": "Ơn phù trợ chúng tôi ở nơi danh Chúa (c. 8a).",
+    "psalmText": "Đáp: Ơn phù trợ chúng tôi ở nơi danh Chúa (c. 8a).\n1. Nếu như Chúa không che chở chúng tôi, - Israel hãy xướng (lên) - nếu như Chúa không che chở chúng tôi, khi thiên hạ cùng chúng tôi gây hấn, bấy giờ người ta đã nuốt sống chúng tôi rồi, khi họ bầng bầng giận dữ chúng tôi.\n2. Bấy giờ nước cả đã lôi cuốn mất, trào lưu đã ngập lút con người chúng tôi, bấy giờ sóng cả kiêu hùng đã ngập lút chúng tôi! Chúc tụng Chúa vì Ngài đã không để chúng tôi nên mồi trao đưa vào răng chúng.\n3. Hồn chúng tôi như cánh chim non, thoát khỏi lưới dò của người gài bẫy bắt chim. Lưới dò đã đứt gãy, và chúng tôi đã thoát thân. Ơn phù trợ chúng tôi ở nơi danh Chúa, là Đấng tạo thành trời đất!",
+    "gospelAcclamation": "Mt 24:42a, 44",
+    "gospelAcclamationText": "Alleluia, alleluia! - Anh em hãy canh thức và hãy sẵn sàng, vì chính giờ phút anh em không ngờ, thì Con Người sẽ đến. - Alleluia.",
+    "gospel": "Lc 12, 39-48"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-297",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-297",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/10-22.json"
+}

@@ -1,0 +1,18 @@
+{
+  "date": "2025-12-13",
+  "monthDay": "12/13",
+  "season": "Advent",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Hc 48, 1-4. 9-11",
+    "psalm": "Tv 79, 2ac và 3b. 15-16. 18-19",
+    "psalmRefrain": "Lạy Chúa là Thiên Chúa chúng con, xin cho chúng con được phục hồi, xin tỏ thiên nhan hiền từ Chúa ra, hầu cho chúng con được ơn cứu sống (c. 4).",
+    "psalmText": "Đáp: Lạy Chúa là Thiên Chúa chúng con, xin cho chúng con được phục hồi, xin tỏ thiên nhan hiền từ Chúa ra, hầu cho chúng con được ơn cứu sống (c. 4).\n1. Lạy Đấng chăn dắt Israel, xin hãy lắng tai! Chúa ngự trên các Vệ Binh Thần, xin hiện ra trong sáng láng. Xin thức tỉnh quyền năng của Chúa, và ngự tới để cứu độ chúng con.\n2. Lạy Chúa thiên binh, xin thương trở lại, tự trời cao xin nhìn coi và thăm viếng vườn nho này. Xin bảo vệ vườn nho mà tay hữu Ngài đã cấy, bảo vệ ngành nho mà Ngài đã củng cố cho mình.\n3. Xin Chúa ra tay bang trợ người ở bên tay hữu Chúa, con người mà Chúa đã củng cố cho mình. Chúng con sẽ không còn rời xa Chúa nữa, Chúa cho chúng con được sống, và chúng con ca tụng danh Ngài.",
+    "gospelAcclamation": "Lc 3:4, 6",
+    "gospelAcclamationText": "Alleluia, alleluia! - Hãy dọn sẵn con đường cho Đức Chúa, sửa lối cho thẳng để Người đi. Hết mọi người phàm sẽ thấy ơn cứu độ của Thiên Chúa. - Alleluia.",
+    "gospel": "Mt 17, 10-13"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-348",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-348",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/12-13.json"
+}

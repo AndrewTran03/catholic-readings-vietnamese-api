@@ -1,0 +1,19 @@
+{
+  "date": "2025-02-23",
+  "monthDay": "2/23",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "1 Sm 26, 2. 7-9. 12-13. 22-23",
+    "psalm": "Tv 102, 1-2. 3-4. 8 và 10. 12-13.",
+    "psalmRefrain": "Chúa là Đấng từ bi và hay thương xót. (c. 8a).",
+    "psalmText": "Đáp: Chúa là Đấng từ bi và hay thương xót. (c. 8a).\n1. Linh hồn tôi ơi, hãy chúc tụng Chúa, và toàn thể con người tôi, hãy chúc tụng danh Người. Linh hồn tôi ơi, hãy chúc tụng Chúa, và chớ khá quên mọi ân huệ của Người.\n2. Người đã tha thứ cho mọi điều sai lỗi, và chữa ngươi khỏi mọi tật nguyền. Người chuộc mạng ngươi khỏi chỗ vong thân, Người đội đầu ngươi bằng mão từ bi, ân sủng.\n3. Chúa là Đấng từ bi và hay thương xót, chậm bất bình và hết sức khoan nhân. Người không xử với chúng tôi như chúng tôi đắc tội, và không trả đũa theo điều oan trái chúng tôi.\n4. Cũng như từ đông sang tây xa vời vợi, Người đã ném tội lỗi xa khỏi chúng tôi. Cũng như người cha yêu thương con cái, Chúa yêu thương những ai kính sợ Người.",
+    "secondReading": "1 Cr 15, 45-49",
+    "gospelAcclamation": "Ga 6, 64b và 69b",
+    "gospelAcclamationText": "Alleluia, alleluia! – Lạy Chúa, lời của Chúa là thần trí và là sự sống; Chúa có những lời ban sự sống đời đời. – Alleluia.",
+    "gospel": "Lc 6, 27-38"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-26",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-26",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/02-23.json"
+}

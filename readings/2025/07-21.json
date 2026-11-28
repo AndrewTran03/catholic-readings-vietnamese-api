@@ -1,0 +1,17 @@
+{
+  "date": "2025-07-21",
+  "monthDay": "7/21",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Dc 3, 1-4a",
+    "psalm": "Tv 62, 2. 3-4. 5-6. 8-9",
+    "psalmRefrain": "Lạy Chúa là Thiên Chúa con, linh hồn con khao khát Chúa (c. 2b).",
+    "psalmText": "Đáp: Lạy Chúa là Thiên Chúa con, linh hồn con khao khát Chúa (c. 2b).\n1. Ôi lạy Chúa, Chúa là Thiên Chúa của con, con thao thức chạy kiếm Ngài. Linh hồn con khát khao, thể xác con mong đợi Chúa như đất héo khô, khát mong mà không gặp nước!\n2. Con cũng mong được chiêm ngưỡng thiên nhan ở thánh đài, để nhìn thấy quyền năng và vinh quang của Chúa. Vì ân tình của Ngài đáng chuộng hơn mạng sống; miệng con sẽ xướng ca ngợi khen Ngài.\n3. Con sẽ chúc tụng Ngài như thế trọn đời con, con sẽ giơ tay kêu cầu danh Chúa. Hồn con được no thoả dường như mỹ vị cao lương, và miệng con ca ngợi Chúa với cặp môi hoan hỉ.\n4. Vì Chúa đã ra tay trợ phù con, để con được hoan hỉ núp trong bóng cánh của Ngài. Linh hồn con bám thân vào Chúa, và tay hữu Chúa nâng đỡ người con.",
+    "gospelAcclamationText": "Alleluia, alleluia! - Hỡi Maria, hãy nói cho chúng tôi biết bà đã thấy gì trên đường? -Tôi đã thấy mộ của Đức Kitô hằng sống và vinh quang của Đấng sống lại. - Alleluia.",
+    "gospel": "Ga 20, 1. 11-18"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-205",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-205",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/07-21.json"
+}

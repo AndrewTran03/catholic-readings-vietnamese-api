@@ -1,0 +1,19 @@
+{
+  "date": "2025-05-03",
+  "monthDay": "5/3",
+  "season": "Easter",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Cv 5, 27b-32. 40b-41",
+    "psalm": "Tv 29, 2 và 4. 5 và 6. 11 và 12a và 13b",
+    "psalmRefrain": "Lạy Chúa, con ca tụng Chúa vì đã giải thoát con (c. 2a).",
+    "psalmText": "Đáp: Lạy Chúa, con ca tụng Chúa vì đã giải thoát con (c. 2a).\n1. Lạy Chúa, con ca tụng Chúa vì đã giải thoát con, và không để quân thù hoan hỉ về con. Lạy Chúa, Ngài đã đưa linh hồn con thoát xa Âm phủ, Ngài đã cứu con khỏi số người đang bước xuống mồ.\n2. Các tín đồ của Chúa, hãy đàn ca mừng Chúa, và hãy cảm tạ thánh danh Ngài. Vì cơn giận của Ngài chỉ lâu trong giây phút, nhưng lòng nhân hậu của Ngài vẫn có suốt đời. Chiều hôm có gặp cảnh lệ rơi, nhưng sáng mai lại được mừng vui hoan hỉ.\n3. Lạy Chúa, xin nhậm lời và xót thương con, lạy Chúa, xin Ngài gia ân cứu giúp con. Chúa đã biến đổi lời than khóc thành khúc nhạc cho con; lạy Chúa là Thiên Chúa của con, con sẽ tán tụng Chúa tới muôn đời.",
+    "secondReading": "Kh 5, 11-14",
+    "gospelAcclamation": "Ga 10, 27",
+    "gospelAcclamationText": "Alleluia, alleluia! – Chúa phán: “Con chiên Ta thì nghe tiếng Ta; Ta biết chúng và chúng theo Ta”. – Alleluia.",
+    "gospel": "Ga 21, 1-14 {hoặc 1-19}"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-126",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-126",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/05-03.json"
+}

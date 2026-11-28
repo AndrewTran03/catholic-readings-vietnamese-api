@@ -1,0 +1,18 @@
+{
+  "date": "2025-04-06",
+  "monthDay": "4/6",
+  "season": "Lent",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Đn 13, 1-9. 15-17. 19-30. 33-62 (Bài dài)",
+    "psalm": "Tv 22, 1-3a. 3b-4. 5. 6",
+    "psalmRefrain": "Dù bước đi trong thung lũng tối, con không lo mắc nạn, vì Chúa ở cùng con (c. 5ab).",
+    "psalmText": "Đáp: Dù bước đi trong thung lũng tối, con không lo mắc nạn, vì Chúa ở cùng con (c. 5ab).\nXướng: 1) Chúa chăn dắt tôi, tôi chẳng thiếu thốn chi; trên đồng cỏ xanh rì, Người thả tôi nằm nghỉ. Tới nguồn nước, chỗ nghỉ ngơi, Người hướng dẫn tôi; tâm hồn tôi, Người lo bồi dưỡng. - Đáp.\n2) Ngài dẫn tôi qua những con đường đoan chính, sở dĩ vì uy danh Người. (Lạy Chúa), dù bước đi trong thung lũng tối, con không lo mắc nạn, vì Chúa ở cùng con. Cây roi và cái gậy của Ngài, đó là điều an ủi lòng con. - Đáp.\n3) Chúa dọn ra cho con mâm cỗ, ngay trước mặt những kẻ đối phương. Đầu con thì Chúa xức dầu thơm, chén rượu con đầy tràn chan chứa. - Đáp.\n4) Lòng nhân từ và ân sủng Chúa theo tôi, hết mọi ngày trong đời sống; và trong nhà Chúa, tôi sẽ định cư cho tới thời gian rất ư lâu dài. - Đáp.",
+    "gospelAcclamation": "2 Cr 6, 2b",
+    "gospelAcclamationText": "Đây là lúc thuận tiện, đây là ngày cứu độ.",
+    "gospel": "Ga 8, 12-20"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-122",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-122",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/04-06.json"
+}

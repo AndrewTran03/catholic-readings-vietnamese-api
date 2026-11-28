@@ -1,0 +1,18 @@
+{
+  "date": "2025-05-27",
+  "monthDay": "5/27",
+  "season": "Easter",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Cv 17, 15. 22 – 18,1",
+    "psalm": "Tv 148, 1-2. 11-12ab. 12c-14a. 14bcd",
+    "psalmRefrain": "Trời đất đầy vinh quang của Chúa.",
+    "psalmText": "Đáp: Trời đất đầy vinh quang của Chúa.\n1. Hãy ca tụng Chúa từ muôn cõi trời, hãy ca tụng Người trên nơi cao thẳm. Các thiên thần Chúa, hãy ca tụng Người đi, ca tụng Người đi, hỡi các đạo thiên binh.\n2. Quân vương địa cầu và tất cả chư dân, quan chức và các vị chính quyền trên cõi đất, các thanh niên và cả những cô gái tân, những ông cụ già với đoàn con trẻ.\n3. Họ hãy ca tụng danh Chúa, vì danh Người siêu phàm, độc nhất, oai nghiêm. Người tràn lan trên trời dưới đất, và Người nâng cao quyền thế dân Người.\n4. Dân Người là đề tài ca tụng cho mọi tín hữu, cho hết thảy con cái Israel, dân tộc sống gần gũi với Người.",
+    "gospelAcclamation": "Ga 16, 7 và 13",
+    "gospelAcclamationText": "Alleluia, alleluia! –Thầy sẽ xin Chúa Cha, và Người sẽ ban cho anh em một Đấng Bảo Trợ khác, đến ở với anh em luôn mãi. – Alleluia.",
+    "gospel": "Ga 16, 12-15"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-152",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-152",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/05-27.json"
+}

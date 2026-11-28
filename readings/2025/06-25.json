@@ -1,0 +1,18 @@
+{
+  "date": "2025-06-25",
+  "monthDay": "6/25",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "St 16, 1-12. 15-16",
+    "psalm": "Tv 105, 1-2. 3-4a. 4b-5",
+    "psalmRefrain": "Hãy ca tụng Chúa, vì Người nhân hậu (c. 1a).",
+    "psalmText": "Đáp: Hãy ca tụng Chúa, vì Người nhân hậu (c. 1a).\n1. Hãy ca tụng Chúa, bởi Người nhân hậu, vì đức từ bi Người tồn tại muôn đời. Ai nói hết được những hành động quyền năng của Chúa, ai kể cho xiết mọi lời ngợi khen Người?\n2. Phúc cho những ai tuân giữ những lời huấn lệnh, và luôn luôn thực thi điều công chính. Lạy Chúa, xin nhớ chúng con khi gia ân huệ cho dân Ngài.\n3. Xin mang ơn cứu độ đến thăm viếng chúng con, để chúng con hân hoan vì hạnh phúc những người Chúa chọn, được chung vui bởi niềm vui của dân Ngài, và được hãnh diện cùng phần gia nghiệp của Ngài.",
+    "gospelAcclamation": "Ga 14: 23",
+    "gospelAcclamationText": "Alleluia, alleluia! –Chúa nói: nói: Ai yêu mến Thầy, thì sẽ giữ lời Thầy. Cha Thầy sẽ yêu mến người ấy. Cha Thầy và Thầy sẽ đến với người ấy. – Alleluia.",
+    "gospel": "Mt 7, 21-29"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-179",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-179",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/06-25.json"
+}

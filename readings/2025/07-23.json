@@ -1,0 +1,18 @@
+{
+  "date": "2025-07-23",
+  "monthDay": "7/23",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Xh 19, 1-2. 9-11. 16-20b",
+    "psalm": "Đn 3, 52. 53. 54. 55. 56",
+    "psalmRefrain": "Chúa đáng ca ngợi và tôn vinh muôn đời (c. 52b).",
+    "psalmText": "Đáp: Chúa đáng ca ngợi và tôn vinh muôn đời (c. 52b).\n1. Lạy Chúa là Thiên Chúa cha ông chúng con, Chúa đáng chúc tụng, đáng ca ngợi, tôn vinh và tán tụng muôn đời. Chúc tụng thánh danh vinh quang Chúa, đáng ca ngợi, tôn vinh và tán tụng muôn đời.\n2. Chúa đáng chúc tụng trong đền thánh vinh quang Chúa, đáng ca ngợi và tôn vinh muôn đời.\n3. Chúc tụng Chúa ngự trên ngai vương quyền Chúa, đáng ca ngợi và tôn vinh muôn đời.\n4. Chúc tụng Chúa, Đấng nhìn thấu vực thẳm và ngự trên các Thần Vệ Binh, đáng ca ngợi và tôn vinh muôn đời.\n5. Chúc tụng Chúa ngự trên bầu trời, đáng ca ngợi và tôn vinh muôn đời.",
+    "gospelAcclamation": "Ga 15, 15b",
+    "gospelAcclamationText": "Alleluia, alleluia! - Chúa phán:\"Thầy gọi các con là bạn hữu, vì tất cả những gì Thầy đã nghe biết nơi Cha Thầy, thì Thầy đã cho các con biết\". - Alleluia.\n(Alleluia theo phiên bản tiếng Anh)\nAlleluia. Alleluia. - Lạy Cha là CHÚA Tể trời đất, con xin ngợi khen Cha, vì Cha đã mặc khải mầu nhiệm Nước Trời cho những người bé mọn. Alleluia.",
+    "gospel": "Mt 13, 10-17"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-207",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-207",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/07-23.json"
+}

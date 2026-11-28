@@ -1,0 +1,17 @@
+{
+  "date": "2025-02-13",
+  "monthDay": "2/13",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "St 2, 18-25",
+    "psalm": "Tv 127, 1, 2-3, 4-5",
+    "psalmRefrain": "Phúc cho ai biết kính sợ Chúa.",
+    "psalmText": "Đáp: Phúc cho ai biết kính sợ Chúa.\n1. Phúc cho ai biết kính sợ Chúa, và bước đi trong đường lối Người. Ngươi sẽ hưởng công khó của tay ngươi. Ngươi có phúc và sẽ được may mắn.\n2. Vợ ngươi như cây nho sai trái, trong nội cung gia thất nhà ngươi. Con cái ngươi như trồi non cây dầu ở chung quanh bàn ăn của ngươi.\n3. Đó là ơn phúc lành, cho người kính sợ Chúa. Từ Si-on xin Chúa chúc lành cho ngươi. Chúc ngươi thấy Giê-ru-sa-lem thịnh đạt suốt mọi ngày trong đời sống ngươi.",
+    "gospelAcclamationText": "Alleluia – Alleluia – Lạy Chúa, xin hãy phán, vì tôi tớ Chúa đang lắng tai nghe; Chúa có lời ban sự sống đời đời – Alleluia.",
+    "gospel": "Mc 7, 24-30"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-16",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-16",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/02-13.json"
+}

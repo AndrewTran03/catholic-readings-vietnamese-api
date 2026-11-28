@@ -1,0 +1,17 @@
+{
+  "date": "2025-12-23",
+  "monthDay": "12/23",
+  "season": "Advent",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Ml 3, 1-4; 4, 5-6 (Hr 3, 1-4, 23-24)",
+    "psalm": "Tv 24, 4bc-5ab. 8-9. 10 và 14",
+    "psalmRefrain": "Hãy nhìn xem và hãy ngẩng đầu lên, vì ơn cứu chuộc các ngươi đã gần đến (Lc 21, 28).",
+    "psalmText": "Đáp: Hãy nhìn xem và hãy ngẩng đầu lên, vì ơn cứu chuộc các ngươi đã gần đến (Lc 21, 28).\n1. Lạy Chúa, xin chỉ cho con đường đi của Chúa, xin dạy bảo con về lối bước của Ngài. Xin hướng dẫn con trong chân lý và dạy bảo con, vì Chúa là Thiên Chúa cứu độ con.\n2. Chúa nhân hậu và công minh, vì thế Ngài sẽ dạy cho tội nhân hay đường lối. Ngài hướng dẫn kẻ khiêm cung trong đức công minh, dạy bảo người khiêm cung đường lối của Ngài.\n3. Tất cả đường nẻo Chúa là ân sủng và trung thành, dành cho những ai giữ minh ước và điều răn Chúa. Chúa thân mật với những ai tôn sợ Chúa, và tỏ cho họ biết lời minh ước của Ngài.",
+    "gospelAcclamationText": "Alleluia, alleluia! - Lạy Vua muôn dân và Đá Góc toà nhà Hội thánh, xin hãy đến cứu độ con người mà Chúa đã tạo dựng bằng bùn đất! - Alleluia.",
+    "gospel": "Lc 1, 57-66"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-358",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-358",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/12-23.json"
+}

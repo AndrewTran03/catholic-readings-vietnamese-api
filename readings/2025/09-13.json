@@ -1,0 +1,18 @@
+{
+  "date": "2025-09-13",
+  "monthDay": "9/13",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Ds 21, 4-9",
+    "psalm": "Tv 77, 1-2. 34-35. 36-37. 38",
+    "psalmRefrain": "Chúng ta đừng quên lãng những kỳ công của Chúa (c. 7c).",
+    "psalmText": "Đáp: Chúng ta đừng quên lãng những kỳ công của Chúa (c. 7c).\n1. Hỡi dân tôi, hãy nghe lời huấn dụ, hãy lắng tai nhận lấy những lời miệng tôi. Tôi sẽ xuất khẩu nói ra lời ngạn ngữ, sẽ trình bày những điều bí nhiệm của thời xưa.\n2. Khi Người sát phạt họ, bấy giờ họ kiếm tìm Người, và họ trở lại kiếm tìm Thiên Chúa. Họ nhớ lại rằng Thiên Chúa là Đá Tảng của họ, và Thiên Chúa Tối Cao là Đấng cứu chuộc họ.\n3. Nhưng rồi miệng họ đã phỉnh phờ, và lưỡi họ ăn nói sai ngoa với Người. Đối với Người, lòng họ không ngay thẳng; họ cũng không trung thành giữ lời minh ước của Người.\n4. Phần Người từ bi, tha lỗi và không huỷ diệt họ; nhiều khi Người đã tự kiềm chế căm hờn, và không để cho thịnh nộ hoàn toàn tuôn đổ.",
+    "secondReading": "Pl 2, 6-11",
+    "gospelAcclamationText": "Alleluia, alleluia! - Lạy Chúa Kitô, chúng con thờ lạy Chúa; chúng con chúc tụng Chúa, vì Chúa đã dùng cây Thập giá mà cứu chuộc thế gian. - Alleluia.",
+    "gospel": "Ga 3, 13-17"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-259",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-259",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/09-13.json"
+}

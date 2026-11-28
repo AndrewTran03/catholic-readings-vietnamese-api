@@ -1,0 +1,18 @@
+{
+  "date": "2025-11-19",
+  "monthDay": "11/19",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "2 Mcb 7, 1. 20-31",
+    "psalm": "Tv 16, 1. 5-6. 8b và 15",
+    "psalmRefrain": "Lạy Chúa, khi thức giấc, con no thoả nhìn chân dung Chúa (c. 15b).",
+    "psalmText": "Đáp: Lạy Chúa, khi thức giấc, con no thoả nhìn chân dung Chúa (c. 15b).\n1. Lạy Chúa, xin nghe điều chính nghĩa của con, xin để ý đến lời con kêu cứu, lắng tai nghe tiếng con thốt ra tự cặp môi chân thành!\n2. Bước con đi bám chặt đường lối của Ngài, chân con đã không hề xiêu té. Con kêu van Ngài, bởi Ngài nhậm lời con, lạy Chúa, xin lắng tai về bên con, xin nghe rõ tiếng con.\n3. Xin che chở con trong bóng cánh của Ngài. Phần con, nhờ công chính, sẽ được thấy thiên nhan; khi thức giấc, con no thoả nhìn chân dung Chúa.",
+    "gospelAcclamation": "Ga 15:16",
+    "gospelAcclamationText": "Alleluia, alleluia! - Chúa nói: Chính Thầy đã chọn anh em từ giữa thế gian, để anh em ra đi, sinh được hoa trái, và hoa trái của anh em tồn tại. - Alleluia.",
+    "gospel": "Lc 19 11-28"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-325",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-325",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/11-19.json"
+}

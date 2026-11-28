@@ -1,0 +1,17 @@
+{
+  "date": "2025-03-27",
+  "monthDay": "3/27",
+  "season": "Lent",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Hs 14, 2-10",
+    "psalm": "Tv 80, 6c-8a. 8bc-9. 10-11ab. 14 và 17",
+    "psalmRefrain": "Ta là Chúa, là Thiên Chúa của ngươi, hãy nghe Ta răn bảo (x. c. 11 và 9a).",
+    "psalmText": "Đáp: Ta là Chúa, là Thiên Chúa của ngươi, hãy nghe Ta răn bảo (x. c. 11 và 9a).\n1. Tôi đã nghe lời nói mới lạ rằng: Ta đã cứu vai ngươi khỏi mang gánh nặng, tay ngươi không còn phải mang thúng mủng. Trong cảnh gian truân ngươi cầu cứu, và Ta giải thoát ngươi.\n2. Ta đáp lời ngươi từ trong áng mây vang ran sấm sét, Ta thử thách ngươi gần suối nước Mêriba. Hỡi dân tộc Ta, hãy nghe Ta răn bảo, Israel, ước chi ngươi biết nghe lời Ta!\n3. Ở nơi ngươi đừng có một chúa tể nào khác cả, ngươi cũng đừng thờ tự một chúa tể ngoại lai: vì Ta là Chúa, là Thiên Chúa của ngươi, Ta đã đưa ngươi ra khỏi Ai-cập.\n4. Phải chi dân của Ta biết nghe lời Ta, Israel biết theo đường lối Ta mà ăn ở: Ta sẽ lấy tinh hoa lúa mì nuôi dưỡng chúng, và cho chúng ăn no mật từ hốc đá chảy ra.",
+    "gospelAcclamationText": "Phúc cho những ai thành tâm thiện chí giữ lấy lời Chúa, và nhẫn nại sinh hoa kết quả.",
+    "gospel": "Mc 12, 28b-34"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-89",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-89",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/03-27.json"
+}

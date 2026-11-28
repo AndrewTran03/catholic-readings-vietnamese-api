@@ -1,0 +1,18 @@
+{
+  "date": "2025-12-31",
+  "monthDay": "12/31",
+  "season": "Christmas",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "1 Ga 2, 18-21",
+    "psalm": "Tv 95, 1-2. 11-12. 13",
+    "psalmRefrain": "Trời xanh hãy vui mừng và địa cầu hãy hân hoan (c. 11a).",
+    "psalmText": "Đáp: Trời xanh hãy vui mừng và địa cầu hãy hân hoan (c. 11a).\n1. Hãy ca mừng Thiên Chúa bài ca mới. Hãy ca mừng Thiên Chúa, hỡi toàn thể địa cầu. Hãy ca mừng Thiên Chúa, hãy chúc tụng danh Người, ngày ngày hãy loan truyền ơn Người cứu độ.\n2. Trời xanh hãy vui mừng và địa cầu hãy hân hoan. Biển khơi và muôn vật trong đó hãy reo lên. Đồng nội và muôn loài trong đó hãy mừng vui, các rừng cây hãy vui tươi hớn hở.\n3. Trước nhan Thiên Chúa, vì Người ngự tới, vì Người ngự tới cai quản địa cầu. Người sẽ cai quản địa cầu cách công minh, và chư dân cách chân thành.",
+    "gospelAcclamation": "Ga 1:14a, 12a",
+    "gospelAcclamationText": "Alleluia, alleluia! - Ngôi Lời đã trở nên người phàm và cư ngụ giữa chúng ta; những ai đón nhận Người, thì Người cho họ quyền trở nên con Thiên Chúa. - Alleluia.",
+    "gospel": "Ga 1, 1-18"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-366",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-366",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/12-31.json"
+}

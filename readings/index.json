@@ -5,6 +5,22 @@
   "bookMappingsEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/mappings/bible_books.json",
   "maxKnownThanhlinhSlug": 805,
   "years": {
+    "2025": {
+      "count": 336,
+      "expectedDays": 365,
+      "missingCount": 29,
+      "complete": false,
+      "firstDate": "2025-01-29",
+      "lastDate": "2025-12-31",
+      "sources": {
+        "thanhlinh": 336
+      },
+      "minThanhlinhSlug": 2,
+      "maxThanhlinhSlug": 367,
+      "gapDates": [
+        "2025-10-15"
+      ]
+    },
     "2026": {
       "count": 365,
       "expectedDays": 365,

@@ -1,0 +1,18 @@
+{
+  "date": "2025-10-20",
+  "monthDay": "10/20",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Rm 4, 20-25",
+    "psalm": "Lc 1, 69-70. 71-72. 73-75",
+    "psalmRefrain": "Chúc tụng Chúa là Thiên Chúa của Israel, vì Chúa đã viếng thăm và cứu chuộc dân Người (c. 68).",
+    "psalmText": "Đáp: Chúc tụng Chúa là Thiên Chúa của Israel, vì Chúa đã viếng thăm và cứu chuộc dân Người (c. 68).\n1. Chúa đã gầy dựng cho chúng tôi một uy quyền cứu độ, trong nhà Đavít là tôi tớ Chúa. Như Người đã phán qua miệng các thánh nhân từ ngàn xưa, là tiên tri của Chúa.\n2. Để giải phóng chúng tôi khỏi quân thù, và khỏi tay những người ghen ghét chúng tôi. Để tỏ lòng từ bi với tổ tiên chúng tôi, và nhớ lại lời thánh ước của Người.\n3. Lời minh ước mà Người tuyên thệ với Abraham tổ phụ chúng tôi, rằng Người cho chúng tôi được không sợ hãi, sau khi thoát khỏi tay quân thù. Phục vụ Người trong thánh thiện và công chính, trước tôn nhan Người, trọn đời sống chúng tôi.",
+    "gospelAcclamation": "Mt 5:3",
+    "gospelAcclamationText": "Alleluia, alleluia! - Phúc thay ai có tâm hồn nghèo khó, vì Nước Trời là của họ. - Alleluia.",
+    "gospel": "Lc 12, 13-21"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-295",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-295",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/10-20.json"
+}

@@ -1,0 +1,19 @@
+{
+  "date": "2025-08-05",
+  "monthDay": "8/5",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Đn 7, 9-10. 13-14",
+    "psalm": "Tv 96, 1-2. 5-6. 9",
+    "psalmRefrain": "Chúa hiển trị, Chúa là Đấng tối cao trên toàn cõi đất (c. 1a và 9a).",
+    "psalmText": "Đáp: Chúa hiển trị, Chúa là Đấng tối cao trên toàn cõi đất (c. 1a và 9a).\n1. Chúa hiển trị, địa cầu hãy hân hoan; hải đảo muôn ngàn, hãy mừng vui. Mây khói và sương mù bao toả chung quanh; công minh chính trực là nền kê ngai báu.\n2. Núi non vỡ lở như mẩu sáp ong trước thiên nhan, trước thiên nhan Chúa tể toàn cõi trái đất. Trời xanh loan truyền sự công minh Chúa, và chư dân được thấy vinh hiển của Người.\n3. Lạy Chúa, vì Ngài là Đấng tối cao trên toàn cõi đất, Ngài rất đỗi siêu phàm giữa muôn chúa tể.",
+    "secondReading": "2 Pr 1, 16-19",
+    "gospelAcclamation": "Mt 17, 5c",
+    "gospelAcclamationText": "Alleluia, alleluia! - Này là Con Ta yêu dấu rất đẹp lòng Ta, các ngươi hãy nghe lời Người. - Alleluia.",
+    "gospel": "Lc 9, 28b-36"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-220",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-220",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/08-05.json"
+}

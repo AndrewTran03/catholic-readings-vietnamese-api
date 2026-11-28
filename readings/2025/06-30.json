@@ -1,0 +1,18 @@
+{
+  "date": "2025-06-30",
+  "monthDay": "6/30",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "St 19, 15-29",
+    "psalm": "Tv 25, 2-3. 9-10. 11-12",
+    "psalmRefrain": "Lạy Chúa, con nhìn xem tình thương Ngài trước mắt (c. 3a).",
+    "psalmText": "Đáp: Lạy Chúa, con nhìn xem tình thương Ngài trước mắt (c. 3a).\n1. Lạy Chúa, xin hãy thăm dò và thử thách con, xin Ngài luyện lọc thận tạng và tâm can. Vì con nhìn xem tình thương Ngài trước mắt, và con sống theo chân lý của Ngài.\n2. Xin đừng cất linh hồn con cùng linh hồn người tội lỗi, đừng cất mạng sống con cùng mạng sống kẻ sát nhân; bọn người này nắm chặt tội ác trong tay, và tay hữu chúng ôm đầy lễ vật.\n3. Phần con, con vẫn sống tinh toàn, xin Ngài giải thoát và xót thương con. Chân con đứng vững trong đường bằng phẳng, trong các buổi hội họp, con sẽ chúc tụng Chúa.",
+    "gospelAcclamation": "Tv 129,5",
+    "gospelAcclamationText": "Alleluia, alleluia! - Mong đợi CHÚA, tôi hết lòng mong đợi, cậy trông ở Lời Người. - Alleluia.",
+    "gospel": "Mt 8, 23-27"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-184",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-184",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/06-30.json"
+}

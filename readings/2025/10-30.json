@@ -1,0 +1,18 @@
+{
+  "date": "2025-10-30",
+  "monthDay": "10/30",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Rm 8, 31b-39",
+    "psalm": "Tv 108, 21-22. 26-27. 30-31",
+    "psalmRefrain": "Lạy Chúa, xin cứu sống con theo lượng từ bi của Chúa (c. 26b).",
+    "psalmText": "Đáp: Lạy Chúa, xin cứu sống con theo lượng từ bi của Chúa (c. 26b).\n1. Nhưng phần Ngài, lạy Chúa, xin cùng con hành động vì danh Ngài, xin cứu sống con, bởi lòng Ngài từ bi nhân hậu! Bởi vì tấm thân con đau khổ và cơ hàn, và trong người con tâm can quằn quại!\n2. Lạy Chúa là Thiên Chúa của con, xin giúp đỡ con, xin cứu sống con theo lượng từ bi của Chúa! để thiên hạ biết rằng đó là bàn tay của Chúa, và lạy Chúa, họ biết rằng Chúa đã làm những chuyện này.\n3. Con sẽ hết lời ca tụng Chúa, và con sẽ ngợi khen Ngài ở giữa chúng nhân. Vì Ngài đứng bên hữu kẻ cơ hàn, để cứu sống họ khỏi bọn người lên án.",
+    "gospelAcclamation": "Lc 19:38; 2:14",
+    "gospelAcclamationText": "Alleluia, alleluia! - Chúc tụng Đức Vua, Đấng ngự đến nhân danh Chúa! Bình an trên cõi trời cao, và vinh quang trên các tầng trời. - Alleluia.",
+    "gospel": "Lc 13, 31-35"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-305",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-305",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/10-30.json"
+}

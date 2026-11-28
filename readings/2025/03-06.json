@@ -1,0 +1,17 @@
+{
+  "date": "2025-03-06",
+  "monthDay": "3/6",
+  "season": "Lent",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Is 58, 1-9a",
+    "psalm": "Tv 50, 3-4. 5-6a. 18-19",
+    "psalmRefrain": "Lạy Chúa, xin đừng chê tấm lòng tan nát khiêm cung",
+    "psalmText": "Đáp: Lạy Chúa, xin đừng chê tấm lòng tan nát khiêm cung\n1. Lạy Chúa, nguyện thương con theo lòng nhân hậu Chúa, xoá tội con theo lượng cả đức từ bi. Xin rửa con tuyệt gốc lỗi lầm, và tẩy con sạch lâng tội ác.\n2. Vì sự lỗi con, chính con đã biết, và tội con ở trước mặt con luôn. Con phạm tội phản nghịch cùng một Chúa.\n3. Bởi vì Chúa chẳng ưa gì sinh lễ, nếu con dâng lễ toàn thiêu, Chúa sẽ không ưng. Của lễ con dâng, lạy Chúa, là tâm hồn tan nát; lạy Chúa, xin đừng chê tấm lòng tan nát khiêm cung.",
+    "gospelAcclamationText": "Chúa phán: “Ta không muốn kẻ gian ác phải chết, nhưng muốn nó ăn năn trở lại và được sống”.",
+    "gospel": "Mt 9, 14–15"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-68",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-68",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/03-06.json"
+}

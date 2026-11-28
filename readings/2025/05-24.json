@@ -1,0 +1,19 @@
+{
+  "date": "2025-05-24",
+  "monthDay": "5/24",
+  "season": "Easter",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Cv 15, 1-2. 22-29",
+    "psalm": "Tv 66, 2-3. 5-6 và 8",
+    "psalmRefrain": "Chư dân, hãy ca tụng Ngài, thân lạy Chúa, hết thảy chư dân hãy ca tụng Ngài (c. 4).",
+    "psalmText": "Đáp: Chư dân, hãy ca tụng Ngài, thân lạy Chúa, hết thảy chư dân hãy ca tụng Ngài (c. 4).\n1. Xin Thiên Chúa xót thương và chúc phúc lành cho chúng con, xin chiếu giãi trên chúng con ánh sáng tôn nhan Chúa, để trên địa cầu người ta nhìn biết đường lối của Ngài, cho chư dân thiên hạ được biết rõ ơn Ngài cứu độ.\n2. Các dân tộc hãy vui mừng hoan hỉ, vì Ngài công bình cai trị chư dân, và Ngài cai quản các nước địa cầu.\n3. Chư dân, hãy ca tụng Ngài, thân lạy Chúa, hết thảy chư dân hãy ca tụng Ngài! Xin Thiên Chúa chúc phúc lành cho chúng con, và cho khắp cùng bờ cõi trái đất kính sợ Ngài.",
+    "secondReading": "Kh 21, 10-14. 22-23",
+    "gospelAcclamation": "Ga 14, 23",
+    "gospelAcclamationText": "Alleluia, alleluia! – Chúa phán: “Nếu ai yêu mến Thầy, thì sẽ giữ lời Thầy, và Cha Thầy sẽ yêu mến người ấy, và Chúng Ta sẽ đến và ở trong người ấy”. – Alleluia.",
+    "gospel": "Ga 14, 23-29"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-149",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-149",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/05-24.json"
+}

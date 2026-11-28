@@ -1,0 +1,18 @@
+{
+  "date": "2025-07-04",
+  "monthDay": "7/4",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "St 27, 1-5. 15-29",
+    "psalm": "Tv 134, 1-2. 3-4. 5-6",
+    "psalmRefrain": "Các ngươi hãy ngợi khen Chúa, vì Người nhân hậu (c. 3a).",
+    "psalmText": "Đáp: Các ngươi hãy ngợi khen Chúa, vì Người nhân hậu (c. 3a).\n1. Các ngươi hãy ngợi khen danh Chúa, hãy ngợi khen Chúa, hỡi các tôi tớ của Người là những kẻ đứng trong nhà Chúa, trong tiền đường nhà Chúa chúng ta.\n2. Các ngươi hãy ngợi khen Chúa, vì Người nhân hậu; hãy ca tụng danh Chúa, vì danh Người rất ngọt ngào. Vì Chúa đã chọn Giacóp cho mình, đã chọn Israel làm sở hữu.\n3. Tôi đã nhận biết Chúa cao cả, Thiên Chúa chúng tôi vượt lên trên hết thảy các thần. Mọi sự Chúa muốn Chúa đã làm, trên trời dưới đất, trong biển và nơi các vực thẳm.",
+    "gospelAcclamation": "Ga 10,27",
+    "gospelAcclamationText": "Alleluia, alleluia! - Chúa nói: Chiên của tôi thì nghe tiếng tôi; tôi biết chúng, và chúng theo tôi. - Alleluia.",
+    "gospel": "Mt 9, 14-17"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-188",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-188",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/07-04.json"
+}

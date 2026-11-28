@@ -1,0 +1,18 @@
+{
+  "date": "2025-07-29",
+  "monthDay": "7/29",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Xh 34, 29-35",
+    "psalm": "Tv 98, 5. 6. 7. 9",
+    "psalmRefrain": "Thiên Chúa, Chúa chúng ta, là Đấng Thánh (c. 9c).",
+    "psalmText": "Đáp: Thiên Chúa, Chúa chúng ta, là Đấng Thánh (c. 9c).\n1. Hãy cao rao Chúa là Thiên Chúa chúng ta. Hãy sấp mình dưới bệ kê chân Người; đây là bệ ngọc chí thánh.\n2. Trong hàng tư tế của Người có Môsê và Aaron, và có Samuel trong số người cầu đảo danh Người. Các ông kêu cầu Chúa và chính Người nhậm lời các ông.\n3. Trong cột mây, bấy giờ Người phán bảo; các ông đã nghe những huấn lệnh của Người, và chỉ thị Người đã truyền cho các ông giữ.\n4. Hãy cao rao Chúa là Thiên Chúng chúng ta; hãy sấp mình trên núi thánh của Người: vì Thiên Chúa, Chúa chúng ta, là Đấng Thánh.",
+    "gospelAcclamation": "1 Sm 3, 9",
+    "gospelAcclamationText": "Alleluia, alleluia! - Lạy Chúa, xin hãy phán, vì tôi tớ Chúa đang lắng tai nghe: Chúa có lời ban sự sống đời đời. - Alleluia.\n(Alleluia theo phiên bản tiếng Anh)\nAlleluia. Alleluia. Chúa nói: Thầy gọi anh em là bạn hữu, vì tất cả những gì Thầy nghe được nơi Cha Thầy, Thầy đã cho anh em biết. Alleluia.",
+    "gospel": "Mt 13, 44-46"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-213",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-213",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/07-29.json"
+}

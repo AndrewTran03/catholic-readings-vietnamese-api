@@ -1,0 +1,18 @@
+{
+  "date": "2025-11-27",
+  "monthDay": "11/27",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Đn 6, 11-27",
+    "psalm": "Đn 3, 68. 69. 70. 71. 72. 73. 74",
+    "psalmRefrain": "Hãy ngợi khen và tán tạ Chúa tới muôn đời (c. 57b).",
+    "psalmText": "Đáp: Hãy ngợi khen và tán tạ Chúa tới muôn đời (c. 57b).\n1. Chúc tụng Chúa đi, mưa đổ với sương rơi.\n2. Chúc tụng Chúa đi, nước đông và băng giá.\n3. Chúc tụng Chúa đi, nước đọng với tuyết sa.\n4. Chúc tụng Chúa đi, ngày quang và đêm tối.\n5. Chúc tụng Chúa đi, sáng sủa với thâm u.\n6. Chúc tụng Chúa đi, mây trôi và chớp giật.\n7. Hãy chúc tụng Chúa đi, hỡi địa cầu, hãy ngợi khen tán tạ Chúa tới muôn thuở.",
+    "gospelAcclamation": "Lc 21, 28",
+    "gospelAcclamationText": "Alleluia, alleluia! - Các con hãy đứng dậy và ngẩng đầu lên, vì giờ cứu rỗi các con đã gần đến. - Alleluia.",
+    "gospel": "Lc 21, 20-28"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-333",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-333",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/11-27.json"
+}

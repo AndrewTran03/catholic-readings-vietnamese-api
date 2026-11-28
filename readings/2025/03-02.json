@@ -1,0 +1,17 @@
+{
+  "date": "2025-03-02",
+  "monthDay": "3/2",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Hc 17, 20-28 (Gr 24-29)",
+    "psalm": "Tv 31, 1-2. 5. 6. 7",
+    "psalmRefrain": "Chư vị hiền nhân, hãy vui mừng hân hoan trong Chúa",
+    "psalmText": "Đáp: Chư vị hiền nhân, hãy vui mừng hân hoan trong Chúa\n1. Phúc thay người được tha thứ lỗi lầm, và tội phạm của người được ơn che đậy. Phúc thay người mà Chúa không trách cứ lỗi lầm, và trong lòng người đó chẳng có mưu gian.\n2. Tôi xưng ra cùng Chúa tội phạm của tôi, và lỗi lầm của tôi, tôi đã không che giấu. Tôi nói: “Tôi thú thực cùng Chúa điều gian ác của tôi, và Chúa đã tha thứ tội lỗi cho tôi”.\n3. Bởi thế nên mọi người tín hữu sẽ nguyện cầu cùng Chúa, trong thời buổi khốn khó gian truân. Khi sóng cả ba đào ập tới, chúng sẽ không hại nổi những người này.\n4. Chúa là chỗ dung thân, Chúa giữ tôi khỏi điều nguy khổ; Chúa đùm bọc tôi trong niềm vui ơn cứu độ.",
+    "gospelAcclamationText": "Alleluia, alleluia! – Lạy Chúa, xin hãy phán vì tôi tớ Chúa đang nghe; Chúa có lời ban sự sống đời đời. – Alleluia.\n(Hoặc đọc: Alleluia, alleluia! – Đức Giê-su Ki-tô vốn giàu sang phú quý, nhưng đã trở nên khó nghèo, để lấy cái nghèo của mình mà làm cho anh em trở nên giàu có. – Alleluia)",
+    "gospel": "Mc 10, 17-27"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-64",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-64",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/03-02.json"
+}

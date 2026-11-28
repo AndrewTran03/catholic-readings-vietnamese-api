@@ -1,0 +1,18 @@
+{
+  "date": "2025-09-25",
+  "monthDay": "9/25",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Kg 2, 1b-10",
+    "psalm": "Tv 42, 1. 2. 3. 4",
+    "psalmRefrain": "Hãy cậy trông Đức Chúa Trời, vì con còn ca tụng Chúa, Đấng cứu thể diện và là Thiên Chúa của con (c. 5bc).",
+    "psalmText": "Đáp: Hãy cậy trông Đức Chúa Trời, vì con còn ca tụng Chúa, Đấng cứu thể diện và là Thiên Chúa của con (c. 5bc).\n1. Xin Chúa minh xét cho con, ôi Thiên Chúa, xin bênh vực quyền lợi con đối nghịch với dân vô đạo, xin cứu con khỏi tay người độc ác, điêu gian!\n2. Vì lạy Chúa, Chúa là sức mạnh con, cớ chi Chúa bỏ con? Cớ chi con phải sống ngậm ngùi vì bị quân thù áp bức?\n3. Xin chiếu giãi quang minh và chân thật của Chúa, để những điều đó hướng dẫn con, đưa con lên núi thánh và cung lâu của Ngài.\n4. Con sẽ tiến tới bàn thờ Thiên Chúa, đến cùng Thiên Chúa làm cho con được hoan hỉ mừng vui. Với cây cầm thụ con sẽ ca ngợi Chúa, ôi Thiên Chúa, Thiên Chúa của con.",
+    "gospelAcclamation": "Mc 10:45",
+    "gospelAcclamationText": "Alleluia, alleluia! - Con Người đến để phục vụ, và hiến mạng sống làm giá chuộc muôn người. - Alleluia.",
+    "gospel": "Lc 9, 18-22"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-271",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-271",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/09-25.json"
+}

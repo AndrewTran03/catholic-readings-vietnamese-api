@@ -1,0 +1,17 @@
+{
+  "date": "2025-12-18",
+  "monthDay": "12/18",
+  "season": "Advent",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Gr 23, 5-8",
+    "psalm": "Tv 71, 2. 12-13. 18-19",
+    "psalmRefrain": "Sự công chính và nền hoà bình viên mãn sẽ triển nở trong triều đại người tới muôn đời (x. c. 7).",
+    "psalmText": "Đáp: Sự công chính và nền hoà bình viên mãn sẽ triển nở trong triều đại người tới muôn đời (x. c. 7).\n1. Lạy Chúa, xin ban quyền xét đoán khôn ngoan cho đức vua, và ban sự công chính cho hoàng tử, để người xét đoán dân Chúa cách công minh, và phân xử người nghèo khó cách chính trực.\n2. Người sẽ giải thoát kẻ nghèo khó khỏi tay kẻ quyền thế, và sẽ cứu người bất hạnh không ai giúp đỡ. Người sẽ thương xót kẻ yếu đuối và người thiếu thốn, và cứu thoát mạng sống kẻ cùng khổ.\n3. Chúc tụng Chúa là Thiên Chúa Israel, một mình Người làm những việc lạ lùng. Chúc tụng muôn đời vinh danh Chúa, khắp hoàn cầu đầy dẫy vinh quang Người.",
+    "gospelAcclamationText": "Alleluia, alleluia! - Lạy Đấng Thủ lãnh nhà Israel, Ngài đã ban lề luật cho Môsê trên núi Sinai, xin hãy đến mà ra tay cứu chuộc chúng con. - Alleluia.",
+    "gospel": "Mt 1, 18-24"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-353",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-353",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/12-18.json"
+}

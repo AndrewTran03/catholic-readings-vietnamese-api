@@ -1,0 +1,19 @@
+{
+  "date": "2025-12-07",
+  "monthDay": "12/7",
+  "season": "Advent",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Is 11, 1-10",
+    "psalm": "Tv 71, 2. 7-8. 12-13. 17",
+    "psalmRefrain": "Sự công chính và nền hoà bình viên mãn sẽ triển nở trong triều đại người (c. 7).",
+    "psalmText": "Đáp: Sự công chính và nền hoà bình viên mãn sẽ triển nở trong triều đại người (c. 7).\n1. Lạy Chúa, xin ban quyền xét đoán khôn ngoan cho đức vua, và ban sự công chính cho hoàng tử, để người đoán xét dân Chúa cách công minh, và phân xử người nghèo khó cách chính trực.\n2. Sự công chính và nền hoà bình viên mãn sẽ triển nở trong triều đại người cho tới khi mặt trăng không còn chiếu sáng. Và người sẽ thống trị từ biển nọ đến biển kia, từ sông cái đến tận cùng trái đất.\n3. Vì người sẽ giải thoát kẻ nghèo khó khỏi tay kẻ quyền thế, và sẽ cứu người bất hạnh không ai giúp đỡ. Người sẽ thương xót kẻ yếu đuối và người thiếu thốn, và cứu thoát mạng sống người cùng khổ.\n4. Chúc tụng danh người đến muôn đời, danh người còn tồn tại lâu dài như mặt trời. Vì người, các chi họ đất hứa sẽ được chúc phúc, và các dân nước sẽ ca khen người.",
+    "secondReading": "Rm 15, 4-9",
+    "gospelAcclamation": "Lc 3, 4. 6",
+    "gospelAcclamationText": "Alleluia, alleluia! - Hãy dọn đường Chúa, hãy sửa đường Chúa cho ngay thẳng; và mọi người sẽ thấy ơn cứu độ của Thiên Chúa. - Alleluia.",
+    "gospel": "Mt 3, 1-12"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-343",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-343",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/12-07.json"
+}

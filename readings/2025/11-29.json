@@ -1,0 +1,18 @@
+{
+  "date": "2025-11-29",
+  "monthDay": "11/29",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Đn 7, 15-27",
+    "psalm": "Đn 3, 82. 83. 84. 85. 86. 87",
+    "psalmRefrain": "Hãy ngợi khen và tán tạ Chúa tới muôn đời (c. 57b).",
+    "psalmText": "Đáp: Hãy ngợi khen và tán tạ Chúa tới muôn đời (c. 57b).\n1. Hãy chúc tụng Chúa đi, con người ta hỡi.\n2. Chúc tụng Chúa đi, hỡi Israel.\n3. Chúc tụng Chúa đi, các thầy tư tế của Chúa.\n4. Chúc tụng Chúa đi, mọi người tôi tớ Chúa.\n5. Chúc tụng Chúa đi, thần hồn các vị hiền nhân.\n6. Chúc tụng Chúa đi, người thánh và lòng khiêm nhượng.",
+    "gospelAcclamation": "Lc 21, 36",
+    "gospelAcclamationText": "Alleluia, alleluia! - Các con hãy tỉnh thức và cầu nguyện luôn, để có thể xứng đáng đứng vững trước mặt Con Người. - Alleluia.",
+    "gospel": "Lc 21, 34-36"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-335",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-335",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/11-29.json"
+}

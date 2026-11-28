@@ -1,0 +1,18 @@
+{
+  "date": "2025-09-26",
+  "monthDay": "9/26",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Dcr 2, 1-5. 10-11a",
+    "psalm": "Gr 31, 10. 11-12ab. 13",
+    "psalmRefrain": "Chúa sẽ gìn giữ chúng ta như mục tử chăn dắt đoàn chiên mình (c. 10d).",
+    "psalmText": "Đáp: Chúa sẽ gìn giữ chúng ta như mục tử chăn dắt đoàn chiên mình (c. 10d).\n1. Hỡi các dân tộc, hãy nghe lời Chúa, hãy công bố lời Chúa trên các đảo xa xăm; hãy nói rằng: Đấng đã phân tán Israel sẽ quy tụ nó lại, và sẽ giữ nó như mục tử chăn dắt đoàn chiên mình.\n2. Vì Chúa đã giải phóng Giacóp, giờ đây với cánh tay mạnh mẽ hơn, Người cứu thoát nó. Chúng sẽ đến và ca hát trên núi Sion, chúng sẽ đổ xô về phía hạnh phúc của Người.\n3. Bấy giờ người trinh nữ sẽ hân hoan nhảy mừng, các thanh niên và các cụ già cũng làm y như thế; Ta sẽ biến đổi tang chế của chúng thành niềm hân hoan, sẽ an ủi chúng và cho chúng hết đau khổ.",
+    "gospelAcclamation": "2 Tm 1:10",
+    "gospelAcclamationText": "Alleluia, alleluia! - Đấng cứu độ chúng ta là Đức Giê-su Ki-tô đã tiêu diệt thần chết, và đã dùng Tin Mừng mà làm sáng tỏ phúc trường sinh. - Alleluia.",
+    "gospel": "Lc 9, 44b-45"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-272",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-272",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/09-26.json"
+}

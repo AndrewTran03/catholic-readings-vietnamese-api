@@ -1,0 +1,18 @@
+{
+  "date": "2025-06-06",
+  "monthDay": "6/6",
+  "season": "Easter",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Cv 28, 16-20. 30-31",
+    "psalm": "Tv 10, 5. 6 và 8",
+    "psalmRefrain": "Lạy Chúa, người chính trực sẽ nhìn thấy tôn nhan Chúa",
+    "psalmText": "Đáp: Lạy Chúa, người chính trực sẽ nhìn thấy tôn nhan Chúa\n1. Chúa kiểm soát người hiền đức, kẻ ác nhân, ai chuộng điều ác, thì linh hồn Người ghét bỏ.\n2. Trên lũ tội nhân Người làm mưa than đỏ diêm sinh, và phần chén của chúng là luồng gió lửa. Bởi Chúa công minh, nên Người thích chuyện công minh, người chính trực sẽ nhìn thấy thiên nhan.",
+    "gospelAcclamation": "Ga 14, 16",
+    "gospelAcclamationText": "Alleluia, alleluia! Chúa nói: Thầy sẽ sai Thần Khí sự thật đến với anh em; Người sẽ dẫn anh em tới sự thật toàn vẹn. Alleluia.",
+    "gospel": "Ga 21, 20-25"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-162",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-162",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/06-06.json"
+}

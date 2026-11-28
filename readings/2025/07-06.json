@@ -1,0 +1,18 @@
+{
+  "date": "2025-07-06",
+  "monthDay": "7/6",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "St 28, 10-22a",
+    "psalm": "Tv 90, 1-2. 3-4. 14-15ab",
+    "psalmRefrain": "Lạy Chúa con, con tin cậy ở Ngài (c. 2b).",
+    "psalmText": "Đáp: Lạy Chúa con, con tin cậy ở Ngài (c. 2b).\n1. Bạn sống trong sự che chở của Đấng Tối Cao, bạn cư ngụ dưới bóng của Đấng Toàn Năng, hãy thưa cùng Chúa:\"Chúa là chiến lũy, nơi con nương náu; lạy Chúa, con tin cậy ở Ngài\".\n2. Vì chính Ngài sẽ cứu bạn thoát lưới dò của kẻ bẫy chim, và thoát khỏi quan ôn tác hại. Ngài sẽ che chở bạn trong bóng cánh của Ngài, và dưới cánh Ngài, bạn sẽ nương thân: lòng trung tín của Ngài là mã giáp và khiên thuẫn.\n3. Vì người quý mến Ta, Ta sẽ giải thoát cho, Ta sẽ che chở người bởi lẽ người nhìn biết danh Ta. Người sẽ kêu cầu Ta và Ta sẽ nhậm lời; Ta sẽ ở cùng người trong lúc gian truân.",
+    "gospelAcclamation": "2 Tm 1,10",
+    "gospelAcclamationText": "Alleluia, alleluia! - Đấng Cứu Độ chúng ta là Đức Giê-su Ki-tô đã tiêu diệt thần chết, và đã dùng Tin Mừng mà làm sáng tỏ phúc trường sinh. - Alleluia.",
+    "gospel": "Mt 9, 18-26"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-190",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-190",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/07-06.json"
+}

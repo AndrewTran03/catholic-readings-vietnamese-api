@@ -1,0 +1,18 @@
+{
+  "date": "2025-07-27",
+  "monthDay": "7/27",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Xh 32, 15-24. 30-34",
+    "psalm": "Tv 105, 19-20. 21-22. 23",
+    "psalmRefrain": "Hãy ca tụng Chúa, bởi Người nhân hậu (c. 1a).",
+    "psalmText": "Đáp: Hãy ca tụng Chúa, bởi Người nhân hậu (c. 1a).\n1. Dân chúng đúc hình bò con tại Horéb, và lễ bái thần tượng đã đúc bằng vàng. Họ đem vinh quang của mình đánh đổi lấy hình tượng con bò ăn cỏ.\n2. Họ đã quên Thiên Chúa là Đấng cứu độ mình, Đấng đã làm những điều trọng đại bên Ai-cập, Đấng đã làm những điều kỳ diệu trên lãnh thổ họ Cam, và những điều kinh ngạc nơi Biển Đỏ.\n3. Chúa đã nghĩ tới tiêu diệt họ cho rồi, nếu như Môsê là người Chúa chọn, không đứng ra cầu khẩn với Ngài, để Ngài nguôi giận và đừng tiêu diệt họ.",
+    "gospelAcclamation": "Ga 17, 17b và a",
+    "gospelAcclamationText": "Alleluia, alleluia! - Lạy Chúa, lời của Chúa là chân lý, xin hãy thánh hoá chúng con trong sự thật. - Alleluia.\n(Alleluia theo phiên bản tiếng Anh)\nAlleluia. Alleluia. Chúa Cha đã tự ý dùng lời chân lý mà sinh ra chúng ta, để chúng ta nên như của đầu mùa trong các thọ tạo của Người. Alleluia.",
+    "gospel": "Mt 13, 31-35"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-211",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-211",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/07-27.json"
+}

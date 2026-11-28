@@ -1,0 +1,18 @@
+{
+  "date": "2025-04-30",
+  "monthDay": "4/30",
+  "season": "Easter",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "St 1, 26 – 2, 3",
+    "psalm": "Tv 89, 2. 3-4. 12-13. 14 và 16",
+    "psalmRefrain": "Lạy Chúa, xin củng cố sự nghiệp tay chúng con làm ra",
+    "psalmText": "Đáp: Lạy Chúa, xin củng cố sự nghiệp tay chúng con làm ra\n1. Ôi Thiên Chúa, trước khi núi non sinh đẻ, trước khi địa cầu và vũ trụ nở ra, tự thuở này qua thuở kia, vẫn có Ngài.\n2. Thực ngàn năm ở trước thiên nhan, tựa hồ như ngày hôm qua đã khuất, như một đêm thức giấc cầm canh. Chúa khiến con người trở về bụi đất, Ngài phán: “Hãy trở về gốc, hỡi con người”.\n3. Xin dạy chúng con biết đếm ngày giờ, để chúng con luyện được lòng trí khôn ngoan. Lạy Chúa, xin trở lại, chứ còn để tới bao giờ? Xin tỏ lòng xót thương tôi tớ của Ngài!\n4. Xin cho chúng con sớm được no phỉ ân tình của Chúa, để chúng con được mừng rỡ hân hoan trọn đời sống chúng con. Xin cho các bầy tôi nhìn thấy sự nghiệp của Chúa, và cho con cháu họ được thấy vinh quang Ngài.",
+    "gospelAcclamation": "Tv 67, 20",
+    "gospelAcclamationText": "Alleluia, alleluia! – Chúc tụng Chúa trong mọi ngày, Thiên Chúa là Đấng Cứu Độ chúng ta, Người vác lấy gánh nặng của chúng ta. – Alleluia.",
+    "gospel": "Mt 13, 54-58"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-123",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-123",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/04-30.json"
+}

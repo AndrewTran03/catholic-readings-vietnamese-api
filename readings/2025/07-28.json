@@ -1,0 +1,18 @@
+{
+  "date": "2025-07-28",
+  "monthDay": "7/28",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Xh 33, 7-11; 34, 5b-9. 28",
+    "psalm": "Tv 102, 6-7. 8-9. 10-11. 12-13",
+    "psalmRefrain": "Chúa là Đấng từ bi và hay thương xót (c. 8a).",
+    "psalmText": "Đáp: Chúa là Đấng từ bi và hay thương xót (c. 8a).\n1. Chúa thi hành những sự việc công minh, và trả lại quyền lợi cho những người bị ức. Người tỏ cho Môsê được hay đường lối, tỏ công cuộc Người cho con cái Israel.\n2. Chúa là Đấng từ bi và hay thương xót, chậm bất bình và hết sức khoan nhân. Người không chấp tranh triệt để, cũng không đời đời giữ thế căm hờn.\n3. Người không xử với chúng tôi như chúng tôi đắc tội, và không trả đũa theo điều oan trái chúng tôi. Nhưng cũng như trời xanh vượt cao trên mặt đất, lòng nhân Người còn siêu việt hơn thế trên kẻ kính sợ Người.\n4. Cũng như từ đông sang tây xa vời vợi, Người đã ném tội lỗi xa khỏi chúng tôi. Cũng như người cha yêu thương con cái, Chúa yêu thương những ai kính sợ Người.",
+    "gospelAcclamation": "x. Lc 2, 25c",
+    "gospelAcclamationText": "Alleluia, alleluia! - Chúa phán:\"Ta là ánh sáng thế gian; ai theo Ta, sẽ có ánh sáng ban sự sống. - Alleluia.",
+    "gospel": "Ga 11, 19-27"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-212",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-212",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/07-28.json"
+}

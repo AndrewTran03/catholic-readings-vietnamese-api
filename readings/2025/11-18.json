@@ -1,0 +1,18 @@
+{
+  "date": "2025-11-18",
+  "monthDay": "11/18",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "2 Mcb 6, 18-31",
+    "psalm": "Tv 3, 2-3. 4-5. 6-7",
+    "psalmRefrain": "Chúa đã nâng đỡ tôi (c. 6b).",
+    "psalmText": "Đáp: Chúa đã nâng đỡ tôi (c. 6b).\n1. Thân lạy Chúa, nhiều thay người bách hại con, nhiều thay người nổi dậy chống con! Về con, nhiều kẻ thốt ra lời:\"Hết trông hắn được Chúa Trời cứu độ\".\n2. Nhưng lạy Chúa, Chúa là thuẫn hộ thân con, là vinh quang con, Chúa cho con ngẩng đầu lên. - Tôi lên tiếng kêu cầu Chúa, và Chúa đã nghe tôi từ núi thánh của Ngài.\n3. Tôi nằm xuống và đã ngủ ngon, rồi thức khoẻ vì Chúa đỡ nâng tôi. Tôi không kinh hãi ức triệu người ở chung quanh đồn trú hại tôi.",
+    "gospelAcclamation": "1 Ga 4:10b",
+    "gospelAcclamationText": "Alleluia, alleluia! - Thiên Chúa đã yêu thương chúng ta, và sai Con của Người đến làm của lễ đền tội cho chúng ta. - Alleluia.",
+    "gospel": "Lc 19, 1-10"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-324",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-324",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/11-18.json"
+}

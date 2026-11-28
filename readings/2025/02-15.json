@@ -1,0 +1,19 @@
+{
+  "date": "2025-02-15",
+  "monthDay": "2/15",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Gr 17, 5-8",
+    "psalm": "Tv 1, 1-2. 3. 4 và 6",
+    "psalmRefrain": "Phúc thay người đặt niềm tin cậy vào Chúa (Tv 39, 5c).",
+    "psalmText": "Đáp: Phúc thay người đặt niềm tin cậy vào Chúa (Tv 39, 5c).\n1. Phúc cho ai không theo mưu toan kẻ gian ác, không đứng trong đường lối những tội nhân, không ngồi chung với những quân nhạo báng, nhưng vui thoả trong lề luật Chúa, và suy ngắm luật Chúa đêm ngày.\n2. Họ như cây trồng bên suối nước, trổ sinh hoa trái đúng mùa; lá cây không bao giờ tàn úa. Tất cả công việc họ làm đều thịnh đạt.\n3. Kẻ gian ác không được như vậy; họ như vỏ trấu bị gió cuốn đi, vì Chúa canh giữ đường người công chính, và đường kẻ gian ác dẫn tới diệt vong.",
+    "secondReading": "1 Cr 15, 12. 16-20",
+    "gospelAcclamation": "Ga 14, 23",
+    "gospelAcclamationText": "Alleluia, alleluia! – Nếu ai yêu mến Thầy, thì sẽ giữ lời Thầy, và Cha Thầy yêu mến người ấy, và Chúng Ta sẽ đến và ở trong người ấy. – Alleluia.",
+    "gospel": "Lc 6, 17. 20-26"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-49",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-49",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/02-15.json"
+}

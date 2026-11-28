@@ -1,0 +1,18 @@
+{
+  "date": "2025-08-17",
+  "monthDay": "8/17",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Tl 2, 11-19",
+    "psalm": "Tv 105, 34-35. 36-37. 39-40. 43ab và 44",
+    "psalmRefrain": "Lạy Chúa, xin nhớ chúng con khi gia ân huệ cho dân Chúa (c. 4a).",
+    "psalmText": "Đáp: Lạy Chúa, xin nhớ chúng con khi gia ân huệ cho dân Chúa (c. 4a).\n1. Họ không chịu tiêu diệt những dân mà Chúa đã có lệnh truyền cho họ. Họ đã hoà mình với người chư dân, và học theo công việc chúng làm.\n2. Họ sùng bái tà thần của chúng, những tà thần đã hoá thành lưới dò hại họ. Họ đã giết những người con trai và con gái, để làm lễ cúng tế quỷ thần.\n3. Bởi những việc đó, họ tự làm ô uế bản thân, và do hành động tội lỗi, họ đã ngoại tình. Chúa đã bừng cơn thịnh nộ với dân tộc, và tởm ghét phần gia nghiệp của Người.\n4. Nhiều lần Chúa đã thương giải phóng nhưng họ manh tâm chống lại Người. Nhưng Người đã nhìn đến cảnh gian truân của họ, khi Người nghe lời họ kêu xin.",
+    "gospelAcclamation": "Mt 5:3",
+    "gospelAcclamationText": "Alleluia, alleluia! - Phúc thay ai có tâm hồn nghèo khó, vì Nước Trời là của họ - Alleluia.",
+    "gospel": "Mt 19, 16-22"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-232",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-232",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/08-17.json"
+}

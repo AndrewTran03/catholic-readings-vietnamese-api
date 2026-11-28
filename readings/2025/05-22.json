@@ -1,0 +1,18 @@
+{
+  "date": "2025-05-22",
+  "monthDay": "5/22",
+  "season": "Easter",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Cv 15, 22-31",
+    "psalm": "Tv 56, 8-9. 10-12",
+    "psalmRefrain": "Lạy Chúa, con sẽ ngợi khen Chúa giữa chư dân",
+    "psalmText": "Đáp: Lạy Chúa, con sẽ ngợi khen Chúa giữa chư dân\n1. Lòng con bền vững, lạy Chúa, lòng con bền vững; con sẽ hát xướng, con sẽ đàn ca. Hãy thức dậy, linh hồn tôi ơi, hãy thức dậy, hỡi đàn sắt với đàn cầm, tôi sẽ làm cho bình minh thức giấc.\n2. Lạy Chúa, con sẽ ngợi khen Chúa giữa chư dân; con sẽ hát mừng Ngài trong các nước: vì đức từ bi Chúa cao tới cõi trời, và lòng trung tín Ngài chạm ngàn mây. Lạy Chúa, xin Ngài hiện ra cao cả trên trời, xin tỏ vinh quang Ngài trên toàn cõi đất!",
+    "gospelAcclamation": "Mt 28, 19 và 20",
+    "gospelAcclamationText": "Alleluia, alleluia! –“Thầy gọi anh em là bạn hữu, vì tất cả những gì Thầy nghe được nơi Cha Thầy, Thầy đã cho anh em biết.”– Alleluia.",
+    "gospel": "Ga 15, 12-17"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-146",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-146",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/05-22.json"
+}

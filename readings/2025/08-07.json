@@ -1,0 +1,18 @@
+{
+  "date": "2025-08-07",
+  "monthDay": "8/7",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Đnl 4, 32-40",
+    "psalm": "Tv 76, 12-13. 14-15. 16 và 21",
+    "psalmRefrain": "Tôi hồi tưởng lại những việc làm của Chúa (c. 12a).",
+    "psalmText": "Đáp: Tôi hồi tưởng lại những việc làm của Chúa (c. 12a).\n1. Tôi hồi tưởng lại những việc làm của Chúa; tôi cũng nhớ những điều kỳ diệu thuở trước của Ngài. Tôi nghiền ngẫm về mọi việc làm của Chúa, và tôi suy tư về những đại sự của Ngài.\n2. Ôi Thiên Chúa, đường lối của Ngài thánh thiện; có thần minh nào vĩ đại như Thiên Chúa chúng tôi? Ngài là Thiên Chúa làm nên những điều kỳ diệu, làm sáng tỏ quyền năng ở giữa chư dân.\n3. Ngài đã ra tay thục mạng dân Ngài, thục mạng con cháu của Giacóp và Giuse. Nhờ tay Môi-sen và Aaron, Chúa chăn dắt dân Ngài như thể đoàn chiên.",
+    "gospelAcclamation": "Mt 5:10",
+    "gospelAcclamationText": "Alleluia, alleluia! - Phúc thay ai bị bách hại vì sống công chính, vì Nước Trời là của họ. - Alleluia.",
+    "gospel": "Mt 16, 24-28"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-222",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-222",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/08-07.json"
+}

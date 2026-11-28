@@ -1,0 +1,18 @@
+{
+  "date": "2025-08-22",
+  "monthDay": "8/22",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "R 2, 1-3. 8-11; 4, 13-17",
+    "psalm": "Tv 127, 1-2. 3. 4-5",
+    "psalmRefrain": "Đó là ơn phúc lộc dành để cho người biết tôn sợ Chúa (c. 4).",
+    "psalmText": "Đáp: Đó là ơn phúc lộc dành để cho người biết tôn sợ Chúa (c. 4).\n1. Phúc thay những bạn nào tôn sợ Thiên Chúa, bạn nào ăn ở theo đường lối của Người! Công quả tay bạn làm ra bạn an hưởng, bạn được hạnh phúc và sẽ gặp may.\n2. Hiền thê bạn như cây nho đầy hoa trái, trong gia thất nội cung nhà bạn, con cái bạn như những chồi non của khóm ô liu, ở chung quanh bàn ăn của bạn.\n3. Đó là phúc lộc dành để cho người biết tôn sợ Đức Thiên Chúa. Nguyện xin Thiên Chúa từ Sion chúc phúc cho bạn, để bạn nhìn thấy cảnh thịnh đạt của Giêrusalem, hết mọi ngày trong đời sống của bạn.",
+    "gospelAcclamation": "Mt 23:9b, 10b",
+    "gospelAcclamationText": "Alleluia, alleluia! - Anh em chỉ có một Cha là Cha trên trời; anh em chỉ có một vị lãnh đạo là Đức Ki-tô. Alleluia.",
+    "gospel": "Mt 23, 1-12"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-237",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-237",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/08-22.json"
+}

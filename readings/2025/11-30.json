@@ -1,0 +1,19 @@
+{
+  "date": "2025-11-30",
+  "monthDay": "11/30",
+  "season": "Advent",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Is 2, 1-5",
+    "psalm": "Tv 121, 1-2. 3-4a. 4b-5. 6-7. 8-9",
+    "psalmRefrain": "Tôi vui mừng khi người ta nói với tôi:\"Chúng ta sẽ tiến vào nhà Chúa\"(c. 1).",
+    "psalmText": "Đáp: Tôi vui mừng khi người ta nói với tôi:\"Chúng ta sẽ tiến vào nhà Chúa\"(c. 1).\n1. Tôi vui mừng khi người ta nói với tôi:\"Chúng ta sẽ tiến vào nhà Chúa\". Hỡi Giêrusalem, chân chúng tôi đang đứng nơi cửa thành rồi.\n2. Giêrusalem được kiến thiết như thành trì, được cấu tạo kiên cố trong toàn thể. Nơi đây các bộ lạc, các bộ lạc của Chúa tiến lên.\n3. Theo luật pháp của Israel, để ngợi khen danh Chúa. Tại đây đã đặt ngai toà thẩm phán, ngai toà của nhà Đavít.\n4. Hãy nguyện cầu cho Giêrusalem được thanh bình, nguyện cho những kẻ yêu mến ngươi được an ninh. Nguyện cho trong thành luỹ được bình an, và trong các lâu đài của ngươi yên ổn.\n5. Vì anh em và bằng hữu của tôi, tôi nguyện chúc: bình an cho ngươi! Vì nhà Chúa là Thiên Chúa chúng ta, tôi khẩn cầu cho ngươi những điều thiện hảo.",
+    "secondReading": "Rm 13, 11-14",
+    "gospelAcclamation": "Tv 84, 8",
+    "gospelAcclamationText": "Alleluia, alleluia! - Lạy Chúa, xin tỏ lòng từ bi Chúa cho chúng con, và ban ơn cứu rỗi cho chúng con. - Alleluia.",
+    "gospel": "Mt 24, 37-44"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-336",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-336",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/11-30.json"
+}

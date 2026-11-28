@@ -1,0 +1,19 @@
+{
+  "date": "2025-10-19",
+  "monthDay": "10/19",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Xh 17, 8-13",
+    "psalm": "Tv 120, 1-2. 3-4. 5-6. 7-8",
+    "psalmRefrain": "Ơn phù trợ chúng tôi ở nơi danh Chúa, là Đấng tạo thành trời đất (c. 2).",
+    "psalmText": "Đáp: Ơn phù trợ chúng tôi ở nơi danh Chúa, là Đấng tạo thành trời đất (c. 2).\n1. Tôi ngước mắt nhìn lên đỉnh núi cao, ơn phù trợ cho tôi sẽ từ đâu ban tới? Ơn phù trợ chúng tôi ở nơi danh Chúa, là Đấng tạo thành trời đất.\n2. Người chẳng để cho chân ngươi xiêu té; Đấng bảo vệ ngươi, Người chẳng có ngủ say. Kìa Đấng bảo vệ Israel, Người không thiếp giấc, không ngủ say.\n3. Chúa sẽ bảo vệ thân ngươi, Chúa là Đấng che chở ngươi ở bên tay hữu. Mặt trời sẽ không hại ngươi lúc ban ngày, và mặt trăng cũng chẳng hại ngươi về ban đêm.\n4. Chúa sẽ gìn giữ ngươi khỏi mọi điều tai biến; Người sẽ bảo vệ linh hồn ngươi. Chúa sẽ bảo vệ ngươi khi đi và khi tới, ngay tự bây giờ và cho đến muôn đời.",
+    "secondReading": "2 Tm 3, 14 - 4, 2",
+    "gospelAcclamation": "Hr 4:12",
+    "gospelAcclamationText": "Alleluia, alleluia! - Lời Thiên Chúa là lời sống động và hữu hiệu, lời đó phê phán tâm tình cũng như tư tưởng của lòng người. - Alleluia.",
+    "gospel": "Lc 18, 1-8"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-294",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-294",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/10-19.json"
+}

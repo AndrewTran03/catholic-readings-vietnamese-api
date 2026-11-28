@@ -1,0 +1,17 @@
+{
+  "date": "2025-04-20",
+  "monthDay": "4/20",
+  "season": "Easter",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Cv 2, 14. 22-32",
+    "psalm": "Tv 15, 1-2a và 5. 7-8. 9-10. 11",
+    "psalmRefrain": "Xin bảo toàn con, lạy Chúa, vì con tìm nương tựa Chúa",
+    "psalmText": "Đáp: Xin bảo toàn con, lạy Chúa, vì con tìm nương tựa Chúa\n1. Xin bảo toàn con, lạy Chúa, vì con tìm nương tựa Chúa; con thưa cùng Chúa: “Ngài là chúa tể con. Chúa là phần gia nghiệp và phần chén của con, chính Ngài nắm giữ vận mạng của con”.\n2. Con chúc tụng Chúa vì đã ban cho con lời khuyên bảo, đó là điều lòng con tự nhủ, cả những lúc đêm khuya. Con luôn luôn đặt Chúa ở trước mặt con, vì Chúa ngự bên hữu con, con sẽ không nao núng.\n3. Bởi thế lòng con vui mừng và linh hồn con hoan hỉ: ngay cả đến xác thịt của con cũng nằm nghỉ an toàn, vì Chúa chẳng bỏ rơi linh hồn con trong Âm phủ, cũng không để thánh nhân của Ngài thấy sự hư nát.\n4. Chúa sẽ chỉ cho con biết đường lối trường sinh, sự no đầy hoan hỉ ở trước thiên nhan, sự khoái lạc bên tay hữu Chúa tới muôn muôn đời!",
+    "gospelAcclamationText": "Alleluia, alleluia! – Đây là ngày Chúa đã thực hiện, chúng ta hãy mừng rỡ hân hoan về ngày đó. – Alleluia.",
+    "gospel": "Mt 28, 8-15"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-112",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-112",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/04-20.json"
+}

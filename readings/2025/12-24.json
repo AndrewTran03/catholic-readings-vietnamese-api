@@ -1,0 +1,17 @@
+{
+  "date": "2025-12-24",
+  "monthDay": "12/24",
+  "season": "Advent",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "2 Sm 7, 1-5. 8b-12. 16",
+    "psalm": "Tv 88, 2-3. 4-5. 27 và 29",
+    "psalmRefrain": "Lạy Chúa, con sẽ ca ngợi tình thương của Chúa tới muôn đời (x. c. 2a).",
+    "psalmText": "Đáp: Lạy Chúa, con sẽ ca ngợi tình thương của Chúa tới muôn đời (x. c. 2a).\n1. Tôi sẽ ca ngợi tình thương của Chúa tới muôn đời, qua mọi thế hệ miệng tôi loan truyền lòng trung thành Chúa, vì Ngài đã phán:\"Tình thương của Ta đứng vững muôn đời\"; trên cõi trời cao, Ngài thiết lập lòng trung tín.\n2. Ta đã ký minh ước cùng người Ta tuyển lựa, Ta đã thề cùng Đavít là tôi tớ của Ta rằng:\"Cho tới muôn đời Ta bảo tồn miêu duệ của ngươi, và Ta thiết lập ngai báu ngươi qua muôn thế hệ\".\n3. Chính người sẽ thưa cùng Ta:\"Chúa là Cha con, là Thiên Chúa và Đá Tảng cứu độ của con\". Đời đời Ta sẽ dành cho người lòng sủng ái, và lời ước Ta ký với người sẽ được mãi mãi duy trì.",
+    "gospelAcclamationText": "Alleluia, alleluia! - Lạy Đức Kitô là vầng đông xuất hiện, là hào quang tỏa ánh sáng muôn đời, là mặt trời chiếu tỏ đường công chính, xin Ngài thương ngự đến sáng soi những kẻ ngồi dưới bóng đêm thần chết. - Alleluia.",
+    "gospel": "Lc 1, 67-79"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-359",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-359",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/12-24.json"
+}

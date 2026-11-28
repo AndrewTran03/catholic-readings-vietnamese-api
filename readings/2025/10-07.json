@@ -1,0 +1,18 @@
+{
+  "date": "2025-10-07",
+  "monthDay": "10/7",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Gn 4, 1-11",
+    "psalm": "Tv 85, 3-4. 5-6. 9-10",
+    "psalmRefrain": "Lạy Chúa, Chúa chậm bất bình và rất mực khoan dung (c. 15b).",
+    "psalmText": "Đáp: Lạy Chúa, Chúa chậm bất bình và rất mực khoan dung (c. 15b).\n1. Lạy Chúa, Chúa là Thiên Chúa của con, xin thương con, vì con ân cần kêu van Ngài. Nguyện cho bầy tôi Chúa được hân hoan, vì lạy Chúa, con vươn hồn lên tới Chúa.\n2. Lạy Chúa, vì Chúa nhân hậu và khoan dung, giầu lượng từ bi với những ai kêu cầu Chúa. Lạy Chúa, xin nghe lời con khẩn nguyện, và quan tâm đến tiếng con van nài.\n3. Các dân tộc mà Chúa tạo thành, họ sẽ tới, lạy Chúa, họ sẽ thờ lạy Ngài, và họ sẽ ca tụng danh Ngài. Vì Ngài cao cả và làm nên những điều kỳ diệu; duy một mình Ngài là Thiên Chúa.",
+    "gospelAcclamation": "Rm 8:15bc",
+    "gospelAcclamationText": "Alleluia, alleluia! - Anh em đã nhận được Thần Khí làm cho nên nghĩa tử, nhờ đó chúng ta được kêu lên rằng: “Abba! Cha ơi!” - Alleluia.",
+    "gospel": "Lc 11, 1-4"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-283",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-283",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/10-07.json"
+}

@@ -1,0 +1,18 @@
+{
+  "date": "2025-08-29",
+  "monthDay": "8/29",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "1 Tx 4, 9-11",
+    "psalm": "Tv 97, 1. 7-8. 9",
+    "psalmRefrain": "Chúa ngự trị cai quản chư dân trong đường chính trực (c. 9).",
+    "psalmText": "Đáp: Chúa ngự trị cai quản chư dân trong đường chính trực (c. 9).\n1. Hãy ca mừng Chúa một bài ca mới, vì Người đã làm nên những điều huyền diệu. Tay hữu Người đã tạo cho Người cuộc chiến thắng, cùng với cánh tay thánh thiện của Người.\n2. Biển khơi và muôn vật trong đó hãy rống tiếng lên; cả địa cầu và những dân cư ngụ ở trong cũng thế. Các sông ngòi hãy vỗ tay reo, đồng thời các núi non hãy hân hoan nhảy nhót.\n3. Trước thiên nhan Chúa, vì Người ngự tới, vì Người ngự tới cai quản địa cầu. Người cai quản địa cầu với đức công minh, và cai quản chư dân trong đường chánh trực.",
+    "gospelAcclamation": "Ga 13:34",
+    "gospelAcclamationText": "Alleluia, alleluia! - Chúa nói: Thầy ban cho anh em một điều răn mới, là anh em hãy yêu thương nhau, như Thầy đã yêu thương anh em. - Alleluia.",
+    "gospel": "Mt 25, 14-30"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-244",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-244",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/08-29.json"
+}

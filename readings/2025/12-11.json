@@ -1,0 +1,18 @@
+{
+  "date": "2025-12-11",
+  "monthDay": "12/11",
+  "season": "Advent",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Is 41, 13-20",
+    "psalm": "Tv 144, 1 và 9. 10-11. 12-13ab",
+    "psalmRefrain": "Chúa nhân ái và từ bi, chậm bất bình và giàu ân sủng (c. 8).",
+    "psalmText": "Đáp: Chúa nhân ái và từ bi, chậm bất bình và giàu ân sủng (c. 8).\n1. Lạy Chúa, lạy Thiên Chúa của con, con sẽ ca khen Chúa, và con sẽ chúc tụng danh Chúa tới muôn đời. Chúa hảo tâm với hết mọi loài,và từ bi với mọi công cuộc của Chúa.\n2. Lạy Chúa, mọi công cuộc của Chúa hãy ca ngợi Chúa, và các thánh nhân của Ngài hãy chúc tụng Ngài. Thiên hạ hãy nói lên vinh quang nước Chúa, và hãy đề cao quyền năng của Ngài.\n3. Để con cái loài người nhận biết quyền năng và vinh quang cao cả nước Chúa. Nước Ngài là nước vĩnh cửu muôn đời; chủ quyền Ngài tồn tại qua muôn thế hệ.",
+    "gospelAcclamation": "Is 45:8",
+    "gospelAcclamationText": "Alleluia, alleluia! - Trời cao hỡi, nào hãy gieo sương, mây hãy đổ mưa, mưa đức công chính, đất mở ra đi, cho nẩy mầm Đấng cứu độ. - Alleluia.",
+    "gospel": "Mt 11, 11-15"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-347",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-347",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/12-11.json"
+}

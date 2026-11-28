@@ -1,0 +1,17 @@
+{
+  "date": "2025-04-25",
+  "monthDay": "4/25",
+  "season": "Easter",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Cv 4, 13-21",
+    "psalm": "Tv 117, 1 và 14-15. 16ab-18. 19-21",
+    "psalmRefrain": "Tôi cảm tạ Chúa vì Chúa đã nhậm lời tôi.",
+    "psalmText": "Đáp: Tôi cảm tạ Chúa vì Chúa đã nhậm lời tôi.\n1. Hãy cảm tạ Chúa, vì Chúa hảo tâm, vì đức từ bi của Người muôn thuở. Chúa là sức mạnh, là dũng lực của tôi, và Người trở nên Đấng cứu độ tôi. Tiếng reo mừng và chiến thắng vang lên trong cư xá những kẻ hiền nhân:Tay hữu Chúa đã hành động mãnh liệt.\n2. Tay hữu Chúa đã cất nhắc tôi lên, tay hữu Chúa đã hành động mãnh liệt. Tôi không chết, nhưng tôi sẽ sống, và tôi sẽ loan truyền công cuộc của Chúa. Chúa sửa trị, Chúa sửa trị tôi, nhưng Người đã không nạp tôi cho tử thần.\n3. Xin mở cho tôi các cửa công minh, để tôi vào và cảm tạ ơn Chúa. Đây là ngọ môn của Chúa, những người hiền đức qua đó tiến vào. Tôi cảm tạ Chúa vì Chúa đã nhậm lời tôi, và đã trở nên Đấng cứu độ tôi.",
+    "gospelAcclamationText": "Alleluia, alleluia! – Đây là ngày Chúa đã thực hiện, chúng ta hãy mừng rỡ hân hoan về ngày đó. – Alleluia.",
+    "gospel": "Mc 16, 9-15"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-117",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-117",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/04-25.json"
+}

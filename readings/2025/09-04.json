@@ -1,0 +1,18 @@
+{
+  "date": "2025-09-04",
+  "monthDay": "9/4",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Cl 1, 15-20",
+    "psalm": "Tv 99, 2. 3. 4. 5",
+    "psalmRefrain": "Hãy vào trước thiên nhan với lòng hân hoan khoái trá (c. 2c).",
+    "psalmText": "Đáp: Hãy vào trước thiên nhan với lòng hân hoan khoái trá (c. 2c).\n1. Toàn thể địa cầu, hãy reo mừng Thiên Chúa, hãy phụng sự Thiên Chúa với niềm vui vẻ! Hãy vào trước thiên nhan với lòng hân hoan khoái trá.\n2. Hãy biết rằng Chúa là Thiên Chúa, chính Người đã tạo tác thân ta, và ta thuộc quyền sở hữu của Người, ta là dân tộc, là đoàn chiên Chúa chăn nuôi.\n3. Hãy vào trụ quan nhà Người với lời khen ngợi, vào hành lang với khúc ca vui, hãy tán dương, hãy chúc tụng danh Người.\n4. Vì Thiên Chúa, Người thiện hảo, lòng từ bi Người tồn tại muôn đời, và lòng trung tín Người còn tới muôn muôn thế hệ.",
+    "gospelAcclamation": "Ga 8:12",
+    "gospelAcclamationText": "Alleluia, alleluia! - Tôi là ánh sáng thế gian. Ai theo tôi, sẽ nhận được ánh sáng đem lại sự sống. - Alleluia.",
+    "gospel": "Lc 5, 33-39"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-250",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-250",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/09-04.json"
+}

@@ -1,0 +1,17 @@
+{
+  "date": "2025-12-20",
+  "monthDay": "12/20",
+  "season": "Advent",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Is 7, 10-14",
+    "psalm": "Tv 23, 1-2. 3-4ab. 5-6",
+    "psalmRefrain": "Chúa ngự qua, chính Ngài là Hoàng Đế hiển vinh (x. c. 7c và 10b).",
+    "psalmText": "Đáp: Chúa ngự qua, chính Ngài là Hoàng Đế hiển vinh (x. c. 7c và 10b).\n1. Chúa là chủ trái đất và mọi vật làm sung mãn nó, chủ địa cầu và muôn loài cư trú ở trong. Vì chính Ngài xây dựng nó trên biển cả, và Ngài giữ vững nó trên chỗ nước nguồn.\n2. Ai khá trèo lên cao sơn của Chúa, ai được đứng trong nơi thánh của Ngài? Người tay vô tội và lòng thanh khiết, người không để lòng xu hướng bả phù hoa.\n3. Người đó sẽ được Chúa chúc phúc cho, và được Thiên Chúa là Đấng cứu độ ban ân thưởng. Đó là dòng dõi người tìm kiếm Chúa, người tìm kiếm long nhan Thiên Chúa nhà Giacóp.",
+    "gospelAcclamationText": "Alleluia, alleluia! - Lạy Chìa khoá Đavít, Ngài mở cửa thiên quốc, xin hãy đến cứu thoát người bị xiềng xích đang ngồi trong bóng tối tăm khỏi cảnh ngục tù! - Alleluia.",
+    "gospel": "Lc 1, 26-38"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-355",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-355",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/12-20.json"
+}

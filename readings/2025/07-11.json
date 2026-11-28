@@ -1,0 +1,18 @@
+{
+  "date": "2025-07-11",
+  "monthDay": "7/11",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "St 49, 29-33; 50, 15-26a",
+    "psalm": "Tv 104, 1-2. 3-4. 6-7",
+    "psalmRefrain": "Các bạn khiêm cung, các bạn tìm kiếm Chúa, lòng các bạn hãy hồi sinh (Tv 68, 33).",
+    "psalmText": "Đáp: Các bạn khiêm cung, các bạn tìm kiếm Chúa, lòng các bạn hãy hồi sinh (Tv 68, 33).\n1. Hãy ca tụng Chúa, hãy hoan hô danh Người, hãy kể ra sự nghiệp Chúa ở giữa chư dân. Hãy xướng ca, đàn hát mừng Người, hãy tường thuật mọi điều kỳ diệu của Chúa.\n2. Hãy tự hào vì danh thánh của Người, tâm hồn những ai tìm Chúa, hãy mừng vui. Hãy coi trọng Chúa và quyền năng của Chúa, hãy tìm kiếm thiên nhan Chúa luôn luôn.\n3. Hỡi miêu duệ Abraham là tôi tớ của Người, hỡi con cháu Giacóp, những kẻ được Người kén chọn. Chính Chúa là Thiên Chúa chúng ta, quyền cai trị của Người bao trùm khắp cả địa cầu.",
+    "gospelAcclamation": "1 Pr 4,14",
+    "gospelAcclamationText": "Alleluia, alleluia! - Nếu anh em bị sỉ nhục vì danh Đức Ki-tô, anh em thật có phúc, bởi lẽ Thần Khí của THIÊN CHÚA ngự trên anh em. - Alleluia.",
+    "gospel": "Mt 10, 24-33"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-195",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-195",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/07-11.json"
+}

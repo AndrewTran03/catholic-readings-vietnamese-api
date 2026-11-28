@@ -1,0 +1,17 @@
+{
+  "date": "2025-12-09",
+  "monthDay": "12/9",
+  "season": "Advent",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Is 40, 1-11",
+    "psalm": "Tv 95, 1-2. 3 và 10ac. 11-12. 13",
+    "psalmRefrain": "Thiên Chúa chúng ta sẽ đến trong uy quyền (Is 40, 9-10).",
+    "psalmText": "Đáp: Thiên Chúa chúng ta sẽ đến trong uy quyền (Is 40, 9-10).\n1. Hãy ca mừng Thiên Chúa bài ca mới, hãy ca mừng Thiên Chúa, hỡi toàn thể địa cầu. Hãy ca mừng Thiên Chúa, hãy chúc tụng danh Người.\n2. Hãy tường thuật vinh quang Chúa giữa chư dân, và phép lạ Người ở nơi vạn quốc. Hãy công bố giữa chư dân rằng: Thiên Chúa ngự trị, Người cai quản chư dân theo đường đoan chính.\n3. Trời xanh hãy vui mừng và địa cầu hãy hân hoan. Biển khơi và muôn vật trong đó hãy reo lên; đồng nội và muôn loài trong đó hãy mừng vui.\n4. Các rừng cây hãy vui tươi hớn hở, trước nhan Thiên Chúa: vì Người ngự tới, vì Người ngự tới cai quản địa cầu. Người sẽ cai quản địa cầu cách công minh và chư dân cách chân thành.",
+    "gospelAcclamationText": "Alleluia, alleluia! - Ngày của Chúa gần kề; kìa Người ngự đến cứu chúng ta. - Alleluia.",
+    "gospel": "Mt 18, 12-14"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-345",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-345",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/12-09.json"
+}

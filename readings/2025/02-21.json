@@ -1,0 +1,18 @@
+{
+  "date": "2025-02-21",
+  "monthDay": "2/21",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "St 11, 1-9",
+    "psalm": "Tv 32, 10-11. 12-13. 14-15",
+    "psalmRefrain": "Phúc thay dân tộc mà Chúa chọn làm cơ nghiệp riêng mình (c. 12b).",
+    "psalmText": "Đáp: Phúc thay dân tộc mà Chúa chọn làm cơ nghiệp riêng mình (c. 12b).\nXướng:\n1) Chúa phá tan ý định của các nước, làm cho vô hiệu tư tưởng của chư dân. Ý định của Chúa tồn tại muôn đời, tư tưởng lòng Ngài còn mãi đời nọ sang đời kia. - Đáp.\n2) Phúc thay quốc gia mà Chúa là chúa tể, dân tộc mà Chúa chọn làm cơ nghiệp riêng mình. Từ trời cao Chúa nhìn xuống, Ngài xem thấy hết thảy con cái loài người. - Đáp.\n3) Từ cung lâu của Ngài, Ngài quan sát hết thảy mọi người cư ngụ địa cầu. Ngài đã tạo thành tâm can bọn họ hết thảy; Ngài quan tâm đến mọi việc làm của họ. - Đáp.",
+    "gospelAcclamation": "Tv 118, 27",
+    "gospelAcclamationText": "Alleluia, alleluia! - Xin Chúa cho con hiểu đường lối những huấn lệnh Chúa, và con suy gẫm các điều lạ lùng của Chúa. - Alleluia.",
+    "gospel": "Mc 8, 34-39 (Hl 8, 34 - 9, 1)"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-24",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-24",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/02-21.json"
+}

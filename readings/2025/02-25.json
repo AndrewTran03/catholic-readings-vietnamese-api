@@ -1,0 +1,18 @@
+{
+  "date": "2025-02-25",
+  "monthDay": "2/25",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Hc 4, 12-22 (Gr 11-19)",
+    "psalm": "Tv 118, 165. 168. 171. 172. 174. 175.",
+    "psalmRefrain": "Lạy Chúa, đại bình an cho những ai yêu luật pháp Chúa (c. 165a).",
+    "psalmText": "Đáp: Lạy Chúa, đại bình an cho những ai yêu luật pháp Chúa (c. 165a).\n1. Đại bình an cho những ai yêu luật pháp Chúa, không có gì làm cớ cho họ sẩy chân.\n2. Con tuân giữ huấn lệnh và những lời truyền của Chúa, vì bao đường lối của con hiện ở trước nhan Ngài.\n3. Môi con sẽ xướng lên những bài ca ngợi, vì Chúa đã dạy con các thánh chỉ của Ngài. – Đáp.\n4. Lưỡi con sẽ ca ngợi lời sấm của Chúa, vì bao chỉ thị của Chúa đều công minh. – Đáp.\n5. Lạy Chúa, con mong ơn Ngài cứu độ, và luật pháp Ngài là sự hoan lạc của con. – Đáp.\n6. Nguyện cho hồn con được sống để khen ngợi Chúa, và xin các sắc dụ của Chúa phù trợ cho con!",
+    "gospelAcclamation": "Tv 129, 5",
+    "gospelAcclamationText": "Alleluia, alleluia! – Con hy vọng rất nhiều vào Chúa, linh hồn con trông cậy ở lời Chúa. – Alleluia.",
+    "gospel": "Mc 9, 37-39 (Gr 38-40)"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-59",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-59",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/02-25.json"
+}

@@ -1,0 +1,18 @@
+{
+  "date": "2025-10-13",
+  "monthDay": "10/13",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Rm 1, 16-25",
+    "psalm": "Tv 18, 2-3. 4-5",
+    "psalmRefrain": "Trời xanh tường thuật vinh quang Thiên Chúa (c. 2a).",
+    "psalmText": "Đáp: Trời xanh tường thuật vinh quang Thiên Chúa (c. 2a).\n1. Trời xanh tường thuật vinh quang Thiên Chúa, thanh không kể ra sự nghiệp tay Người. Ngày này nhắc nhủ cho ngày khác, đêm này truyền tụng cho đêm kia.\n2. Đây không phải lời cũng không phải tiếng, mà âm thanh chúng không thể lọt tai. Nhưng tiếng chúng đã vang cùng trái đất, và lời chúng truyền ra khắp cõi địa cầu.",
+    "gospelAcclamation": "Hr 4:12",
+    "gospelAcclamationText": "Alleluia, alleluia! - Lời Thiên Chúa là lời sống động và hữu hiệu, lời đó phê phán tâm tình cũng như tư tưởng của lòng người. - Alleluia.",
+    "gospel": "Lc 11, 37-41"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-289",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-289",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/10-13.json"
+}

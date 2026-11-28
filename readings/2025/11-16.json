@@ -1,0 +1,19 @@
+{
+  "date": "2025-11-16",
+  "monthDay": "11/16",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Ml 3, 19-20",
+    "psalm": "Tv 97, 5-6. 7-8. 9",
+    "psalmRefrain": "Chúa ngự tới cai quản chư dân trong đường chính trực (x. c. 9).",
+    "psalmText": "Đáp: Chúa ngự tới cai quản chư dân trong đường chính trực (x. c. 9).\n1. Hãy ca mừng Chúa với đàn cầm, với cây đàn cầm, với điệu nhạc du dương, cùng với tiếng kèn râm ran, tiếng tù và rúc, hãy hoan hô trước thiên nhan Chúa là Vua.\n2. Biển khơi và muôn vật trong đó hãy rống tiếng lên, cả địa cầu và những dân cư ngụ ở trong cũng thế. Các sông ngòi hãy vỗ tay reo, đồng thời các núi non hãy hân hoan nhảy nhót.\n3. Trước thiên nhan Chúa vì Người ngự tới, vì Người ngự tới cai quản địa cầu. Người cai quản địa cầu với đức công minh, và cai quản chư dân trong đường chính trực.",
+    "secondReading": "2 Tx 3, 7-12",
+    "gospelAcclamation": "Lc 21:28",
+    "gospelAcclamationText": "Alleluia, alleluia! - Anh em hãy đứng thẳng và ngẩng đầu lên, vì anh em sắp được cứu chuộc. - Alleluia.",
+    "gospel": "Lc 21, 5-19"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-322",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-322",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/11-16.json"
+}

@@ -1,0 +1,18 @@
+{
+  "date": "2025-06-17",
+  "monthDay": "6/17",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "2 Cr 9, 6-11",
+    "psalm": "Tv 111, 1-2. 3-4. 9",
+    "psalmRefrain": "Phúc đức thay người tôn sợ Chúa",
+    "psalmText": "Đáp: Phúc đức thay người tôn sợ Chúa\n1. Phúc đức thay người tôn sợ Chúa, người hết lòng ham mộ luật pháp của Ngài. Con cháu ngươi sẽ hùng cường trong Đất Nước: thiên hạ sẽ chúc phúc cho dòng dõi hiền nhân.\n2. Trong nhà người có tài sản phú quý, và lòng quảng đại người còn mãi muôn đời. Trong u tối người xuất hiện như ánh sáng soi kẻ lòng ngay, người nhân hậu, từ bi và công chính.\n3. Người ban phát và bố thí cho những kẻ nghèo, lòng quảng đại của người muôn đời còn mãi, sừng người được ngẩng lên trong vinh quang.",
+    "gospelAcclamation": "Tv 94, 8ab",
+    "gospelAcclamationText": "Alleluia, alleluia! – Chúa nói: Ai yêu mến Thầy, thì sẽ giữ lời Thầy. Cha Thầy sẽ yêu mến người ấy. Cha Thầy và Thầy sẽ đến với người ấy. – Alleluia.",
+    "gospel": "Mt 6, 1-6. 16-18"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-171",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-171",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/06-17.json"
+}

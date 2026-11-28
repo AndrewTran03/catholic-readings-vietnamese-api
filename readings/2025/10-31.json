@@ -1,0 +1,18 @@
+{
+  "date": "2025-10-31",
+  "monthDay": "10/31",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Rm 9, 1-5",
+    "psalm": "Tv 147, 12-13. 14-15. 19-20",
+    "psalmRefrain": "Hỡi Giêrusalem, hãy ngợi khen Chúa! (c. 12a).",
+    "psalmText": "Đáp: Hỡi Giêrusalem, hãy ngợi khen Chúa! (c. 12a).\n1. Hỡi Giêrusalem, hãy ngợi khen Chúa! Hãy ngợi khen Thiên Chúa của ngươi, hỡi Sion! vì Người giữ chặt các then cửa ngươi; Người chúc phúc cho con cái ngươi trong thành nội.\n2. Người giữ cho mọi bờ cõi ngươi được bình an, Người dưỡng nuôi ngươi bằng tinh hoa của lúa mì. Người đã sai lời Người xuống cõi trần ai, và lời Người lanh chai chạy rảo.\n3. Người đã loan truyền lời Người cho Giacóp, những thánh chỉ và huấn lệnh Người cho Israel. Người đã không làm cho dân tộc nào như thế, Người đã không công bố cho họ các huấn lệnh của Người.",
+    "gospelAcclamation": "Ga 10:27",
+    "gospelAcclamationText": "Alleluia, alleluia! - Chúa nói: Chiên của tôi thì nghe tiếng tôi; tôi biết chúng, và chúng theo tôi. - Alleluia.",
+    "gospel": "Lc 14, 1-6"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-306",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-306",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/10-31.json"
+}

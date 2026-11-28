@@ -1,0 +1,19 @@
+{
+  "date": "2025-10-26",
+  "monthDay": "10/26",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Hc 35, 15b-17. 20-22a",
+    "psalm": "Tv 33, 2-3. 17-18. 19 và 28",
+    "psalmRefrain": "Kìa người đau khổ cầu cứu và Chúa đã nghe (c. 7a).",
+    "psalmText": "Đáp: Kìa người đau khổ cầu cứu và Chúa đã nghe (c. 7a).\n1. Tôi chúc tụng Thiên Chúa trong mọi lúc, miệng tôi hằng liên lỉ ngợi khen Người. Trong Thiên Chúa linh hồn tôi hãnh diện, bạn nghèo hãy nghe và hãy mừng vui.\n2. Thiên Chúa ra mặt chống người làm ác, để tẩy trừ di tích chúng nơi trần ai. Người hiền đức kêu cầu và Chúa nghe lời họ, Người cứu họ khỏi mọi nỗi âu lo.\n3. Thiên Chúa gần gũi những kẻ đoạn trường, và cứu chữa những tâm hồn đau thương giập nát. Thiên Chúa cứu chữa linh hồn tôi tớ của Người, và phàm ai tìm đến nương tựa nơi Người, người đó sẽ không phải đền bồi tội lỗi.",
+    "secondReading": "2 Tm 4, 6-8. 16-18",
+    "gospelAcclamation": "2 Cr 5:19",
+    "gospelAcclamationText": "Alleluia, alleluia! - Trong Đức Kitô, Thiên Chúa đã cho thế gian được hòa giải với Người, và giao cho chúng tôi công bố lời hòa giải. - Alleluia.",
+    "gospel": "Lc 18, 9-14"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-301",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-301",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/10-26.json"
+}

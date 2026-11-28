@@ -1,0 +1,18 @@
+{
+  "date": "2025-12-06",
+  "monthDay": "12/6",
+  "season": "Advent",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Is 30, 19-21. 23-26",
+    "psalm": "Tv 146, 1-2. 3-4. 5-6",
+    "psalmRefrain": "Phúc cho tất cả những ai mong đợi Chúa (Is 30, 18).",
+    "psalmText": "Đáp: Phúc cho tất cả những ai mong đợi Chúa (Is 30, 18).\n1. Hãy ngợi khen Chúa vì Người hảo tâm; hãy ca mừng Thiên Chúa chúng ta, vì Người êm ái, thực Người rất đáng ngợi khen. Chúa xây dựng lại Giêrusalem, tập họp con cái Israel phân tán.\n2. Chính Người chữa những kẻ giập nát tâm can, và băng bó vết thương của lòng họ. Người ấn định con số các ngôi sao, và gọi đích danh từng ngôi một.\n3. Chúa chúng ta cao cả và mãnh liệt quyền năng, sự khôn ngoan của Người thực là vô lượng. Chúa nâng cao những kẻ khiêm cung, Người đè bẹp đứa ác nhân xuống tận đất.",
+    "gospelAcclamation": "Is 33:22",
+    "gospelAcclamationText": "Alleluia, alleluia! - Đức Chúa là vị thẩm phán của chúng ta, là nhà lập pháp của chúng ta và là vua của chúng ta, chính Người sẽ cứu độ chúng ta. - Alleluia.",
+    "gospel": "Mt 9, 35 - 10, 1. 6-8"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-342",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-342",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/12-06.json"
+}

@@ -1,0 +1,18 @@
+{
+  "date": "2025-07-03",
+  "monthDay": "7/3",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "St 23, 1-4. 19; 24, 1-8. 62-67",
+    "psalm": "Tv 105, 1-2. 3-4a. 4b-5",
+    "psalmRefrain": "Hãy ca tụng Chúa, bởi Người nhân hậu (c. 1a).",
+    "psalmText": "Đáp: Hãy ca tụng Chúa, bởi Người nhân hậu (c. 1a).\n1. Hãy ca tụng Chúa, bởi Người nhân hậu, vì đức từ bi Người tồn tại muôn đời. Ai nói cho hết được những hành động quyền năng của Chúa, ai kể cho xiết mọi lời ngợi khen Người?\n2. Phúc cho ai tuân giữ những điều huấn lệnh, và luôn luôn thực thi điều công chính. Lạy Chúa, xin nhớ chúng con khi gia ân huệ cho dân Ngài.\n3. Xin mang ơn cứu độ đến thăm viếng chúng con, để chúng con hân hoan vì hạnh phúc những người Chúa chọn, được chung vui bởi niềm vui của dân Ngài, và được hãnh diện cùng phần gia nghiệp của Ngài.",
+    "gospelAcclamation": "Mt 11,28",
+    "gospelAcclamationText": "Alleluia, alleluia! - Chúa nói: Tất cả những ai đang vất vả mang gánh nặng nề, hãy đến cùng tôi, tôi sẽ cho nghỉ ngơi bồi dưỡng. - Alleluia.",
+    "gospel": "Mt 9, 9-13"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-187",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-187",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/07-03.json"
+}

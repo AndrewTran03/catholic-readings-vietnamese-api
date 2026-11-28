@@ -1,0 +1,19 @@
+{
+  "date": "2025-07-05",
+  "monthDay": "7/5",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Is 66, 10-14c",
+    "psalm": "Tv 65, 1-3a. 4-5. 6-7a. 16 và 20",
+    "psalmRefrain": "Toàn thể đất nước, hãy reo mừng Thiên Chúa (c. 1).",
+    "psalmText": "Đáp: Toàn thể đất nước, hãy reo mừng Thiên Chúa (c. 1).\n1. Toàn thể đất nước hãy reo mừng Thiên Chúa, hãy ca ngợi vinh quang danh Người, hãy kính dâng Người lời khen ngợi hiển vinh. Hãy thưa cùng Thiên Chúa: kinh ngạc thay sự nghiệp Chúa.\n2. Toàn thể đất nước thờ lạy và ca khen Ngài, ca khen danh thánh của Ngài. Hãy tới và nhìn coi sự nghiệp của Thiên Chúa, Người thi thố những chuyện kinh ngạc giữa con cái người ta!\n3. Người biến bể khơi thành nơi khô cạn, người ta đã đi bộ tiến qua sông, bởi đó ta hãy hân hoan trong Chúa. Với quyền năng, Người thống trị tới muôn đời.\n4. Phàm ai tôn sợ Chúa, hãy đến, hãy nghe tôi kể lại, Chúa đã làm cho linh hồn tôi những điều trọng đại biết bao! Chúc tụng Chúa là Đấng không hất hủi lời tôi nguyện, và không rút lại lòng nhân hậu đối với tôi.",
+    "secondReading": "Gl 6, 14-18",
+    "gospelAcclamation": "Cl 3,15a.16a",
+    "gospelAcclamationText": "Alleluia, alleluia! - Ước chi lòng anh em phấn khởi vì được Đức Ki-tô ban tặng bình an, và ước chi lời Người hằng sinh hoa kết quả dồi dào trong anh em. - Alleluia.",
+    "gospel": "Lc 10, 1-9 {hoặc Lc 1-12. 17-20}"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-189",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-189",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/07-05.json"
+}

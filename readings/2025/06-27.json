@@ -1,0 +1,18 @@
+{
+  "date": "2025-06-27",
+  "monthDay": "6/27",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "St 18, 1-15",
+    "psalm": "Lc 1, 46-47. 48-49. 50 và 53. 54-55",
+    "psalmRefrain": "Chúa đã nhớ lại lòng từ bi của Chúa (c. 54b).",
+    "psalmText": "Đáp: Chúa đã nhớ lại lòng từ bi của Chúa (c. 54b).\n1) Đức Maria đã nói: Linh hồn tôi ca ngợi Chúa, và thần trí tôi hoan hỉ vui mừng trong Thiên Chúa, Đấng Cứu Độ tôi. - Đáp.\n2) Bởi Người đã nhìn đến phận hèn tôi tớ; thực từ đây, thiên hạ muôn đời sẽ khen rằng tôi phước đức, vì Đấng đã làm cho tôi những điều trọng đại, Người quyền năng và danh Người là Thánh.\n3) Đức từ bi Người từ đời nọ tới đời kia dành cho những ai kính sợ Người. Kẻ đói khát, Người cho đầy thiện hảo; bọn giàu sang, Người đuổi về tay không.\n4) Chúa đã nhận săn sóc Israel tôi tớ Chúa, bởi nhớ lại lòng từ bi của Người. Như Người đã hứa cùng tổ phụ chúng tôi, dành cho Abraham và miêu duệ ông tới muôn đời.\nAlleluia, alleluia!\"Người đã gánh lấy các bệnh tật của chúng ta, và đã mang lấy những nỗi đau thương của chúng ta\". Alleluia.",
+    "gospelAcclamation": "Mt 8, 17",
+    "gospelAcclamationText": "Alleluia, alleluia! “Người đã gánh lấy các bệnh tật của chúng ta, và đã mang lấy những nỗi đau thương của chúng ta”.- Alleluia.",
+    "gospel": "Mt 8, 5-17"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-183",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-183",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/06-27.json"
+}

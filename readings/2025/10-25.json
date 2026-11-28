@@ -1,0 +1,18 @@
+{
+  "date": "2025-10-25",
+  "monthDay": "10/25",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Rm 8, 1-11",
+    "psalm": "Tv 23, 1-2. 3-4ab. 5-6",
+    "psalmRefrain": "Lạy Chúa, đó là dòng dõi người tìm kiếm long nhan Chúa (c. 6).",
+    "psalmText": "Đáp: Lạy Chúa, đó là dòng dõi người tìm kiếm long nhan Chúa (c. 6).\n1. Chúa là chủ trái đất và mọi vật làm sung mãn nó, chủ địa cầu và muôn loài cư trú ở trong. Vì chính Người xây dựng nó trên biển cả, và Người giữ vững nó trên chỗ nước nguồn.\n2. Ai khá trèo lên cao sơn của Chúa, ai được đứng trong nơi thánh của Người? Người tay vô tội và lòng thanh khiết, người không để lòng xu hướng bả phù hoa.\n3. Người đó sẽ được Chúa chúc phúc cho, và được Thiên Chúa là Đấng cứu độ ban ân thưởng. Đó là dòng dõi người tìm kiếm Chúa, người tìm long nhan Thiên Chúa nhà Giacóp.",
+    "gospelAcclamation": "Ed 33:11",
+    "gospelAcclamationText": "Alleluia, alleluia! - Đức Chúa phán: Ta chẳng vui gì khi kẻ gian ác phải chết, những vui khi nó thay đổi đường lối để được sống. - Alleluia.",
+    "gospel": "Lc 13, 1-9"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-300",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-300",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/10-25.json"
+}

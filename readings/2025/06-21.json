@@ -1,0 +1,19 @@
+{
+  "date": "2025-06-21",
+  "monthDay": "6/21",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "St 14, 18-20",
+    "psalm": "Tv 109, 1. 2. 3. 4",
+    "psalmRefrain": "Con là Thượng tế tới muôn đời theo phẩm hàm Melkixêđê (c. 4bc).",
+    "psalmText": "Đáp: Con là Thượng tế tới muôn đời theo phẩm hàm Melkixêđê (c. 4bc).\n1. Thiên Chúa đã ban bố cùng Chúa tôi rằng:\"Con hãy ngồi bên hữu Ta, cho tới khi Ta bắt quân thù làm bệ kê dưới chân Con\".\n2. Đức Thiên Chúa từ Sion sẽ phô bày vương trượng quyền bính của Ngài, rằng:\"Con hãy thống trị giữa quân thù\".\n3.\"Các thủ lãnh cùng hiện diện bên Con, ngày Con giáng sinh trong thánh thiện huy hoàng: trước rạng đông, tựa hồ sương sa, Ta đã sinh hạ ra Con\".\n4.Đức Thiên Chúa đã thề và không hối hận rằng:\"Con là Thượng tế tới muôn đời theo phẩm hàm Melkixêđê\".",
+    "secondReading": "1 Cr 11, 23-26",
+    "gospelAcclamation": "Ga 6, 51-52",
+    "gospelAcclamationText": "Alleluia, alleluia! - Chúa phán:\"Ta là bánh hằng sống từ trời xuống; ai ăn bánh này, thì sẽ sống đời đời\". - Alleluia.",
+    "gospel": "Lc 9, 11b-17"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-175",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-175",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/06-21.json"
+}

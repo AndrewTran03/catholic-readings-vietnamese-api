@@ -1,0 +1,19 @@
+{
+  "date": "2025-07-12",
+  "monthDay": "7/12",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Đnl 30, 10-14",
+    "psalm": "Tv 68, 14 và 17. 30-31. 33-34. 36ab và 37",
+    "psalmRefrain": "Các bạn khiêm cung, các bạn tìm kiếm Chúa, lòng các bạn hãy hồi sinh (c. 33).",
+    "psalmText": "Đáp: Các bạn khiêm cung, các bạn tìm kiếm Chúa, lòng các bạn hãy hồi sinh (c. 33).\n1. Lạy Chúa, con dâng lời nguyện cầu lên Chúa, ôi Thiên Chúa, đây là lúc biểu lộ tình thương. Xin nhậm lời con theo lượng cả đức từ bi, theo ơn phù trợ trung thành của Chúa. Lạy Chúa, xin nhậm lời con vì lòng khoan nhân trắc ẩn, theo lượng cả đức từ bi, xin nhìn đến tấm thân con.\n2. Phần con, con đau khổ cơ hàn, lạy Chúa, xin gia ân phù trợ bảo toàn thân con. Con sẽ xướng bài ca ngợi khen danh Chúa, và con sẽ chúc tụng Ngài với bài tri ân.\n3. Các bạn khiêm cung, hãy nhìn coi và hoan hỉ, các bạn tìm kiếm Chúa, lòng các bạn hãy hồi sinh: vì Chúa nghe những người cơ khổ và không chê bỏ con dân của Người bị bắt cầm tù.\n4. Vì Thiên Chúa sẽ cứu độ Sion, Người sẽ tái thiết thành trì của Giuđa, con cháu của bầy tôi Chúa sẽ thừa hưởng đất này, và tại đây những người yêu danh Chúa sẽ định cư.",
+    "secondReading": "Cl 1, 15-20",
+    "gospelAcclamation": "Ga 6,63c.68c",
+    "gospelAcclamationText": "Alleluia, alleluia! -Lạy Chúa, Lời Chúa là thần khí và là sự sống; Chúa có những lời đem lại sự sống đời đời. - Alleluia.",
+    "gospel": "Lc 10, 25-37"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-196",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-196",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/07-12.json"
+}

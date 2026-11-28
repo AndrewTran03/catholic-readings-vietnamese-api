@@ -1,0 +1,18 @@
+{
+  "date": "2025-02-09",
+  "monthDay": "2/9",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Is 6, 1-2a, 3-8",
+    "psalm": "Tv 137, 1-2a. 2bc-3.4-5. 7c-8",
+    "psalmRefrain": "Lạy Chúa, trước mặt các thiên thần, con đàn ca mừng Chúa (c. 1c).",
+    "psalmText": "Đáp: Lạy Chúa, trước mặt các thiên thần, con đàn ca mừng Chúa (c. 1c).\n1. Lạy Chúa, con sẽ ca tụng Chúa hết lòng, vì Chúa đã nghe lời miệng con xin; trước mặt các thiên thần, con đàn ca mừng Chúa, con sấp mình thờ lạy bên thánh điện Ngài.\n2. Và con sẽ ca tụng uy danh Chúa, vì lòng nhân hậu và trung thành của Chúa. Khi con kêu cầu, Chúa nhậm lời con, Chúa đã ban cho tâm hồn con nhiều sức mạnh.\n3. Lạy Chúa, các vua địa cầu sẽ ca ngợi Chúa, khi họ nghe những lời miệng Chúa phán ra; và họ sẽ ca ngợi đường lối của Chúa: “Thực, vinh quang của Chúa lớn lao!”\n4. Tay hữu Chúa khiến con được sống an lành. Chúa sẽ hoàn tất cho con những điều đã khởi sự. Lạy Chúa, lòng nhân hậu Chúa tồn tại muôn đời, xin đừng bỏ rơi công cuộc tay Ngài.",
+    "secondReading": "1 Cr 15, 1-11 (bài dài)",
+    "gospelAcclamationText": "Alleluia, alleluia! – Lạy Chúa, xin hãy mở lòng chúng con, để chúng con lắng nghe lời Con của Chúa. – Alleluia.",
+    "gospel": "Lc 5, 1-11"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-11",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-11",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/02-09.json"
+}

@@ -1,0 +1,18 @@
+{
+  "date": "2025-10-05",
+  "monthDay": "10/5",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Gn 1, 1 - 2, 1. 11",
+    "psalm": "Gn 2, 2. 3. 4. 5. 8",
+    "psalmRefrain": "Lạy Chúa là Thiên Chúa của con, từ vực sâu thẳm, Chúa đã cứu sống mạng con (c. 7c).",
+    "psalmText": "Đáp: Lạy Chúa là Thiên Chúa của con, từ vực sâu thẳm, Chúa đã cứu sống mạng con (c. 7c).\n1. Nằm trong bụng cá, ông Giona thưa cùng Chúa là Thiên Chúa của mình rằng:\n2. Trong cảnh gian truân, con đã kêu cầu tới Chúa, và Ngài đã nhậm lời con; tự lòng vực sâu âm phủ, con đã kêu lên, và Ngài đã nghe rõ tiếng con.\n3. Ngài đã ném con xuống vực sâu, trong lòng biển, các dòng nước đã lôi cuốn thân con, bao sóng cả ba đào đều lướt chảy trên mình con.\n4. Bấy giờ con tự nhủ: Con đã bị loại xa khỏi thiên nhan Chúa, nhưng con sẽ còn được xem thấy thánh điện Ngài.\n5. Khi mà trong người con, linh hồn tuyệt vọng, bấy giờ con đã nhớ (tới) Chúa. Lời cầu nguyện của con đã thấu đến tai Ngài, trong nơi thánh điện của Ngài.",
+    "gospelAcclamation": "Ga 13:34",
+    "gospelAcclamationText": "Alleluia, alleluia! - Chúa nói: Thầy ban cho anh em một điều răn mới, là anh em hãy yêu thương nhau, như Thầy đã yêu thương anh em. - Alleluia.",
+    "gospel": "Lc 10, 25-37"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-281",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-281",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/10-05.json"
+}

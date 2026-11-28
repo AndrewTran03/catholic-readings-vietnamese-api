@@ -1,0 +1,18 @@
+{
+  "date": "2025-07-31",
+  "monthDay": "7/31",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Lv 23, 1. 4-11. 15-16. 27. 34b-37",
+    "psalm": "Tv 80, 3-4. 5-6ab. 10-11ab",
+    "psalmRefrain": "Hãy reo mừng Thiên Chúa là Đấng phù trợ chúng ta (c. 2a).",
+    "psalmText": "Đáp: Hãy reo mừng Thiên Chúa là Đấng phù trợ chúng ta (c. 2a).\n1. Hãy hoà nhạc và đánh trống râm ran; dạo đàn cầm êm ái cùng với thất huyền. Hãy rúc tù và lên mừng ngày trăng mới, trong buổi trăng rằm, ngày đại lễ của chúng ta.\n2. Vì đó là điều đã thiết lập cho Israel; đó là huấn lệnh của Thiên Chúa nhà Giacóp. Người đã đặt ra luật này cho nhà Giuse, khi họ cất gót lên đường lìa xa Ai-cập.\n3. Ở nơi ngươi đừng có một chúa tể nào khác; ngươi cũng đừng thờ tự một chúa tể ngoại lai: vì Ta là Chúa, là Thiên Chúa của ngươi, Ta đã đưa ngươi ra ngoài Ai-cập.",
+    "gospelAcclamation": "1 Pr 1:25",
+    "gospelAcclamationText": "Alleluia, alleluia! - Lời Chúa tồn tại muôn đời, đó là lời Tin Mừng đã rao giảng cho anh em. - Alleluia.",
+    "gospel": "Mt 13, 54-58"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-215",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-215",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/07-31.json"
+}

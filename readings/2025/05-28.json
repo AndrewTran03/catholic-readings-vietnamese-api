@@ -1,0 +1,18 @@
+{
+  "date": "2025-05-28",
+  "monthDay": "5/28",
+  "season": "Easter",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Cv 18, 1-8",
+    "psalm": "Tv 97, 1. 2-3ab. 3cd-4",
+    "psalmRefrain": "Chúa đã công bố ơn cứu độ của Người trước mặt chư dân (c. 2b).",
+    "psalmText": "Đáp: Chúa đã công bố ơn cứu độ của Người trước mặt chư dân (c. 2b).\n1. Hãy ca mừng Chúa một bài ca mới, vì Người đã làm nên những điều huyền diệu. Tay hữu Người đã tạo cho Người cuộc chiến thắng, cùng với cánh tay thánh thiện của Người.\n2. Chúa đã công bố ơn cứu độ của Người, trước mặt chư dân, Người tỏ rõ đức công minh. Người đã nhớ lại lòng nhân hậu và trung thành để sủng ái nhà Israel.\n3. Khắp nơi bờ cõi địa cầu đã nhìn thấy ơn cứu độ của Thiên Chúa chúng ta. Toàn thể địa cầu hãy reo mừng Chúa, hãy hoan hỉ, mừng vui và đàn ca.",
+    "gospelAcclamation": "Ga 16, 28",
+    "gospelAcclamationText": "Alleluia, alleluia! – “Thầy sẽ không để anh em mồ côi. Thầy sẽ lại đến với anh em, và lòng anh em sẽ vui mừng.” – Alleluia.",
+    "gospel": "Ga 16, 16-20"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-153",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-153",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/05-28.json"
+}

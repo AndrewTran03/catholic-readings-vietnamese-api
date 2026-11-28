@@ -1,0 +1,18 @@
+{
+  "date": "2025-09-02",
+  "monthDay": "9/2",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Cl 1, 1-8",
+    "psalm": "Tv 51, 10. 11",
+    "psalmRefrain": "Tôi tin cậy vào lượng từ bi Chúa tới muôn đời (c. 10b).",
+    "psalmText": "Đáp: Tôi tin cậy vào lượng từ bi Chúa tới muôn đời (c. 10b).\n1. Phần tôi như cây ô-liu xanh tốt trong nhà Thiên Chúa; tôi tin cậy vào lượng từ bi Chúa tới muôn đời.\n2. Tôi sẽ ca ngợi Chúa muôn đời vì Chúa đã hành động, và tôi sẽ chúc tụng danh Ngài, vì danh Ngài thiện hảo trước mặt chư tín hữu.",
+    "gospelAcclamation": "Lc 4:18",
+    "gospelAcclamationText": "Alleluia, alleluia! - Chúa đã sai tôi đi loan báo Tin Mừng cho kẻ nghèo hèn, công bố cho kẻ bị giam cầm biết họ được tha. - Alleluia.",
+    "gospel": "Lc 4, 38-44"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-248",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-248",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/09-02.json"
+}

@@ -1,0 +1,18 @@
+{
+  "date": "2025-11-28",
+  "monthDay": "11/28",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Đn 7, 2-14",
+    "psalm": "Đn 3, 75. 76. 77. 78. 79. 80. 81",
+    "psalmRefrain": "Hãy ngợi khen và tán tạ Chúa tới muôn đời (c. 57b).",
+    "psalmText": "Đáp: Hãy ngợi khen và tán tạ Chúa tới muôn đời (c. 57b).\n1. Chúc tụng Chúa đi, núi non và các ngọn đồi.\n2. Chúc tụng Chúa đi, cỏ hoa mọc cõi trần ai.\n3. Chúc tụng Chúa đi, những dòng suối nước.\n4. Chúc tụng Chúa đi, biển cả với sông ngòi.\n5. Chúc tụng Chúa đi, cá voi và muôn loài lội nước.\n6. Chúc tụng Chúa đi, hết mọi giống chim trời.\n7. Chúc tụng Chúa đi, mọi thú rừng và gia súc, hãy ngợi khen và tán tạ Chúa muôn đời.",
+    "gospelAcclamation": "Lc 21, 28",
+    "gospelAcclamationText": "Alleluia, alleluia! - Các con hãy đứng dậy và ngẩng đầu lên, vì giờ cứu rỗi các con đã gần đến. - Alleluia.",
+    "gospel": "Lc 21, 29-33"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-334",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-334",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/11-28.json"
+}

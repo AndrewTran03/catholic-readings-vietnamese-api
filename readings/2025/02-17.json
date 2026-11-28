@@ -1,0 +1,18 @@
+{
+  "date": "2025-02-17",
+  "monthDay": "2/17",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "St 4, 1-15. 25",
+    "psalm": "Tv 49, 1 và 8. 16bc-17. 20-21",
+    "psalmRefrain": "Hãy hiến dâng Thiên Chúa lời khen ngợi (c. 14a).",
+    "psalmText": "Đáp: Hãy hiến dâng Thiên Chúa lời khen ngợi (c. 14a).\nXướng:\n1) Chúa là Thiên Chúa đã lên tiếng kêu gọi địa cầu, từ chỗ mặt trời mọc lên tới nơi lặn xuống. Ta không khiển trách ngươi về chuyện dâng lễ vật, vì lễ toàn thiêu của ngươi đặt ở trước mặt Ta luôn. - Đáp.\n2) Tại sao ngươi ưa kể ra những điều huấn lệnh, và miệng ngươi thường nói về minh ước của Ta? Ngươi là kẻ không ưa lời giáo huấn và ném bỏ lời Ta lại sau lưng? - Đáp.\n3) Ngươi ngồi đâu là buông lời nói xấu anh em, làm tủi nhục cho người con cùng mẹ với ngươi. Ngươi làm thế, mà Ta đành yên lặng? Ngươi đã tưởng rÄng Ta giống như ngươi? Ta sẽ bắt lỗi, sẽ phơi bày trước mặt ngươi tất cả. - Đáp.",
+    "gospelAcclamation": "Ga 15, 15b",
+    "gospelAcclamationText": "Alleluia, alleluia! - Chúa phán:\"Thầy gọi các con là bạn hữu, vì tất cả những gì Thầy đã nghe biết nơi Cha Thầy, thì Thầy đã cho các con biết\". - Alleluia.",
+    "gospel": "Mc 8, 11-13"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-20",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-20",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/02-17.json"
+}

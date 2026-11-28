@@ -1,0 +1,18 @@
+{
+  "date": "2025-09-15",
+  "monthDay": "9/15",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "1 Tm 3, 1-13",
+    "psalm": "Tv 100, 1-2ab. 2cd-3ab. 5. 6",
+    "psalmRefrain": "Con sẽ sống theo lòng vô tội (c. 2b).",
+    "psalmText": "Đáp: Con sẽ sống theo lòng vô tội (c. 2b).\n1. Con sẽ ca ngợi tình thương và đức công minh, lạy Chúa, con sẽ đàn hát mừng Ngài. Con sẽ tiến thân trên đường liêm khiết, khi nào Chúa sẽ đến viếng thăm con?\n2. Con sẽ sống theo lòng vô tội trong nơi cung thất của con. Con sẽ không để bày ra trước mắt một chút chuyện chi gian trá.\n3. Ai bí mật nói xấu người lân cận, con sẽ tiêu diệt thứ người này. Hạng người mắt nhìn cao và lòng kiêu hãnh, hạng người đó con cũng không dung.\n4. Mắt con theo dõi những người trung thành trong đất nước, để họ cùng được cư ngụ với con. Ai sinh sống theo đường liêm khiết, con người đó sẽ được hầu hạ con.",
+    "gospelAcclamation": "Lc 7:16",
+    "gospelAcclamationText": "Alleluia, alleluia! - Vị ngôn sứ vĩ đại đã xuất hiện giữa chúng ta, và Thiên Chúa đã viếng thăm dân Người. - Alleluia.",
+    "gospel": "Lc 7, 11-17"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-261",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-261",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/09-15.json"
+}

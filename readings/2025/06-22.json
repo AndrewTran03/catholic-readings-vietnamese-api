@@ -1,0 +1,18 @@
+{
+  "date": "2025-06-22",
+  "monthDay": "6/22",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "St 12, 1-9",
+    "psalm": "Tv 32, 12-13. 18-19. 20 và 22",
+    "psalmRefrain": "Phúc thay dân tộc mà Chúa chọn làm cơ nghiệp riêng mình",
+    "psalmText": "Đáp: Phúc thay dân tộc mà Chúa chọn làm cơ nghiệp riêng mình\n1. Phúc thay quốc gia mà Chúa là Chúa tể, dân tộc mà Chúa chọn làm cơ nghiệp riêng mình. Tự trời cao Chúa nhìn xuống, Người xem thấy hết thảy con cái người ta.\n2. Kìa Chúa để mắt coi những kẻ kính sợ Người, nhìn xem những ai cậy trông ân sủng của Người, để cứu gỡ họ khỏi tay thần chết, và nuôi dưỡng họ trong cảnh cơ hàn.\n3. Linh hồn chúng con mong đợi Chúa, chính Ngài là Đấng phù trợ và che chở chúng con. Lạy Chúa, xin đổ lòng từ bi xuống trên chúng con, theo như chúng con tin cậy ở nơi Ngài.",
+    "gospelAcclamation": "Hr 4,12",
+    "gospelAcclamationText": "Alleluia, alleluia! – Lời Thiên Chúa là lời sống động và hữu hiệu, lời đó phê phán tâm tình cũng như tư tưởng của lòng người. – Alleluia.",
+    "gospel": "Mt 7, 1-5"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-176",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-176",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/06-22.json"
+}

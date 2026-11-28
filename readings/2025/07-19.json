@@ -1,0 +1,19 @@
+{
+  "date": "2025-07-19",
+  "monthDay": "7/19",
+  "season": "Ordinary Time",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "St 18, 1-10a",
+    "psalm": "Tv 14, 2-3ab. 3cd-4ab. 5",
+    "psalmRefrain": "Lạy Chúa, ai được cư ngụ trên núi thánh của Chúa? (c. 1a)",
+    "psalmText": "Đáp: Lạy Chúa, ai được cư ngụ trên núi thánh của Chúa? (c. 1a)\n1. Người sống thanh liêm và thực thi công chính, và trong lòng suy nghĩ điều ngay, và lưỡi không bịa lời vu khống.\n2. Người không làm ác hại bạn đồng liêu, cũng không làm nhục cho ai lân cận. Người coi rẻ đứa bất nhân, nhưng kính yêu những ai tôn sợ Chúa.\n3. Người không xuất tiền đặt nợ thu lời, cũng không ăn hối lộ hại người hiền lương. Người thực thi những điều kể đó, thì muôn đời chẳng có lung lay.",
+    "secondReading": "Cl 1, 24-28",
+    "gospelAcclamation": "Mt 4, 4b",
+    "gospelAcclamationText": "Alleluia, alleluia! - Người ta sống không nguyên bởi bánh, nhưng bởi mọi lời do miệng Thiên Chúa phán ra. - Alleluia.\n(Alleluia theo phiên bản tiếng Anh)\nAlleluia, alleluia! - Hạnh phúc thay người thành tâm thiện chí, hằng ấp ủ lời CHÚA trong lòng, nhờ kiên nhẫn mà sinh hoa kết quả. - Alleluia.",
+    "gospel": "Lc 10, 38-42"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-203",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-203",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/07-19.json"
+}
