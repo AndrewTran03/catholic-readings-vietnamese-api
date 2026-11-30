@@ -2,17 +2,17 @@
   "date": "2027-01-13",
   "monthDay": "1/13",
   "season": "Ordinary Time",
-  "source": "thanhlinh",
+  "source": "ktcgkpv",
   "readings": {
-    "firstReading": "Hr 2, 14-18",
-    "psalm": "Tv 104, 1-2. 3-4. 6-7. 8-9.",
-    "psalmRefrain": "Tới muôn đời Chúa vẫn nhớ lời minh ước (c. 8a).",
-    "psalmText": "Đáp: Tới muôn đời Chúa vẫn nhớ lời minh ước (c. 8a).\n1. Hãy ca tụng Chúa, hãy hoan hô danh Người, hãy kể ra sự nghiệp Chúa ở giữa chư dân. Hãy xướng ca, đàn hát mừng Người, hãy tường thuật mọi điều kỳ diệu của Chúa.\n2. Hãy tự hào vì danh thánh của Người, tâm hồn những ai tìm Chúa, hãy mừng vui. Hãy coi trọng Chúa và quyền năng của Chúa, hãy tìm kiếm thiên nhan Chúa luôn luôn.\n3. Hỡi miêu duệ Abraham là tôi tớ của Ngài, hỡi con cháu Giacóp, những kẻ được Ngài kén chọn. Chính Chúa là Thiên Chúa chúng ta, quyền cai trị của Ngài bao trùm khắp cả địa cầu.\n4. Tới muôn đời Ngài vẫn nhớ lời minh ước, lời hứa mà Ngài đã an bài tới muôn thế hệ, lời minh ước Ngài đã ký cùng Abraham, lời thề hứa Ngài đã thề với Isaác.",
+    "firstReading": "Hr 2,14-18",
+    "psalm": "Tv 104,1-2.3-4.6-7.8-9 (Đ. c.8a)",
+    "psalmRefrain": "Giao ước đã lập ra, muôn đời Chúa nhớ mãi.",
+    "psalmText": "Đáp: Giao ước đã lập ra, muôn đời Chúa nhớ mãi.\n1. Hãy tạ ơn Chúa, cầu khẩn danh Người, vĩ nghiệp của Người, loan báo giữa muôn dân. Hát lên đi, đàn ca mừng Chúa, và suy gẫm mọi kỳ công của Người.\n2. Hãy tự hào vì danh thánh Chúa, tâm hồn những ai tìm kiếm Chúa, nào hoan hỷ. Hãy tìm Chúa và sức mạnh của Người, chẳng khi ngừng tìm kiếm Thánh Nhan.\n3. Hỡi anh em, dòng dõi Áp-ra-ham tôi tớ Chúa, con cháu Gia-cóp được Người tuyển chọn! Chính Đức Chúa là Thiên Chúa chúng ta, những điều Người quyết định là luật chung cho cả địa cầu.\n4. Giao ước lập ra, muôn đời Người nhớ mãi, nhớ lời đã cam kết đến ngàn thế hệ! Đó là điều đã giao ước cùng Áp-ra-ham, đã đoan thệ cùng I-xa-ác.",
     "gospelAcclamation": "Ga 10,27",
-    "gospelAcclamationText": "Alleluia. Alleluia. CHÚA nói: Chiên của tôi thì nghe tiếng tôi; tôi biết chúng, và chúng theo tôi. Alleluia.",
-    "gospel": "Mc 1, 29-39"
+    "gospelAcclamationText": "Ha-lê-lui-a. Ha-lê-lui-a. Chúa nói: Chiên của tôi thì nghe tiếng tôi; tôi biết chúng, và chúng theo tôi. Ha-lê-lui-a.",
+    "gospel": "Mc 1,29-39"
   },
-  "sourceLink": "https://thanhlinh.net/loi-chua-746",
+  "sourceLink": "https://ktcgkpv.org/readings/mass-reading",
   "thanhlinhLink": "https://thanhlinh.net/loi-chua-746",
   "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2027/01-13.json"
 }
