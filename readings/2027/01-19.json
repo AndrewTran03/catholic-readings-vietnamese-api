@@ -2,17 +2,17 @@
   "date": "2027-01-19",
   "monthDay": "1/19",
   "season": "Ordinary Time",
-  "source": "thanhlinh",
+  "source": "ktcgkpv",
   "readings": {
-    "firstReading": "Hr 6, 10-20",
-    "psalm": "Tv 110, 1-2. 4-5. 9 và 10c",
-    "psalmRefrain": "Cho tới muôn đời Chúa vẫn nhớ lời minh ước (c. 5b).",
-    "psalmText": "Đáp: Cho tới muôn đời Chúa vẫn nhớ lời minh ước (c. 5b).\n1. Tôi sẽ ca tụng Chúa hết lòng, trong nhóm hiền nhân và trong Công hội. Vĩ đại thay công cuộc của Chúa tôi, thực đáng cho những người mến yêu quan tâm học hỏi.\n2. Chúa đã làm những điều lạ lùng đáng nhớ, Người thật là Đấng nhân hậu từ bi. Chúa đã ban lương thực cho những ai tôn sợ Người, cho tới muôn đời Người vẫn nhớ lời minh ước.\n3. Chúa đã gởi tặng ơn giải phóng cho dân Người, đã thiết lập lời minh ước tới muôn đời, danh Người thực là thánh thiện và khả uý. Lời khen ngợi Chúa còn tồn tại đến muôn đời.",
+    "firstReading": "Hr 6,10-20",
+    "psalm": "Tv 110,1-2.4-5.9 và 10c (Đ. c.5b)",
+    "psalmRefrain": "Giao ước đã lập ra, muôn đời Chúa nhớ mãi.",
+    "psalmText": "Đáp: Giao ước đã lập ra, muôn đời Chúa nhớ mãi.\n1. Tôi xin hết lòng cảm tạ Chúa, trong cộng đoàn chính nhân, giữa lòng đại hội. Việc Chúa làm quả thật lớn lao, người mộ mến ra công tìm hiểu.\n2. Chúa đã truyền tưởng niệm những kỳ công của Người. Chúa là Đấng từ bi nhân hậu. Ai kính sợ Người, Người ban phát của ăn; giao ước đã lập ra, muôn đời Người nhớ mãi.\n3. Người đem lại cho dân ơn giải thoát, thiết lập giao ước đến muôn đời. Tôn danh Người thánh thiêng khả uý. Mãi đến thiên thu còn vang tiếng ngợi khen Người.",
     "gospelAcclamation": "x. Ep 1,17-18",
-    "gospelAcclamationText": "Alleluia, alleluia! – Xin Thân Phụ Đức Giê-su Ki-tô, CHÚA chúng ta, soi trí mở lòng cho chúng ta thấy rõ, đâu là niềm hy vọng, mà ơn Người kêu gọi đem lại cho chúng ta. – Alleluia.",
-    "gospel": "Mc 2, 23-28"
+    "gospelAcclamationText": "Ha-lê-lui-a. Ha-lê-lui-a. Xin Thân Phụ Đức Giê-su Ki-tô, Chúa chúng ta, soi trí mở lòng cho chúng ta thấy rõ, đâu là niềm hy vọng, mà ơn Người kêu gọi đem lại cho chúng ta. Ha-lê-lui-a.",
+    "gospel": "Mc 2,23-28"
   },
-  "sourceLink": "https://thanhlinh.net/loi-chua-752",
+  "sourceLink": "https://ktcgkpv.org/readings/mass-reading",
   "thanhlinhLink": "https://thanhlinh.net/loi-chua-752",
   "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2027/01-19.json"
 }
