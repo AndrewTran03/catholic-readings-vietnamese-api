@@ -1,0 +1,19 @@
+{
+  "date": "2027-03-14",
+  "monthDay": "3/14",
+  "season": "Lent",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Gr 31, 31-34",
+    "psalm": "Tv 50, 3-4. 12-13. 14-15",
+    "psalmRefrain": "Ôi lạy Chúa, xin tạo cho con quả tim trong sạch (c. 12a).",
+    "psalmText": "Đáp: Ôi lạy Chúa, xin tạo cho con quả tim trong sạch (c. 12a).\n1. Lạy Chúa, nguyện thương con theo lòng nhân hậu Chúa, xoá tội con theo lượng cả đức từ bi. Xin rửa con tuyệt gốc lỗi lầm, và tẩy con sạch lâng tội ác.\n2. Ôi lạy Chúa, xin tạo cho con quả tim trong sạch, và canh tân tinh thần cương nghị trong người con. Xin đừng loại con khỏi thiên nhan Chúa, chớ thu hồi Thánh Thần Chúa ra khỏi con.\n3. Xin ban lại cho con niềm vui ơn cứu độ, với tinh thần quảng đại, Chúa đỡ nâng con. Con sẽ dạy kẻ bất nhân đường nẻo Chúa, và người tội lỗi sẽ trở về với Ngài.",
+    "secondReading": "Hr 5, 7-9",
+    "gospelAcclamation": "Ga 12, 26",
+    "gospelAcclamationText": "Chúa phán: “Ai phụng sự Ta, hãy theo Ta, và Ta ở đâu, thì kẻ phụng sự Ta cũng sẽ ở đó”.",
+    "gospel": "Ga 12, 20-33"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-806",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-806",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2027/03-14.json"
+}

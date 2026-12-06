@@ -3,7 +3,7 @@
   "backupSource": "https://thanhlinh.net/",
   "apiBaseUrl": "https://andrewtran03.github.io/catholic-readings-vietnamese-api",
   "bookMappingsEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/mappings/bible_books.json",
-  "maxKnownThanhlinhSlug": 805,
+  "maxKnownThanhlinhSlug": 821,
   "years": {
     "2025": {
       "count": 336,
@@ -37,18 +37,18 @@
       "gapDates": []
     },
     "2027": {
-      "count": 72,
+      "count": 88,
       "expectedDays": 365,
-      "missingCount": 293,
+      "missingCount": 277,
       "complete": false,
       "firstDate": "2027-01-01",
-      "lastDate": "2027-03-13",
+      "lastDate": "2027-03-29",
       "sources": {
-        "ktcgkpv": 13,
-        "thanhlinh": 59
+        "ktcgkpv": 20,
+        "thanhlinh": 68
       },
       "minThanhlinhSlug": 733,
-      "maxThanhlinhSlug": 805,
+      "maxThanhlinhSlug": 821,
       "gapDates": []
     }
   }

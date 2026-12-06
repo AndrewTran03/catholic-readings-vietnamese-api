@@ -1,0 +1,17 @@
+{
+  "date": "2027-03-24",
+  "monthDay": "3/24",
+  "season": "Holy Week",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Is 50, 4-9a",
+    "psalm": "Tv 68, 8-10. 21bcd-22. 31 và 33-34",
+    "psalmRefrain": "Lạy Chúa, xin nhậm lời con theo lượng cả đức từ bi, đây là lúc biểu lộ tình thương",
+    "psalmText": "Đáp: Lạy Chúa, xin nhậm lời con theo lượng cả đức từ bi, đây là lúc biểu lộ tình thương\n1. Sở dĩ vì Chúa mà con chịu nhục, và thẹn thò làm nhơ nhuốc mặt con. Con bị những người anh em coi như khách lạ, bị những người con cùng một mẹ xem như kẻ ngoại lai. Sự nhiệt tâm lo việc nhà Chúa khiến con mòn mỏi, điều tủi nhục người ta nhục mạ Chúa đổ trên mình con.\n2. Con mong chờ người cảm thương, nhưng không có, mong chờ người an ủi, nhưng chẳng thấy đâu. Cơm con ăn, chúng pha mật đắng, con khát, thì chúng cho uống dấm chua.\n2. Con sẽ xướng bài ca ngợi khen danh Chúa, và con sẽ chúc tụng Ngài với bài tri ân. Các bạn khiêm cung, hãy nhìn coi và hoan hỉ, các bạn tìm kiếm Chúa, lòng các bạn hãy hồi sinh: vì Chúa nghe những người cơ khổ, và không chê bỏ con dân của Ngài bị bắt cầm tù.",
+    "gospelAcclamationText": "Kính lạy Vua chúng con, chỉ có Ngài là Đấng thương hại đến những lỗi lầm của chúng con.",
+    "gospel": "Mt 26, 14-25"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-816",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-816",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2027/03-24.json"
+}

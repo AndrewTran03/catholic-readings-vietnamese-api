@@ -1,0 +1,19 @@
+{
+  "date": "2027-03-28",
+  "monthDay": "3/28",
+  "season": "Easter",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Cv 10, 34a. 37-43",
+    "psalm": "Tv 117, 1-2. 16ab-17. 22-23",
+    "psalmRefrain": "Đây là ngày Chúa đã lập ra, chúng ta hãy mừng rỡ hân hoan về ngày đó (c. 24).",
+    "psalmText": "Đáp: Đây là ngày Chúa đã lập ra, chúng ta hãy mừng rỡ hân hoan về ngày đó (c. 24).\n1. Hãy cảm tạ Chúa, vì Chúa hảo tâm, vì đức từ bi của Người muôn thuở. Hỡi nhà Israel, hãy xướng lên:\"Đức từ bi của Người muôn thuở\".\n2. Tay hữu Chúa đã hành động mãnh liệt, tay hữu Chúa đã cất nhắc tôi lên. Tôi không chết, nhưng tôi sẽ sống, và tôi sẽ loan truyền công cuộc của Chúa.\n3. Phiến đá mà những người thợ xây loại bỏ, đã biến nên tảng đá góc tường. Việc đó đã do Chúa làm ra, việc đó kỳ diệu trước mắt chúng ta.",
+    "secondReading": "Cl 3, 1-4",
+    "gospelAcclamation": "1 Cr 5, 7b-8a",
+    "gospelAcclamationText": "Alleluia, alleluia! - Lễ Vượt Qua của chúng ta là Đức Kitô đã hiến tế vậy chúng ta hãy mừng lễ trong Chúa. - Alleluia.",
+    "gospel": "Ga 20, 1-9"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-820",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-820",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2027/03-28.json"
+}
