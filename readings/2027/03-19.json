@@ -1,0 +1,18 @@
+{
+  "date": "2027-03-19",
+  "monthDay": "3/19",
+  "season": "Lent",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "2 Sm 7, 4-5a. 12-14a. 16",
+    "psalm": "Tv 88, 2-3. 4-5. 27 và 29",
+    "psalmRefrain": "Miêu duệ người tồn tại đến muôn đời",
+    "psalmText": "Đáp: Miêu duệ người tồn tại đến muôn đời\n1. Tôi sẽ ca ngợi tình thương của Chúa tới muôn đời; qua mọi thế hệ, miệng tôi loan truyền lòng trung thành Chúa. Vì Ngài đã phán: “Tình thương của Ta đứng vững muôn đời”; trên cõi trời cao, Ngài thiết lập lòng trung tín.\n2. Ta đã ký minh ước cùng người ta tuyển lựa, Ta đã thề cùng Đa-vít là tôi tớ của Ta rằng: “Cho tới muôn đời Ta bảo tồn miêu duệ của ngươi, và Ta thiết lập ngai báu ngươi qua muôn thế hệ”.\n3. Chính người sẽ thưa cùng Ta: “Chúa là Cha con, và Thiên Chúa là Đá Tảng cứu độ của con”. Đời đời Ta sẽ dành cho người lòng sủng ái, và lời ước Ta ký với người sẽ được mãi mãi duy trì.",
+    "secondReading": "Rm 4, 13. 16-18. 22",
+    "gospelAcclamationText": "Alleluia. Alleluia. Lạy Chúa, phúc cho những ai ngụ nơi nhà Chúa, họ sẽ khen ngợi Chúa đến muôn đời. – Alleluia.",
+    "gospel": "Mt 1, 16. 18-21. 24a"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-811",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-811",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2027/03-19.json"
+}

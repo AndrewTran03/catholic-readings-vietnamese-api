@@ -1,0 +1,17 @@
+{
+  "date": "2027-03-23",
+  "monthDay": "3/23",
+  "season": "Holy Week",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Is 49, 1-6",
+    "psalm": "Tv 70, 1-2. 3-4a. 5-6ab. 15 và 17",
+    "psalmRefrain": "Miệng con sẽ loan truyền sự Chúa công minh",
+    "psalmText": "Đáp: Miệng con sẽ loan truyền sự Chúa công minh\n1. Lạy Chúa, con tìm đến nương nhờ Ngài, xin đừng để con tủi hổ muôn đời. Theo đức công minh Chúa, xin cứu nguy và giải thoát con, xin ghé tai về bên con và giải cứu.\n2. Xin trở nên thạch động để con dung thân, và chiến luỹ vững bền hầu cứu độ con: vì Chúa là Thạch Đầu, là chiến luỹ của con.Lạy Chúa con, xin cứu con khỏi tay đứa ác.\n3. Bởi Ngài là Đấng con mong đợi, thân lạy Chúa; lạy Chúa, Ngài là hy vọng của con tự hồi thanh xuân. Ngay từ trong bụng mẹ, con đã nép mình vào Chúa, từ trong thai mẫu, Chúa là Đấng bảo vệ con.\n4. Miệng con sẽ loan truyền sự Chúa công minh, và suốt ngày kể ra ơn Ngài giúp đỡ, thực con không sao mà kể cho cùng. Lạy Chúa, Chúa đã dạy con từ hồi niên thiếu, và tới bây giờ con còn kể những sự lạ của Ngài.",
+    "gospelAcclamationText": "Kính lạy Vua chúng con, Đấng vâng lời Chúa Cha, Ngài đã bị dẫn đi để chịu đóng đinh vào thập giá, như con chiên hiền lành bị dẫn đi giết.",
+    "gospel": "Ga 13, 21-33. 36-38"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-815",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-815",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2027/03-23.json"
+}

@@ -2,17 +2,17 @@
   "date": "2027-01-15",
   "monthDay": "1/15",
   "season": "Ordinary Time",
-  "source": "thanhlinh",
+  "source": "ktcgkpv",
   "readings": {
-    "firstReading": "Hr 4, 1-5. 11",
-    "psalm": "Tv 77, 3 và 4bc. 6c-7. 8",
-    "psalmRefrain": "Chúng tôi sẽ không quên lãng những kỳ công của Chúa (c. 7c).",
-    "psalmText": "Đáp: Chúng tôi sẽ không quên lãng những kỳ công của Chúa (c. 7c).\n1. Điều mà chúng tôi đã nghe, đã biết, mà tổ tiên đã thuật lại cho chúng tôi hay, chúng tôi sẽ kể lại cho thế hệ tương lai, đó là những lời khen ngợi và quyền năng của Chúa.\n2. Để họ đứng ra và thuật lại cho con cái họ, hầu cho chúng đặt niềm hy vọng nơi Thiên Chúa, và không quên lãng những kỳ công của Người, những giới răn của Người chúng sẽ tuân theo.\n3. Và chúng đừng trở nên như tổ tiên chúng, một thế hệ khó dạy và lăng loàn, một thế hệ không có lòng ngay thẳng, và không có tâm hồn trung kiên cùng Thiên Chúa.",
+    "firstReading": "Hr 4,1-5.11",
+    "psalm": "Tv 77,3 và 4bc.6b-7.8 (Đ. x. c.7b)",
+    "psalmRefrain": "Anh em đừng lãng quên những việc Thiên Chúa làm.",
+    "psalmText": "Đáp: Anh em đừng lãng quên những việc Thiên Chúa làm.\n1. Chúng tôi từng nghe biết điều cha ông kể lại cho mình: sẽ tường thuật cho thế hệ mai sau: sự nghiệp lẫy lừng, quyền uy của Chúa.\n2. Rồi mai ngày đến lượt kể cho con cháu mình. Như vậy, chúng sẽ đặt niềm tin vào Thiên Chúa, không lãng quên những việc Chúa làm và tuân giữ lệnh Người truyền dạy:\n3. Đừng như thể cha ông, nòi ngoan cố phản loạn, nòi tâm địa thất thường, dạ bất trung cùng Chúa.",
     "gospelAcclamation": "Lc 7,16",
-    "gospelAcclamationText": "Alleluia, alleluia! – Vị ngôn sứ vĩ đại đã xuất hiện giữa chúng ta, và THIÊN CHÚA đã viếng thăm dân Người. – Alleluia.",
-    "gospel": "Mc 2, 1-12"
+    "gospelAcclamationText": "Ha-lê-lui-a. Ha-lê-lui-a. Vị ngôn sứ vĩ đại đã xuất hiện giữa chúng ta, và Thiên Chúa đã viếng thăm dân Người. Ha-lê-lui-a.",
+    "gospel": "Mc 2,1-12"
   },
-  "sourceLink": "https://thanhlinh.net/loi-chua-748",
+  "sourceLink": "https://ktcgkpv.org/readings/mass-reading",
   "thanhlinhLink": "https://thanhlinh.net/loi-chua-748",
   "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2027/01-15.json"
 }

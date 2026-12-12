@@ -2,17 +2,17 @@
   "date": "2027-01-18",
   "monthDay": "1/18",
   "season": "Ordinary Time",
-  "source": "thanhlinh",
+  "source": "ktcgkpv",
   "readings": {
-    "firstReading": "Hr 5, 1-10",
-    "psalm": "Tv 109, 1. 2. 3. 4.",
-    "psalmRefrain": "Con là Thượng tế tới muôn đời theo phẩm hàm Men-ki-xê-đê (c. 4bc).",
-    "psalmText": "Đáp: Con là Thượng tế tới muôn đời theo phẩm hàm Men-ki-xê-đê (c. 4bc).\n1.Thiên Chúa đã tuyên bố cùng Chúa tôi rằng: “Con hãy ngồi bên hữu Ta, cho tới khi Ta bắt quân thù làm bệ kê dưới chân Con”.\n2. Đức Thiên Chúa từ Si-on sẽ phô bày vương trượng quyền bính của Ngài, rằng: “Con hãy thống trị giữa quân thù”.\n3.Các thủ lãnh cùng hiện diện bên Con, ngày Con giáng sinh trong thánh thiện huy hoàng: trước rạng đông, tựa hồ sương sa, Ta đã sinh hạ ra Con”.\n4. Đức Thiên Chúa đã thề và không hối hận rằng: “Con là Thượng tế tới muôn đời theo phẩm hàm Men-ki-xê-đê”.",
+    "firstReading": "Hr 5,1-10",
+    "psalm": "Tv 109,1.2.3.4 (Đ. c.4b)",
+    "psalmRefrain": "Muôn thuở, Con là Thượng Tế theo phẩm trật Men-ki-xê-đê.",
+    "psalmText": "Đáp: Muôn thuở, Con là Thượng Tế theo phẩm trật Men-ki-xê-đê.\n1. Sấm ngôn của Đức Chúa ngỏ cùng Chúa Thượng tôi: “Bên hữu Cha đây, Con lên ngự trị, để rồi bao địch thù, Cha sẽ đặt làm bệ dưới chân con.”\n2. Từ Xi-on, Đức Chúa sẽ mở rộng quyền vương đế của Ngài: Giữa lòng địch quân, xin Ngài làm bá chủ.\n3. Đức Chúa phán bảo rằng: “Ngày đăng quang con nắm quyền thủ lãnh, vẻ huy hoàng rực rỡ tựa thần linh. Ngay trước lúc hừng đông xuất hiện, tự lòng Cha, Cha đã sinh ra Con.”\n4. Đức Chúa đã một lần thề ước, Người sẽ chẳng rút lời, rằng: “Muôn thuở, Con là Thượng Tế theo phẩm trật Men-ki-xê-đê.”",
     "gospelAcclamation": "Hr 4,12",
-    "gospelAcclamationText": "Alleluia, alleluia! – Lời THIÊN CHÚA là lời sống động và hữu hiệu, lời đó phê phán tâm tình cũng như tư tưởng của lòng người. – Alleluia.",
-    "gospel": "Mc 2, 18-22"
+    "gospelAcclamationText": "Ha-lê-lui-a. Ha-lê-lui-a. Lời Thiên Chúa là lời sống động và hữu hiệu, lời đó phê phán tâm tình cũng như tư tưởng của lòng người. Ha-lê-lui-a.",
+    "gospel": "Mc 2,18-22"
   },
-  "sourceLink": "https://thanhlinh.net/loi-chua-751",
+  "sourceLink": "https://ktcgkpv.org/readings/mass-reading",
   "thanhlinhLink": "https://thanhlinh.net/loi-chua-751",
   "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2027/01-18.json"
 }

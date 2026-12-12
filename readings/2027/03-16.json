@@ -1,0 +1,17 @@
+{
+  "date": "2027-03-16",
+  "monthDay": "3/16",
+  "season": "Lent",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Ds 21, 4-9",
+    "psalm": "Tv 101, 2-3. 16-18. 19-21",
+    "psalmRefrain": "Lạy Chúa, xin nhậm lời con cầu nguyện, và cho tiếng con kêu lên tới Chúa",
+    "psalmText": "Đáp: Lạy Chúa, xin nhậm lời con cầu nguyện, và cho tiếng con kêu lên tới Chúa\n1. Lạy Chúa, xin nhậm lời con cầu nguyện, và cho tiếng con kêu lên tới Chúa. Xin Chúa đừng ẩn giấu thánh nhan, trong ngày con phải phiền muộn. Xin Chúa lắng tai nghe con, khi con cầu nguyện, Chúa mau nhậm lời.\n2. Lạy Chúa, muôn dân sẽ kính tôn danh thánh Chúa, và mọi vua trên địa cầu sẽ quý trọng vinh quang Ngài; khi Chúa sẽ tái lập Si-on, Ngài xuất hiện trong vinh quang xán lạn; Ngài sẽ đoái nghe lời nguyện kẻ túng nghèo, và không chê lời họ kêu van.\n3. Những điều này được ghi lại cho thế hệ mai sau, và dân tộc được tác tạo sẽ ca tụng Thiên Chúa. Từ thánh điện cao sang Chúa đã đoái nhìn, từ trời cao Chúa đã ngó xuống trần thế, để nghe tiếng than khóc của tù nhân, để giải thoát kẻ bị lên án tử.",
+    "gospelAcclamationText": "Hạt giống là lời Thiên Chúa, Chúa Kitô là người gieo giống; tất cả những ai đến với Ngài sẽ được sống đời đời.",
+    "gospel": "Ga 8, 21-30"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-808",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-808",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2027/03-16.json"
+}
