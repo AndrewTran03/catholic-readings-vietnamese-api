@@ -64,6 +64,21 @@
  * @property {AdditionalMass[]} [additionalMasses]
  */
 
+/**
+ * @typedef {Object} YearManifestEntry
+ * @property {number} count
+ * @property {number} expectedDays
+ * @property {number} missingCount
+ * @property {boolean} complete
+ * @property {string} [firstDate]
+ * @property {string} [lastDate]
+ */
+
+/**
+ * @typedef {Object} ReadingsIndexManifest
+ * @property {Record<string, YearManifestEntry>} [years]
+ */
+
 /** @type {HTMLInputElement} */
 const dateInput = document.getElementById("reading-date");
 
@@ -89,7 +104,14 @@ const dateRangeEl = document.getElementById("date-range");
  * @type {Array<[string, string, string, string, string, string]>}
  */
 const READING_SLOTS = [
-  ["Bài Đọc I", "Đáp Ca", "firstReading", "firstReadingText", "psalm", "psalmText"],
+  [
+    "Bài Đọc I",
+    "Đáp Ca",
+    "firstReading",
+    "firstReadingText",
+    "psalm",
+    "psalmText",
+  ],
   [
     "Bài Đọc II",
     "Đáp Ca II",
@@ -154,6 +176,16 @@ function escapeHtml(text) {
 }
 
 /**
+ * Returns true when `value` is a non-empty string.
+ *
+ * @param {unknown} value
+ * @returns {value is string}
+ */
+function hasText(value) {
+  return typeof value === "string" && value.length > 0;
+}
+
+/**
  * Renders a collapsible full-text reading block when text content is present.
  *
  * @param {string | undefined} text
@@ -161,7 +193,7 @@ function escapeHtml(text) {
  * @returns {string}
  */
 function renderCollapsibleText(text, label) {
-  if (!text) return "";
+  if (!hasText(text)) return "";
   return `<details class="reading-details"><summary>${escapeHtml(label)}</summary><div class="reading-block">${escapeHtml(text)}</div></details>`;
 }
 
@@ -173,39 +205,39 @@ function renderCollapsibleText(text, label) {
  */
 function renderReadingsBlock(readings) {
   /** @type {Record<string, unknown>} */
-  const flat = { ...readings, ...(readings.additionalReadings || {}) };
+  const flat = { ...readings, ...(readings.additionalReadings ?? {}) };
 
   const readingsHtml = READING_SLOTS.map(
     ([rLabel, pLabel, rKey, rtKey, pKey, ptKey]) => {
       let chunk = "";
-      if (flat[rKey]) {
+      if (hasText(flat[rKey])) {
         chunk += `<p><strong>${rLabel}:</strong> ${escapeHtml(flat[rKey])}</p>`;
       }
-      if (flat[rtKey]) {
-        chunk += renderCollapsibleText(String(flat[rtKey]), `Read ${rLabel}`);
+      if (hasText(flat[rtKey])) {
+        chunk += renderCollapsibleText(flat[rtKey], `Read ${rLabel}`);
       }
-      if (flat[pKey]) {
+      if (hasText(flat[pKey])) {
         chunk += `<p><strong>${pLabel}:</strong> ${escapeHtml(flat[pKey])}</p>`;
       }
-      if (flat[ptKey]) {
+      if (hasText(flat[ptKey])) {
         chunk += `<div class="psalm-block">${escapeHtml(flat[ptKey])}</div>`;
       }
       return chunk;
     },
   ).join("");
 
-  const epistleHtml = flat.epistle
-    ? `<p><strong>Bài Đọc Thánh Thư:</strong> ${escapeHtml(flat.epistle)}</p>${renderCollapsibleText(flat.epistleText ? String(flat.epistleText) : undefined, "Read Bài Đọc Thánh Thư")}`
+  const epistleHtml = hasText(flat.epistle)
+    ? `<p><strong>Bài Đọc Thánh Thư:</strong> ${escapeHtml(flat.epistle)}</p>${renderCollapsibleText(hasText(flat.epistleText) ? flat.epistleText : undefined, "Read Bài Đọc Thánh Thư")}`
     : "";
 
   const acclHtml =
-    flat.gospelAcclamation || flat.gospelAcclamationText
-      ? `<p><strong>Tung Hô Tin Mừng${flat.gospelAcclamation ? ` (${escapeHtml(flat.gospelAcclamation)})` : ""}:</strong></p><div class="psalm-block">${escapeHtml(flat.gospelAcclamationText || "")}</div>`
+    hasText(flat.gospelAcclamation) || hasText(flat.gospelAcclamationText)
+      ? `<p><strong>Tung Hô Tin Mừng${hasText(flat.gospelAcclamation) ? ` (${escapeHtml(flat.gospelAcclamation)})` : ""}:</strong></p><div class="psalm-block">${escapeHtml(flat.gospelAcclamationText ?? "")}</div>`
       : "";
 
   const gospelHtml = `
-    <p><strong>Phúc Âm:</strong> ${escapeHtml(flat.gospel || "—")}</p>
-    ${renderCollapsibleText(flat.gospelText ? String(flat.gospelText) : undefined, "Read Phúc Âm")}
+    <p><strong>Phúc Âm:</strong> ${escapeHtml(flat.gospel ?? "—")}</p>
+    ${renderCollapsibleText(hasText(flat.gospelText) ? flat.gospelText : undefined, "Read Phúc Âm")}
   `;
 
   return `${readingsHtml}${epistleHtml}${acclHtml}${gospelHtml}`;
@@ -221,7 +253,7 @@ function renderReadingsBlock(readings) {
 async function loadReadings() {
   /** @type {string} */
   const val = dateInput.value;
-  if (!val) {
+  if (!hasText(val)) {
     return;
   }
 
@@ -246,20 +278,20 @@ async function loadReadings() {
     rawJsonEl.textContent = JSON.stringify(data, null, 2);
 
     /** @type {ReadingsContent} */
-    const r = data.readings || {};
-    const additionalMassesHtml = (data.additionalMasses || [])
+    const r = data.readings ?? {};
+    const additionalMassesHtml = (data.additionalMasses ?? [])
       .map(
         (mass) => `
           <details class="reading-details additional-mass">
             <summary>${escapeHtml(mass.name)}</summary>
-            <div class="additional-mass-body">${renderReadingsBlock(mass.readings || {})}</div>
+            <div class="additional-mass-body">${renderReadingsBlock(mass.readings ?? {})}</div>
           </details>
         `,
       )
       .join("");
 
-    const verifyUrl = data.thanhlinhLink || data.sourceLink;
-    const verifyHtml = verifyUrl
+    const verifyUrl = data.thanhlinhLink ?? data.sourceLink;
+    const verifyHtml = hasText(verifyUrl)
       ? `<p><a href="${escapeHtml(verifyUrl)}" target="_blank" rel="noopener">Verify source</a></p>`
       : "";
 
@@ -309,37 +341,50 @@ function formatDisplayDate(isoDate) {
  */
 async function loadDateRange() {
   try {
+    /** @type {Response} */
     const res = await fetch("./readings/index.json");
     if (!res.ok) {
       throw new Error(`HTTP ${res.status}`);
     }
+    /** @type {ReadingsIndexManifest} */
     const manifest = await res.json();
-    const yearEntries = Object.values(manifest.years || {});
+    /** @type {YearManifestEntry[]} */
+    const yearEntries = Object.values(manifest.years ?? {});
+    /** @type {string[]} */
     const firstDates = yearEntries
       .map((y) => y.firstDate)
-      .filter(Boolean)
+      .filter(hasText)
       .sort();
+    /** @type {string[]} */
     const lastDates = yearEntries
       .map((y) => y.lastDate)
-      .filter(Boolean)
+      .filter(hasText)
       .sort();
 
-    if (firstDates.length && lastDates.length) {
+    if (firstDates.length > 0 && lastDates.length > 0) {
+      /** @type {string} */
       const minDate = firstDates[0];
+      /** @type {string} */
       const maxDate = lastDates[lastDates.length - 1];
       dateInput.min = minDate;
       dateInput.max = maxDate;
-      if (dateRangeEl) {
+
+      if (dateRangeEl !== null) {
         dateRangeEl.textContent = `${formatDisplayDate(minDate)} to ${formatDisplayDate(maxDate)}`;
       }
+
       // Clamp initial selection into the available range if today is outside it.
-      if (dateInput.value < minDate) dateInput.value = minDate;
-      if (dateInput.value > maxDate) dateInput.value = maxDate;
-    } else if (dateRangeEl) {
+      if (dateInput.value < minDate) {
+        dateInput.value = minDate;
+      }
+      if (dateInput.value > maxDate) {
+        dateInput.value = maxDate;
+      }
+    } else if (dateRangeEl !== null) {
       dateRangeEl.textContent = "No readings published yet";
     }
   } catch {
-    if (dateRangeEl) {
+    if (dateRangeEl !== null) {
       dateRangeEl.textContent = "01-29-2025 onward";
     }
   }
