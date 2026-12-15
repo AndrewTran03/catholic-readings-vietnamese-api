@@ -1,4 +1,4 @@
-# `Catholic Readings Vietnamese` API
+# `Catholic Readings Vietnamese` API (`CRVA`)
 
 ⭐️ `Front (Landing)` Page (🏡): [`https://andrewtran03.github.io/catholic-readings-vietnamese-api/`](https://andrewtran03.github.io/catholic-readings-vietnamese-api) ⭐️
 
