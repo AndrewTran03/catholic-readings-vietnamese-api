@@ -2,17 +2,19 @@
   "date": "2026-11-30",
   "monthDay": "11/30",
   "season": "Advent",
-  "source": "ktcgkpv",
+  "source": "thanhlinh",
   "readings": {
-    "firstReading": "Rm 10,9-18",
-    "psalm": "Tv 18A,2-3.4-5ab (Đ. x. c.5a)",
-    "psalmRefrain": "Tiếng các ngài đã vang dội khắp hoàn cầu.",
-    "psalmText": "Đáp: Tiếng các ngài đã vang dội khắp hoàn cầu.\n1. Trời xanh tường thuật vinh quang Thiên Chúa, không trung loan báo việc tay Người làm. Ngày qua mách bảo cho ngày tới, đêm này kể lại với đêm kia.\n2. Chẳng một lời một lẽ, chẳng nghe thấy âm thanh, mà tiếng vang đã dội khắp hoàn cầu và thông điệp loan đi tới chân trời góc biển.",
-    "gospelAcclamation": "Mt 4,19",
-    "gospelAcclamationText": "Ha-lê-lui-a. Ha-lê-lui-a. Chúa nói: Các anh hãy theo tôi, tôi sẽ làm cho các anh thành những kẻ lưới người như lưới cá. Ha-lê-lui-a.",
-    "gospel": "Mt 4,18-22"
+    "firstReading": "Rm 10, 9-18",
+    "firstReadingText": "\"Lòng tin có là nhờ nghe, còn nghe thì dựa vào lời Đức Kitô\".\nTrích thư Thánh Phaolô Tông đồ gửi tín hữu Rôma.\nNếu miệng ngươi tuyên xưng Đức Giêsu là Chúa và lòng ngươi tin rằng Thiên Chúa đã cho Người từ cõi chết sống lại, thì ngươi sẽ được rỗi. Quả thế, tin trong lòng thì sẽ được công chính, tuyên xưng ngoài miệng sẽ được cứu rỗi.\nNhưng người ta kêu cầu thế nào được với Đấng mà họ không tin? Hoặc làm sao họ tin được Đấng họ không nghe nói tới? Nhưng nghe thế nào được, nếu không có người rao giảng? Mà rao giảng thế nào được, nếu không được ai sai đi? Như có lời chép rằng:\"Cao quý thay chân những người rao giảng sự bình an, rao giảng tin lành!\"Nhưng không phải mọi người đều suy phục Tin Mừng cả đâu. Vì Isaia nói rằng:\"Lạy Chúa, nào có ai tin lời chúng con rao giảng?\"\nVậy lòng tin có là nhờ nghe, còn nghe thì dựa vào lời Đức Kitô. Nhưng tôi xin hỏi: Phải chăng họ đã không được nghe đến? Quả thật, tiếng của những vị đó đã vang dội ra khắp địa cầu, và lời của những đấng ấy được truyền đến tận cùng thế giới.\nĐó là lời Chúa.",
+    "psalm": "Tv 18, 2-3. 4-5",
+    "psalmRefrain": "Tiếng chúng đã vang cùng trái đất. (c. 5a).",
+    "psalmText": "Đáp: Tiếng chúng đã vang cùng trái đất. (c. 5a).\n1. Trời xanh tường thuật vinh quang Thiên Chúa, thanh không kể ra sự nghiệp của Người. Ngày này nhắc nhủ cho ngày khác, đêm này truyền tụng cho đêm kia.\n2. Đây không phải lời cũng không phải tiếng, mà âm thanh chúng không thể lọt tai. Nhưng tiếng chúng đã vang cùng trái đất, và lời chúng truyền ra khắp cõi địa cầu.",
+    "gospelAcclamation": "Ga 9, 19",
+    "gospelAcclamationText": "Alleluia, alleluia! - Chúa phán:\"Các ngươi hãy theo Ta; Ta sẽ làm cho các ngươi trở thành những ngư phủ lưới người ta\". - Alleluia.",
+    "gospel": "Mt 4, 18-22",
+    "gospelText": "\"Các ông bỏ lưới mà đi theo Người\".\nTin Mừng Chúa Giêsu Kitô theo Thánh Matthêu.\nKhi ấy, nhân lúc Chúa Giêsu đi dọc theo bờ biển Galilêa, Người thấy hai anh em là Simon, cũng gọi là Phêrô, và Anrê, em ông, cả hai đang thả lưới dưới biển, vì hai ông là ngư phủ. Người bảo hai ông rằng:\"Các ngươi hãy theo Ta, Ta sẽ làm cho các ngươi trở thành những ngư phủ lưới người ta\". Lập tức hai ông bỏ lưới đó mà theo Người. Đi xa hơn một đỗi, Người lại thấy hai anh em khác là Giacôbê con ông Giêbêđê, và Gioan em ông đang vá lưới trong thuyền với cha là Giêbêđê. Người cũng gọi hai ông. Lập tức hai ông bỏ lưới và cha mình mà đi theo Người.\nĐó là lời Chúa."
   },
-  "sourceLink": "https://ktcgkpv.org/readings/mass-reading",
+  "sourceLink": "https://thanhlinh.net/loi-chua-701",
   "thanhlinhLink": "https://thanhlinh.net/loi-chua-701",
   "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/11-30.json"
 }
