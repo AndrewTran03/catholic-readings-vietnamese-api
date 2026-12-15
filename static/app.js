@@ -50,6 +50,9 @@ const cardEl = document.getElementById("rendered-card");
 /** @type {HTMLElement} */
 const rawJsonEl = document.getElementById("raw-json");
 
+/** @type {HTMLElement | null} */
+const dateRangeEl = document.getElementById("date-range");
+
 /**
  * Escapes special HTML characters (`&`, `<`, `>`) to prevent XSS when injecting text into `innerHTML`.
  *
@@ -188,6 +191,62 @@ function getTodayLocalDate() {
   return `${year}-${month}-${day}`;
 }
 
+/**
+ * Formats an ISO date (`YYYY-MM-DD`) as `MM-DD-YYYY`.
+ *
+ * @param {string} isoDate
+ * @returns {string}
+ */
+function formatDisplayDate(isoDate) {
+  const [year, month, day] = isoDate.split("-");
+  return `${month}-${day}-${year}`;
+}
+
+/**
+ * Loads `./readings/index.json` (generated from the `readings/` directory) to
+ * dynamically populate the supported date range and constrain `<input type="date">`.
+ *
+ * @async
+ * @returns {Promise<void>}
+ */
+async function loadDateRange() {
+  try {
+    const res = await fetch("./readings/index.json");
+    if (!res.ok) {
+      throw new Error(`HTTP ${res.status}`);
+    }
+    const manifest = await res.json();
+    const yearEntries = Object.values(manifest.years || {});
+    const firstDates = yearEntries
+      .map((y) => y.firstDate)
+      .filter(Boolean)
+      .sort();
+    const lastDates = yearEntries
+      .map((y) => y.lastDate)
+      .filter(Boolean)
+      .sort();
+
+    if (firstDates.length && lastDates.length) {
+      const minDate = firstDates[0];
+      const maxDate = lastDates[lastDates.length - 1];
+      dateInput.min = minDate;
+      dateInput.max = maxDate;
+      if (dateRangeEl) {
+        dateRangeEl.textContent = `${formatDisplayDate(minDate)} to ${formatDisplayDate(maxDate)}`;
+      }
+      // Clamp initial selection into the available range if today is outside it.
+      if (dateInput.value < minDate) dateInput.value = minDate;
+      if (dateInput.value > maxDate) dateInput.value = maxDate;
+    } else if (dateRangeEl) {
+      dateRangeEl.textContent = "No readings published yet";
+    }
+  } catch {
+    if (dateRangeEl) {
+      dateRangeEl.textContent = "01-29-2025 onward";
+    }
+  }
+}
+
 dateInput.value = getTodayLocalDate();
 fetchBtn.addEventListener("click", loadReadings);
-loadReadings();
+loadDateRange().then(loadReadings);
