@@ -2,18 +2,18 @@
   "date": "2027-01-17",
   "monthDay": "1/17",
   "season": "Ordinary Time",
-  "source": "thanhlinh",
+  "source": "ktcgkpv",
   "readings": {
-    "firstReading": "1 Sm 3, 3b-10. 19",
-    "psalm": "Tv 39, 2 và 4ab. 7-8a. 8b-9. 10",
-    "psalmRefrain": "Lạy Chúa, này con xin đến để thực thi ý Chúa",
-    "psalmText": "Đáp: Lạy Chúa, này con xin đến để thực thi ý Chúa\n1. Con đã cậy trông, con đã cậy trông ở Chúa, Ngài đã nghiêng mình về bên con, Ngài đã đặt trong miệng con một bài ca mới, bài ca mừng Thiên Chúa chúng ta.\n2. không đòi hỏi lễ toàn thiêu và lễ đền tội, bấy giờ con đã thưa: “Này con xin đến”.\n3. Như trong quyển vàng đã chép về con: lạy Chúa, con sung sướng thực thi ý Chúa, và pháp luật của Chúa ghi tận đáy lòng con.\n4. Con đã loan truyền đức công minh Chúa trong Đại Hội, thực con đã chẳng ngậm môi, lạy Chúa, Chúa biết rồi.",
-    "secondReading": "1 Cr 6, 13c-15a, 17-20",
-    "gospelAcclamation": "Ga 1:41, 17b",
-    "gospelAcclamationText": "Alleluia, alleluia! – Chúng tôi đã gặp Đấng Mê-si-a, nghĩa là Đấng Ki-tô, ân sủng và sự thật thì nhờ Người mà có. – Alleluia.",
-    "gospel": "Ga 1, 35-42"
+    "firstReading": "1 Sm 3,3b-10.19",
+    "psalm": "Tv 39,2 và 4ab.7-8a.8b-9.10 (Đ. c.8a và c.9a)",
+    "psalmRefrain": "Lạy Chúa, này con xin đến để thực thi ý Ngài.",
+    "psalmText": "Đáp: Lạy Chúa, này con xin đến để thực thi ý Ngài.\n1. Tôi đã hết lòng trông đợi Chúa, Người nghiêng mình xuống và nghe tiếng tôi kêu. Chúa cho miệng tôi hát bài ca mới, bài ca tụng Thiên Chúa chúng ta.\n2. Chúa chẳng thích gì tế phẩm và lễ vật, nhưng đã mở tai con; lễ toàn thiêu và lễ xá tội, Chúa không đòi, con liền thưa: “Này con xin đến!\n3. Trong sách có lời chép về con rằng: con thích làm theo thánh ý, và ấp ủ luật Chúa trong lòng, lạy Thiên Chúa của con.\n4. Đức công chính của Ngài, con loan truyền giữa lòng đại hội; lạy Chúa, Ngài từng biết: con đâu có ngậm miệng làm thinh.",
+    "secondReading": "1 Cr 6,13c-15a.17-20",
+    "gospelAcclamation": "Ga 1,41.17b",
+    "gospelAcclamationText": "Ha-lê-lui-a. Ha-lê-lui-a. Chúng tôi đã gặp Đấng Mê-si-a, nghĩa là Đấng Ki-tô, ân sủng và sự thật thì nhờ Người mà có. Ha-lê-lui-a.",
+    "gospel": "Ga 1,35-42"
   },
-  "sourceLink": "https://thanhlinh.net/loi-chua-750",
+  "sourceLink": "https://ktcgkpv.org/readings/mass-reading",
   "thanhlinhLink": "https://thanhlinh.net/loi-chua-750",
   "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2027/01-17.json"
 }

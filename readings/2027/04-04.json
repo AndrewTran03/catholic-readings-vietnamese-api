@@ -1,0 +1,19 @@
+{
+  "date": "2027-04-04",
+  "monthDay": "4/4",
+  "season": "Easter",
+  "source": "thanhlinh",
+  "readings": {
+    "firstReading": "Cv 4, 32-35",
+    "psalm": "Tv 117, 2-4. 16ab -18. 22-24",
+    "psalmRefrain": "Hãy cảm tạ Chúa, vì Chúa hảo tâm, vì đức từ bi của Người muôn thuở",
+    "psalmText": "Đáp: Hãy cảm tạ Chúa, vì Chúa hảo tâm, vì đức từ bi của Người muôn thuở\nXướng: Hỡi nhà Ít-ra-en, hãy xướng lên: “Đức từ bi của Người muôn thuở”. Hỡi nhà A-ha-ron, hãy xướng lên: “Đức từ bi của Người muôn thuở”. Hỡi những người tôn sợ Chúa, hãy xướng lên: “Đức từ bi của Người muôn thuở”.\nXướng: Tay hữu Chúa đã cất nhắc tôi lên, tay hữu Chúa đã hành động mãnh liệt. Tôi không chết, nhưng tôi sẽ sống, và tôi sẽ loan truyền công cuộc của Chúa. Chúa sửa trị, Chúa sửa trị tôi, nhưng Người đã không nạp tôi cho tử thần.\nXướng: Phiến đá mà những người thợ xây loại bỏ, đã biến nên tảng đá góc tường. Việc đó đã do Chúa làm ra, việc đó kỳ diệu trước mắt chúng ta. Đây là ngày Chúa đã thực hiện, chúng ta hãy mừng rỡ hân hoan về ngày đó.",
+    "secondReading": "1 Ga 5, 1-6",
+    "gospelAcclamation": "Ga 20, 29",
+    "gospelAcclamationText": "Alleluia, alleluia! – Chúa phán: “Tô-ma, vì con đã xem thấy Thầy, nên con đã tin. Phúc cho những ai đã không thấy mà tin”. – Alleluia.",
+    "gospel": "Ga 20, 19-31"
+  },
+  "sourceLink": "https://thanhlinh.net/loi-chua-827",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-827",
+  "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2027/04-04.json"
+}

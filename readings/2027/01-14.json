@@ -2,17 +2,17 @@
   "date": "2027-01-14",
   "monthDay": "1/14",
   "season": "Ordinary Time",
-  "source": "thanhlinh",
+  "source": "ktcgkpv",
   "readings": {
-    "firstReading": "Hr 3, 7-14",
-    "psalm": "Tv 94, 6-7. 8-9. 10-11.",
-    "psalmRefrain": "Ước chi hôm nay các ngươi nghe tiếng Ta: các ngươi đừng cứng lòng (c. 8).",
-    "psalmText": "Đáp: Ước chi hôm nay các ngươi nghe tiếng Ta: các ngươi đừng cứng lòng (c. 8).\n1. Hãy tiến lên, cúc cung bái và sụp lạy, hãy quỳ gối trước nhan Chúa, Đấng tạo thành ta. Vì chính Người là Thiên Chúa của ta, và ta là dân Người chăn dẫn, là đoàn chiên thuộc ở tay Người.\n2. Ước chi hôm nay các bạn nghe tiếng Người: Đừng cứng lòng như ở Mê-ri-ba, như hôm ở Ma-sa, trong khu rừng vắng, nơi mà cha ông các ngươi đã thử thách Ta, họ đã thử Ta mặc dầu đã thấy công cuộc của Ta.\n3. Ròng rã bốn chục năm, dòng giống này thực Ta đã ngán, khiến Ta thốt ra: dân lạc tâm địa chính thị bọn này, và bọn này không hiểu biết đường lối của Ta. Bởi thế, Ta đã thề trong cơn thịnh nộ: không khi nào chúng sẽ vào chốn nghỉ an Ta!",
+    "firstReading": "Hr 3,7-14",
+    "psalm": "Tv 94,6-7a.7b-9.10-11 (Đ. c.7b và 8a)",
+    "psalmRefrain": "Ngày hôm nay, ước gì anh em nghe tiếng Chúa! Người phán: Các ngươi chớ cứng lòng.",
+    "psalmText": "Đáp: Ngày hôm nay, ước gì anh em nghe tiếng Chúa! Người phán: Các ngươi chớ cứng lòng.\n1. Hãy vào đây ta cúi mình phủ phục, quỳ trước tôn nhan Chúa là Đấng dựng nên ta. Bởi chính Người là Thiên Chúa ta thờ, còn ta là dân Người lãnh đạo, là đoàn chiên tay Người dẫn dắt.\n2. Ngày hôm nay, ước gì anh em nghe tiếng Chúa! Người phán: Các ngươi chớ cứng lòng như tại Mê-ri-ba, như ngày ở Ma-xa trong sa mạc, nơi tổ phụ các ngươi đã từng thách thức và dám thử thách Ta, dù đã thấy những việc Ta làm.\n3. Suốt bốn mươi năm, dòng giống này làm Ta chán ngán, Ta đã nói: Đây là dân tâm hồn lầm lạc, chúng nào biết đến đường lối của Ta, nên Ta mới thịnh nộ thề rằng: Chúng sẽ không được vào chốn yên nghỉ của Ta.",
     "gospelAcclamation": "x. Mt 4,23",
-    "gospelAcclamationText": "Alleluia. Alleluia. Đức Giê-su rao giảng Tin Mừng Nước Trời, và chữa hết mọi kẻ bệnh hoạn tật nguyền trong dân. Alleluia.",
-    "gospel": "Mc 1, 40-45"
+    "gospelAcclamationText": "Ha-lê-lui-a. Ha-lê-lui-a. Đức Giê-su rao giảng Tin Mừng Nước Trời, và chữa hết mọi kẻ bệnh hoạn tật nguyền trong dân. Ha-lê-lui-a.",
+    "gospel": "Mc 1,40-45"
   },
-  "sourceLink": "https://thanhlinh.net/loi-chua-747",
+  "sourceLink": "https://ktcgkpv.org/readings/mass-reading",
   "thanhlinhLink": "https://thanhlinh.net/loi-chua-747",
   "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2027/01-14.json"
 }

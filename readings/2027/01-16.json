@@ -2,17 +2,17 @@
   "date": "2027-01-16",
   "monthDay": "1/16",
   "season": "Ordinary Time",
-  "source": "thanhlinh",
+  "source": "ktcgkpv",
   "readings": {
-    "firstReading": "Hr 4, 12-16",
-    "psalm": "Tv 18, 8. 9. 10. 15",
-    "psalmRefrain": "Lạy Chúa, lời Chúa là thần trí và là sự sống (Ga 6, 64b).",
-    "psalmText": "Đáp: Lạy Chúa, lời Chúa là thần trí và là sự sống (Ga 6, 64b).\n1. Luật pháp Chúa toàn thiện, bồi bổ tâm linh; chỉ thị Chúa cố định, phá ngu kẻ dốt.\n2. Giới răn Chúa chánh trực, làm hoan lạc tâm can; mệnh lệnh Chúa trong ngời, sáng soi con mắt.\n3. Lòng tôn sợ Chúa thuần khiết, còn mãi muôn đời; phán quyết của Chúa chân thật, công minh hết thảy..\n4. Xin Chúa nhậm những lời miệng con công bố, và sự lòng con suy gẫm trước thiên nhan, lạy Chúa là Đá Tảng, là Đấng Cứu Chuộc con.",
+    "firstReading": "Hr 4,12-16",
+    "psalm": "Tv 18B,8.9.10.15 (Đ. x. Ga 6,63c)",
+    "psalmRefrain": "Lạy Chúa, Lời Chúa là thần khí và là sự sống.",
+    "psalmText": "Đáp: Lạy Chúa, Lời Chúa là thần khí và là sự sống.\n1. Luật pháp Chúa quả là hoàn thiện, bổ sức cho tâm hồn. Thánh ý Chúa thật là vững chắc, cho người dại nên khôn.\n2. Huấn lệnh Chúa hoàn toàn ngay thẳng, làm hoan hỷ cõi lòng. Mệnh lệnh Chúa xiết bao minh bạch, cho đôi mắt rạng ngời.\n3. Lòng kính sợ Chúa luôn trong trắng, tồn tại đến muôn đời. Quyết định Chúa phù hợp chân lý, hết thảy đều công minh.\n4. Lạy Chúa là núi đá cho con trú ẩn, là Đấng cứu chuộc con, cúi xin Ngài vui nhận bấy nhiêu lời miệng lưỡi thân thưa, và bao tiếng lòng con thầm thĩ mong được thấu đến Ngài.",
     "gospelAcclamation": "Lc 4,18",
-    "gospelAcclamationText": "Alleluia, alleluia! – CHÚA đã sai tôi đi loan báo Tin Mừng cho kẻ nghèo hèn, công bố cho kẻ bị giam cầm biết họ được tha. – Alleluia.",
-    "gospel": "Mc 2, 13-17"
+    "gospelAcclamationText": "Ha-lê-lui-a. Ha-lê-lui-a. Chúa đã sai tôi đi loan báo Tin Mừng cho kẻ nghèo hèn, công bố cho kẻ bị giam cầm biết họ được tha. Ha-lê-lui-a.",
+    "gospel": "Mc 2,13-17"
   },
-  "sourceLink": "https://thanhlinh.net/loi-chua-749",
+  "sourceLink": "https://ktcgkpv.org/readings/mass-reading",
   "thanhlinhLink": "https://thanhlinh.net/loi-chua-749",
   "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2027/01-16.json"
 }
