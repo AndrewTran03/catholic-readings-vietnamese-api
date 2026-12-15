@@ -8,6 +8,14 @@ Free static JSON REST API for daily Vietnamese Catholic Mass readings hosted on 
 - **Backup & full-year source:** [thanhlinh.net](https://thanhlinh.net/) — full-year coverage, far-future lookahead beyond `+45` days, Holy Saturday / Easter Vigil, and Vietnam-vs-US divergence days.
 - **Stack:** Python (`requests` + `beautifulsoup4` only — no Playwright or database tooling).
 
+## Contributors (Built to Supplement the [`Mass-Handout`](https://github.com/thatswhatsimonsaid/MassHandout) Initiative)
+
+- **Project Lead (and Ủy Viên `Ban Phụng Vụ`):** `Tr. Simon Nguyen`
+- **Software Development (Technical):** `Tr. Andrew Tran` (**`Tech-Lead`**)
+- **Consultants:**
+  - **Ủy Viên `Ban Ơn Gọi`:** `Tr. Dan Dinh`
+  - (And) All members of `Ban Chấp Hành Trung Ương (BCHTU) Ban Phụng Vụ`
+
 ## Endpoints
 
 Base URL: `https://andrewtran03.github.io/catholic-readings-vietnamese-api/`
