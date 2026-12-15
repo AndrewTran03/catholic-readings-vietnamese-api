@@ -34,7 +34,8 @@ pip install -r requirements.txt
 | `README.md` | Project overview, API endpoints, and contributor details |
 | `GITHUB_PAGES_SETUP.md` | GitHub Pages deployment and hosting setup guide |
 | `pyproject.toml` | `ruff` formatting/linting and `pytest` configuration |
-| `Makefile` | Local shortcuts for formatting, linting, testing, and cleanup |
+| `Makefile` | Local shortcuts for formatting, linting, testing, validation, promotion, and cleanup |
+| `Makefile.tools` | Downloads `.bin/gitversion` for automated semantic version tagging |
 | `requirements.txt` | Pinned Python runtime and dev dependencies |
 | `index.html` | Root entry point for the GitHub Pages landing page |
 | `static/front-page.html` | Landing page HTML template |
@@ -48,7 +49,7 @@ pip install -r requirements.txt
 | `mappings/bible_books.json` | 73-book crosswalk mapping (`USCCB`, `ktcgkpv`, `thanhlinh`) |
 | `readings/index.json` | Coverage manifest of available reading dates |
 | `readings/{YYYY}/{MM-DD}.json` | Static daily Mass reading JSON endpoints |
-| `.github/workflows/ci.yml` | CI workflow for formatting, linting, tests, and validation |
+| `.github/workflows/ci.yml` | CI & release pipeline (PR format/lint/tests/validation; `main` format/lint, change detection, and tag/release promotion) |
 | `.github/workflows/update-readings.yml` | Scheduled workflow to sync upcoming readings |
 
 ---
@@ -76,9 +77,15 @@ make test
 PYTHONPATH=. pytest -v
 
 # Validate generated readings schema & data integrity
-PYTHONPATH=. python src/validate.py
+make validate
 
-# Remove local .venv
+# Download local CI/release tools (.bin/gitversion)
+make tools
+
+# Bump semantic version tag locally (run automatically in CI on merge to main)
+make promote
+
+# Remove local .venv and .bin/
 make clean
 ```
 
