@@ -21,7 +21,8 @@ AI Agent Context for `catholic-readings-vietnamese-api` (CRVA) — a free static
 | `README.md` | Project overview, API endpoints, and contributor details |
 | `GITHUB_PAGES_SETUP.md` | GitHub Pages deployment and hosting setup guide |
 | `pyproject.toml` | `ruff` formatting/linting and `pytest` configuration |
-| `Makefile` | Local shortcuts for formatting, linting, testing, and cleanup |
+| `Makefile` | Local shortcuts for formatting, linting, testing, validation, promotion, and cleanup |
+| `Makefile.tools` | Downloads `.bin/gitversion` for automated semantic version tagging |
 | `requirements.txt` | Pinned Python runtime and dev dependencies |
 | `index.html` | Root entry point for the GitHub Pages landing page |
 | `static/front-page.html` | Landing page HTML template |
@@ -35,12 +36,12 @@ AI Agent Context for `catholic-readings-vietnamese-api` (CRVA) — a free static
 | `mappings/bible_books.json` | 73-book crosswalk mapping (`USCCB`, `ktcgkpv`, `thanhlinh`) |
 | `readings/index.json` | Coverage manifest of available reading dates |
 | `readings/{YYYY}/{MM-DD}.json` | Static daily Mass reading JSON endpoints |
-| `.github/workflows/ci.yml` | CI workflow for formatting, linting, tests, and validation |
+| `.github/workflows/ci.yml` | CI & release pipeline (PR format/lint/tests/validation; `main` format/lint, change detection, and tag/release promotion) |
 | `.github/workflows/update-readings.yml` | Scheduled workflow to sync upcoming readings |
 
 ## Coding Conventions
 
-- **Version Tagging:** Track features sequentially using `CRVA-####` identifiers and keep dependencies pinned (`==`) in `requirements.txt`.
+- **Version Tagging:** Track features sequentially using `CRVA-####` identifiers and keep dependencies pinned (`==`) in `requirements.txt`. Semantic release tags (`v*`) are managed via `.bin/gitversion` (`make promote`) on post-merge pushes to `main` when releasable files change.
 - **Formatting & Linting (`ruff`):**
   - Line length: `120`, double quotes, LF line endings, 4-space indentation (`pyproject.toml`).
   - Lint rules: `F`, `W`, `I` on `src/**/*.py`.
@@ -68,4 +69,4 @@ AI Agent Context for `catholic-readings-vietnamese-api` (CRVA) — a free static
 - **Branch Naming:** `catholic-readings-vietnamese-api-####` (e.g., `catholic-readings-vietnamese-api-0006-short-description`)
 - **MR Title:** `"[CRVA-####] <feature title>"`
 - **MR Description:** Briefly describe all tasks completed in that MR.
-- **CI:** GitHub CI should run all jobs on every non-`main` branch push.
+- **CI:** GitHub CI runs `fmt-check`, `lint-check`, and `unit-test` (including `make validate`) on pull requests targeting `main`, and runs `fmt-check`, `lint-check`, `detect-changes`, and conditional `promote` (version tag + GitHub Release) on post-merge pushes to `main`.
