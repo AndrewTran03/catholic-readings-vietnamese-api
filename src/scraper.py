@@ -11,7 +11,7 @@ import time
 from datetime import date, datetime, timedelta
 from functools import lru_cache
 from pathlib import Path
-from typing import Any, Dict, List, Optional, Sequence, Tuple
+from typing import Any, Dict, List, NamedTuple, Optional, Sequence, Tuple
 from zoneinfo import ZoneInfo
 
 import requests
@@ -38,15 +38,24 @@ MAX_RETRIES = 4
 MAX_CONSECUTIVE_404 = 15
 MAX_CONSECUTIVE_FUTURE_YEAR = 25
 
-# Maps Easter Vigil / regular reading slot (1..7) -> (reading, psalm, refrain, text) keys.
-READING_SLOTS: Dict[int, Tuple[str, str, str, str]] = {
-    1: ("firstReading", "psalm", "psalmRefrain", "psalmText"),
-    2: ("secondReading", "secondPsalm", "secondPsalmRefrain", "secondPsalmText"),
-    3: ("thirdReading", "thirdPsalm", "thirdPsalmRefrain", "thirdPsalmText"),
-    4: ("fourthReading", "fourthPsalm", "fourthPsalmRefrain", "fourthPsalmText"),
-    5: ("fifthReading", "fifthPsalm", "fifthPsalmRefrain", "fifthPsalmText"),
-    6: ("sixthReading", "sixthPsalm", "sixthPsalmRefrain", "sixthPsalmText"),
-    7: ("seventhReading", "seventhPsalm", "seventhPsalmRefrain", "seventhPsalmText"),
+
+class ReadingSlot(NamedTuple):
+    reading: str
+    reading_text: str
+    psalm: str
+    psalm_refrain: str
+    psalm_text: str
+
+
+# Maps Easter Vigil / regular reading slot (1..7) -> ReadingSlot keys.
+READING_SLOTS: Dict[int, ReadingSlot] = {
+    1: ReadingSlot("firstReading", "firstReadingText", "psalm", "psalmRefrain", "psalmText"),
+    2: ReadingSlot("secondReading", "secondReadingText", "secondPsalm", "secondPsalmRefrain", "secondPsalmText"),
+    3: ReadingSlot("thirdReading", "thirdReadingText", "thirdPsalm", "thirdPsalmRefrain", "thirdPsalmText"),
+    4: ReadingSlot("fourthReading", "fourthReadingText", "fourthPsalm", "fourthPsalmRefrain", "fourthPsalmText"),
+    5: ReadingSlot("fifthReading", "fifthReadingText", "fifthPsalm", "fifthPsalmRefrain", "fifthPsalmText"),
+    6: ReadingSlot("sixthReading", "sixthReadingText", "sixthPsalm", "sixthPsalmRefrain", "sixthPsalmText"),
+    7: ReadingSlot("seventhReading", "seventhReadingText", "seventhPsalm", "seventhPsalmRefrain", "seventhPsalmText"),
 }
 CITATION_FIELDS: Tuple[str, ...] = (
     "firstReading",
@@ -67,11 +76,16 @@ CITATION_FIELDS: Tuple[str, ...] = (
     "gospelAcclamation",
     "gospel",
 )
-PRIMARY_READING_KEYS: Tuple[str, ...] = READING_SLOTS[1] + ("secondReading",)
-ADDITIONAL_READING_KEYS: Tuple[str, ...] = (
-    READING_SLOTS[2][1:] + tuple(k for slot in range(3, 8) for k in READING_SLOTS[slot]) + ("epistle",)
+PRIMARY_READING_KEYS: Tuple[str, ...] = tuple(READING_SLOTS[1]) + (
+    READING_SLOTS[2].reading,
+    READING_SLOTS[2].reading_text,
 )
-CLOSING_READING_KEYS: Tuple[str, ...] = ("gospelAcclamation", "gospelAcclamationText", "gospel")
+ADDITIONAL_READING_KEYS: Tuple[str, ...] = (
+    (READING_SLOTS[2].psalm, READING_SLOTS[2].psalm_refrain, READING_SLOTS[2].psalm_text)
+    + tuple(k for slot in range(3, 8) for k in READING_SLOTS[slot])
+    + ("epistle", "epistleText")
+)
+CLOSING_READING_KEYS: Tuple[str, ...] = ("gospelAcclamation", "gospelAcclamationText", "gospel", "gospelText")
 ROMAN_TO_INT: Dict[str, int] = {
     "I": 1,
     "1": 1,
@@ -122,7 +136,7 @@ PSALM_HEADER_RE = re.compile(r"^(?:Thánh\s+Vịnh\s+)?Đáp\s+Ca(?:\s*[:.\-–]
 REFRAIN_RE = re.compile(r"^(?:Đáp|R\.)\s*:?\s*(.+)$", re.I)
 ALT_PSALM_RE = re.compile(r"^Hoặc(?:\s*\([^)]*\))?\s*:\s*(?:Tv|Is|Xh|Lc|Đn|1\s*Sm|1\s*Sb|Gc|Kh)\b", re.I)
 ALT_ALLELUIA_RE = re.compile(r"^Hoặc\s+đọc\s*:?\s*Alleluia\.?$", re.I)
-ALT_READING_RE = re.compile(r"^Hoặc(?:\s+đọc|\s+bài|\s*:)", re.I)
+ALT_READING_RE = re.compile(r"^Hoặc(?:\s*\([^)]*\))?(?:\s+(?:đọc|bài)\b|\s*:)", re.I)
 SEQUENCE_RE = re.compile(r"^Ca\s+Tiếp\s+Liên\b", re.I)
 ACCL_VERSE_RE = re.compile(
     r"^(?:Câu\s+Xướng\s+Trước\s+(?:Phúc\s+Âm|Tin\s+Mừng)|Tung\s+Hô\s+(?:Tin\s+Mừng|Phúc\s+Âm))\s*[:.\-–]?\s*(.*)$",
@@ -332,6 +346,31 @@ def _parse_ktcg_psalm(html: Optional[str]) -> Tuple[Optional[str], Optional[str]
     return refrain, ("\n".join(lines) if lines else (_html_to_text(html) or None))
 
 
+def _parse_ktcg_reading_text(item: Optional[Dict[str, Any]]) -> Optional[str]:
+    """Extract full Vietnamese reading text (`EPITOMIZE`, `LEAD`, `CONTENT`) joined by newlines."""
+    if not item:
+        return None
+    lines: List[str] = []
+
+    if epitomize := _html_to_text(item.get("EPITOMIZE")):
+        lines.append(epitomize)
+
+    if raw_lead := item.get("LEAD"):
+        lead_soup = BeautifulSoup(str(raw_lead), "html.parser")
+        for tag in lead_soup.select("span.holycross, sup"):
+            tag.decompose()
+        if lead := clean_line(lead_soup.get_text(" ")):
+            lines.append(lead)
+
+    if raw_content := item.get("CONTENT"):
+        content_soup = BeautifulSoup(str(raw_content), "html.parser")
+        for sup in content_soup.find_all("sup"):
+            sup.replace_with(" ")
+        lines.extend(_extract_lines(content_soup, strip_english_link=False))
+
+    return "\n".join(lines).strip() or None
+
+
 def _build_ktcg_readings(
     r1: Dict[str, Any],
     r2: Optional[Dict[str, Any]],
@@ -343,15 +382,19 @@ def _build_ktcg_readings(
         return None
 
     refrain, psalm_text = _parse_ktcg_psalm(r1.get("CONTENT_2"))
+    second_reading = normalize_citation(r2.get("INDEXING") or "", source="ktcgkpv") if r2 else None
     raw_readings = {
         "firstReading": first_reading,
+        "firstReadingText": _parse_ktcg_reading_text(r1),
         "psalm": normalize_citation(r1.get("INDEXING_2") or "", source="ktcgkpv"),
         "psalmRefrain": refrain,
         "psalmText": psalm_text,
-        "secondReading": normalize_citation(r2.get("INDEXING") or "", source="ktcgkpv") if r2 else None,
+        "secondReading": second_reading,
+        "secondReadingText": _parse_ktcg_reading_text(r2) if second_reading else None,
         "gospelAcclamation": normalize_citation(gospel.get("INDEXING_2") or "", source="ktcgkpv"),
         "gospelAcclamationText": _html_to_text(gospel.get("CONTENT_2")) or None,
         "gospel": gospel_cit,
+        "gospelText": _parse_ktcg_reading_text(gospel),
     }
     return {k: v for k, v in raw_readings.items() if v}
 
@@ -580,9 +623,14 @@ def sync_ktcgkpv_year(
 # ---------------------------------------------------------------------------
 
 
-def _extract_lines(body: Tag) -> List[str]:
+def _extract_lines(body: Tag, *, strip_english_link: bool = True) -> List[str]:
     """Extract cleaned lines preserving inline spacing (no stray spaces around inline tags)."""
     lines: List[str] = []
+
+    def append_line(raw: str):
+        cleaned = clean_line(raw)
+        if cleaned and not (strip_english_link and "đọc lời chúa tiếng anh" in cleaned.lower()):
+            lines.append(cleaned)
 
     def emit(block: Tag):
         parts: List[str] = []
@@ -597,12 +645,16 @@ def _extract_lines(body: Tag) -> List[str]:
                     continue
                 parts.append(str(desc))
         for seg in "".join(parts).split("\n"):
-            cleaned = clean_line(seg)
-            if cleaned and "đọc lời chúa tiếng anh" not in cleaned.lower():
-                lines.append(cleaned)
+            append_line(seg)
 
     def walk(container: Tag):
+        if not container.find(BLOCK_TAGS):
+            emit(container)
+            return
         for child in container.children:
+            if isinstance(child, NavigableString):
+                append_line(str(child))
+                continue
             if not isinstance(child, Tag) or child.name in ("script", "style", "audio"):
                 continue
             if child.name in BLOCK_TAGS:
@@ -611,9 +663,7 @@ def _extract_lines(body: Tag) -> List[str]:
                 else:
                     emit(child)
             else:
-                cleaned = clean_line(child.get_text(""))
-                if cleaned and "đọc lời chúa tiếng anh" not in cleaned.lower():
-                    lines.append(cleaned)
+                emit(child)
 
     walk(body)
     return lines
@@ -637,14 +687,27 @@ def _order_readings(fields: Dict[str, Any]) -> Dict[str, Any]:
 def _parse_single_mass_lines(lines: Sequence[str]) -> Dict[str, Any]:
     """Parse one Mass section's lines into an ordered Vietnamese readings dictionary."""
     fields: Dict[str, str] = {}
+    reading_lines: Dict[int, List[str]] = {}
+    locked_readings: set[int] = set()
     psalm_lines: Dict[int, List[str]] = {}
     locked_psalms: set[int] = set()
+    epistle_lines: List[str] = []
+    epistle_locked = False
     accl_lines: List[str] = []
+    accl_locked = False
+    gospel_lines: List[str] = []
+    gospel_locked = False
     section: Optional[str] = None
     reading_slot = 1
+    active_reading_slot: Optional[int] = None
     psalm_slot: Optional[int] = None
-    accl_locked = False
     seen_epistle = False
+
+    def lock_reading():
+        nonlocal active_reading_slot
+        if active_reading_slot is not None:
+            locked_readings.add(active_reading_slot)
+            active_reading_slot = None
 
     def lock_psalm():
         nonlocal psalm_slot
@@ -652,54 +715,86 @@ def _parse_single_mass_lines(lines: Sequence[str]) -> Dict[str, Any]:
             locked_psalms.add(psalm_slot)
             psalm_slot = None
 
+    def lock_active_sections():
+        nonlocal epistle_locked
+        lock_reading()
+        lock_psalm()
+        if section == "epistle":
+            epistle_locked = True
+
     for line in lines:
-        if SEPARATOR_RE.match(line) and "firstReading" not in fields:
-            fields.clear()
-            psalm_lines.clear()
-            locked_psalms.clear()
-            section, reading_slot, psalm_slot = None, 1, None
+        if SEPARATOR_RE.match(line):
+            if "firstReading" not in fields and not reading_lines:
+                fields.clear()
+                reading_lines.clear()
+                locked_readings.clear()
+                psalm_lines.clear()
+                locked_psalms.clear()
+                epistle_lines.clear()
+                accl_lines.clear()
+                gospel_lines.clear()
+                epistle_locked = False
+                accl_locked = False
+                gospel_locked = False
+                seen_epistle = False
+                section, reading_slot, active_reading_slot, psalm_slot = None, 1, None, None
+                continue
+            if "gospel" in fields:
+                break
+            lock_active_sections()
+            section = None
             continue
         if "firstReading" in fields and "gospel" in fields:
-            if SEPARATOR_RE.match(line) or SECONDARY_MASS_RE.match(line) or FIRST_READING_RE.match(line):
+            if SECONDARY_MASS_RE.match(line) or FIRST_READING_RE.match(line):
                 break
         if PROCESSION_RE.match(line):
+            lock_active_sections()
             section = "procession"
             continue
         if SEQUENCE_RE.match(line):
-            lock_psalm()
+            lock_active_sections()
             section = "sequence"
             continue
 
         if m := NUMBERED_READING_RE.match(line):
-            lock_psalm()
+            lock_active_sections()
             reading_slot = ROMAN_TO_INT[m.group(1).upper()]
-            key = READING_SLOTS[reading_slot][0]
-            if key not in fields and (cit := normalize_citation(m.group(2))):
-                fields[key] = cit
-            section = "reading"
+            slot_keys = READING_SLOTS[reading_slot]
+            if reading_slot not in locked_readings and not reading_lines.get(reading_slot):
+                if slot_keys.reading not in fields and (cit := normalize_citation(m.group(2))):
+                    fields[slot_keys.reading] = cit
+                active_reading_slot, section = reading_slot, "reading"
+            else:
+                section = "other_reading"
             continue
-        if "firstReading" not in fields and (m := BARE_READING_RE.match(line)):
-            lock_psalm()
-            if cit := normalize_citation(m.group(1)):
-                fields["firstReading"] = cit
-            reading_slot, section = 1, "reading"
+        if m := BARE_READING_RE.match(line):
+            lock_active_sections()
+            if "firstReading" not in fields and 1 not in locked_readings and not reading_lines.get(1):
+                if cit := normalize_citation(m.group(1)):
+                    fields["firstReading"] = cit
+                reading_slot, active_reading_slot, section = 1, 1, "reading"
+            else:
+                section = "other_reading"
             continue
         if m := EPISTLE_RE.match(line):
-            lock_psalm()
+            lock_active_sections()
             seen_epistle = True
-            if "epistle" not in fields and (cit := normalize_citation(m.group(1))):
-                fields["epistle"] = cit
-            section = "epistle"
+            if not epistle_locked and "epistle" not in fields and not epistle_lines:
+                if cit := normalize_citation(m.group(1)):
+                    fields["epistle"] = cit
+                section = "epistle"
+            else:
+                section = "other_reading"
             continue
         if m := PSALM_HEADER_RE.match(line):
-            lock_psalm()
+            lock_active_sections()
             cit = normalize_citation(m.group(1) or m.group(2) or "")
             if seen_epistle and "gospel" not in fields and not accl_lines:
                 if cit and "gospelAcclamation" not in fields:
                     fields["gospelAcclamation"] = cit
                 section = "vigil_alleluia"
             else:
-                p_key = READING_SLOTS[reading_slot][1]
+                p_key = READING_SLOTS[reading_slot].psalm
                 if reading_slot not in locked_psalms and p_key not in fields and not psalm_lines.get(reading_slot):
                     if cit:
                         fields[p_key] = cit
@@ -712,7 +807,7 @@ def _parse_single_mass_lines(lines: Sequence[str]) -> Dict[str, Any]:
             ALLELUIA_HEADER_RE.match(line) if not ALLELUIA_BODY_RE.match(line) else None
         )
         if m_accl:
-            lock_psalm()
+            lock_active_sections()
             if not accl_locked and "gospel" not in fields:
                 if (
                     (raw_c := next((g for g in m_accl.groups() if g), None))
@@ -723,23 +818,42 @@ def _parse_single_mass_lines(lines: Sequence[str]) -> Dict[str, Any]:
                 section = "acclamation"
             continue
         if m := GOSPEL_HEADER_RE.match(line):
-            lock_psalm()
+            lock_active_sections()
             if section in ("acclamation", "vigil_alleluia"):
                 accl_locked = True
-            if "gospel" not in fields and (cit := normalize_citation(m.group(1) or m.group(2) or "")):
+            if (
+                not gospel_locked
+                and "gospel" not in fields
+                and (cit := normalize_citation(m.group(1) or m.group(2) or ""))
+            ):
                 fields["gospel"] = cit
                 section = "gospel"
             else:
+                if "gospel" in fields or gospel_lines:
+                    gospel_locked = True
                 section = "other_gospel"
             continue
 
-        if section == "psalm" and psalm_slot is not None:
+        if section == "reading" and active_reading_slot is not None:
+            if ALT_PSALM_RE.match(line) or ALT_READING_RE.match(line):
+                lock_reading()
+                section = "alt_reading"
+                continue
+            reading_lines.setdefault(active_reading_slot, []).append(line)
+        elif section == "epistle" and not epistle_locked:
+            if ALT_PSALM_RE.match(line) or ALT_READING_RE.match(line):
+                epistle_locked = True
+                section = "alt_reading"
+                continue
+            epistle_lines.append(line)
+        elif section == "psalm" and psalm_slot is not None:
             if ALT_ALLELUIA_RE.match(line):
                 continue
             if ALT_PSALM_RE.match(line) or ALT_READING_RE.match(line):
                 lock_psalm()
+                section = "alt_psalm"
                 continue
-            r_key = READING_SLOTS[psalm_slot][2]
+            r_key = READING_SLOTS[psalm_slot].psalm_refrain
             if r_key not in fields and (m := REFRAIN_RE.match(line)):
                 fields[r_key] = clean_line(m.group(1))
             psalm_lines.setdefault(psalm_slot, []).append(line)
@@ -748,12 +862,25 @@ def _parse_single_mass_lines(lines: Sequence[str]) -> Dict[str, Any]:
                 accl_locked = True
                 continue
             accl_lines.append(line)
+        elif section == "gospel" and not gospel_locked:
+            if ALT_PSALM_RE.match(line) or ALT_READING_RE.match(line):
+                gospel_locked = True
+                section = "alt_gospel"
+                continue
+            gospel_lines.append(line)
 
+    for slot, r_lines in reading_lines.items():
+        if r_lines:
+            fields[READING_SLOTS[slot].reading_text] = "\n".join(r_lines).strip()
     for slot, p_lines in psalm_lines.items():
         if p_lines:
-            fields[READING_SLOTS[slot][3]] = "\n".join(p_lines).strip()
+            fields[READING_SLOTS[slot].psalm_text] = "\n".join(p_lines).strip()
+    if epistle_lines:
+        fields["epistleText"] = "\n".join(epistle_lines).strip()
     if accl_lines:
         fields["gospelAcclamationText"] = "\n".join(accl_lines).strip()
+    if gospel_lines:
+        fields["gospelText"] = "\n".join(gospel_lines).strip()
 
     return _order_readings(fields)
 

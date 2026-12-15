@@ -73,13 +73,36 @@ def test_fixture_solemnity_jan_1_2026():
     assert rec["season"] == "Christmas"
     r = rec["readings"]
     assert r["firstReading"] == "Ds 6, 22-27"
+    assert r["firstReadingText"].startswith('"Họ sẽ kêu cầu danh Ta')
+    assert "Trích sách Dân Số." in r["firstReadingText"]
+    assert r["firstReadingText"].endswith("Đó là lời Chúa.")
+    assert "\n" in r["firstReadingText"]
+    assert "\u00d0" not in r["firstReadingText"]
     assert r["psalm"] == "Tv 66, 2-3. 5. 6 và 8"
     assert r["psalmRefrain"] == "Xin Thiên Chúa xót thương và ban phúc lành cho chúng con (c. 2a)."
     assert r["psalmText"].startswith("Đáp: Xin Thiên Chúa")
     assert "\u00d0" not in r["psalmText"]
     assert r["secondReading"] == "Gl 4, 4-7"
+    assert r["secondReadingText"].startswith('"Thiên Chúa đã sai Con Ngài')
+    assert r["secondReadingText"].endswith("Đó là lời Chúa.")
     assert r["gospelAcclamation"] == "Hr 1, 1-2"
     assert r["gospel"] == "Lc 2, 16-21"
+    assert r["gospelText"].startswith('"Họ đã gặp thấy Maria')
+    assert r["gospelText"].endswith("Đó là lời Chúa.")
+    assert "\u00d0" not in r["gospelText"]
+    assert list(r.keys()) == [
+        "firstReading",
+        "firstReadingText",
+        "psalm",
+        "psalmRefrain",
+        "psalmText",
+        "secondReading",
+        "secondReadingText",
+        "gospelAcclamation",
+        "gospelAcclamationText",
+        "gospel",
+        "gospelText",
+    ]
 
 
 @pytest.mark.unit()
@@ -89,9 +112,14 @@ def test_fixture_ash_wednesday_stops_before_mung_2_tet():
     assert rec["season"] == "Lent"
     r = rec["readings"]
     assert r["firstReading"] == "Ge 2, 12-18"
+    assert "Trích sách Tiên tri Giô-en." in r["firstReadingText"]
     assert r["secondReading"] == "2 Cr 5, 20 – 6,2"
+    assert "Cô-rin-tô" in r["secondReadingText"]
     assert r["gospelAcclamation"] == "Tv 95:8"
     assert r["gospel"] == "Mt 6, 1-6. 16-18"
+    assert r["gospelText"].startswith("“Cha ngươi, Đấng thấu suốt mọi bí ẩn")
+    assert "Mùng 2 Tết" not in r["gospelText"]
+    assert "Hc 44" not in r["gospelText"]
 
 
 @pytest.mark.unit()
@@ -101,8 +129,14 @@ def test_fixture_palm_sunday_holy_week_and_passion_gospel():
     assert rec["season"] == "Holy Week"
     r = rec["readings"]
     assert r["firstReading"] == "Is 50, 4-7"
+    assert "Tôi đã đưa lưng cho kẻ đánh tôi" in r["firstReadingText"]
+    assert "con lừa mẹ" not in r["firstReadingText"]
     assert r["secondReading"] == "Pl 2, 6-11"
+    assert "thân phận tôi đòi" in r["secondReadingText"]
     assert r["gospel"] == "Mt 26, 14 – 27, 66 (bài dài)"
+    assert "Giuđa Iscariô" in r["gospelText"]
+    assert "Hoặc đọc bài vắn này" not in r["gospelText"]
+    assert r["gospelText"].count("Quan lại hỏi:") == 1
 
 
 @pytest.mark.unit()
@@ -112,21 +146,38 @@ def test_fixture_easter_vigil_all_seven_readings_and_holy_week():
     assert rec["season"] == "Holy Week"
     r = rec["readings"]
     assert r["firstReading"] == "St 1, 1 – 2, 2 {hoặc 1, 1. 26-31a}"
+    assert "Hoặc bài vắn này" not in r["firstReadingText"]
+    assert "qua một buổi chiều" in r["firstReadingText"].lower()
     assert r["secondReading"] == "St 22, 1-18 (Bài dài)"
+    assert "Áp-ra-ham dậy sớm" in r["secondReadingText"]
+    assert "Hoặc đọc bài vắn này" not in r["secondReadingText"]
     add = r["additionalReadings"]
     assert add["secondPsalm"] == "Tv 15, 5 và 8. 9-10. 11"
     assert add["thirdReading"] == "Xh 14, 15 – 15, 1"
+    assert "giữa lòng biển khô cạn" in add["thirdReadingText"]
     assert add["fourthReading"] == "Is 54, 5-14"
+    assert "Tiên tri Isaia" in add["fourthReadingText"]
     assert add["fifthReading"] == "Is 55, 1-11"
+    assert "tất cả những ai khát nước" in add["fifthReadingText"]
     assert add["sixthReading"] == "Br 3, 9-15. 32 – 4, 4"
+    assert "Ba-rúc" in add["sixthReadingText"]
     assert add["seventhReading"] == "Ed 36, 16-17a. 18-28"
+    assert "quả tim bằng thịt" in add["seventhReadingText"]
     assert "quả tim trong sạch" not in add["seventhPsalmText"]
     assert add["epistle"] == "Rm 6, 3-11"
-    assert "secondPsalm" not in r and "thirdReading" not in r and "epistle" not in r
+    assert "chịu phép rửa trong Đức Giê-su Ki-tô" in add["epistleText"]
+    assert (
+        "secondPsalm" not in r
+        and "thirdReading" not in r
+        and "thirdReadingText" not in r
+        and "epistle" not in r
+        and "epistleText" not in r
+    )
     assert list(r.keys()).index("additionalReadings") < list(r.keys()).index("gospelAcclamation")
     assert r["gospelAcclamation"] == "Tv 117, 1-2. 16ab-17. 22-23"
     assert "1. Hãy cảm tạ Chúa" in r["gospelAcclamationText"]
     assert r["gospel"] == "Mt 28, 1-10"
+    assert "Ma-ri-a Ma-đa-lê-na" in r["gospelText"]
 
 
 @pytest.mark.unit()
@@ -136,9 +187,12 @@ def test_fixture_may_1_discards_unstructured_preamble():
     assert rec["season"] == "Easter"
     r = rec["readings"]
     assert r["firstReading"] == "Cv 13, 26-33"
+    assert "bác thợ mộc" not in r["firstReadingText"]
+    assert "Antiôkia thuộc xứ Pisiđia" in r["firstReadingText"]
     assert r["psalm"] == "Tv 2, 6-7. 8-9. 10-11"
     assert r["psalmRefrain"] == "Con là thái tử của Cha, hôm nay Cha đã sinh thành ra Con (c. 7)."
     assert r["gospel"] == "Ga 14, 1-6"
+    assert "Ông Tôma thưa Người" in r["gospelText"]
 
 
 @pytest.mark.unit()
@@ -147,7 +201,10 @@ def test_fixture_colonless_gospel_heading():
     assert parsed_date == date(2026, 5, 25) and rec is not None
     r = rec["readings"]
     assert r["firstReading"] == "St 3,9-15.20"
+    assert "Sau khi Ađam ăn trái cấm" in r["firstReadingText"]
+    assert "Các Tông đồ đồng tâm" not in r["firstReadingText"]
     assert r["gospel"] == "Ga 19, 25-27"
+    assert "Đứng gần thập giá Đức Giê-su" in r["gospelText"]
     assert "Tin Mừng" not in r["gospelAcclamationText"]
 
 
@@ -176,14 +233,21 @@ def test_fixture_christmas_eve_captures_additional_masses():
     parsed_date, rec = parse_thanhlinh_html(_load_fixture(725), slug=725)
     assert parsed_date == date(2026, 12, 24) and rec is not None
     assert rec["readings"]["firstReading"] == "Is 62, 1-5"
+    assert "triều thiên vinh hiển" in rec["readings"]["firstReadingText"]
     assert rec["readings"]["gospel"] == "Mt 1, 1-25 (bài dài)"
+    assert "Sách gia phả của Chúa Giêsu Kitô" in rec["readings"]["gospelText"]
+    assert "Hoặc đọc bài vắn này" not in rec["readings"]["gospelText"]
+    assert rec["readings"]["gospelText"].count("Giuse bạn của bà") == 0
     additional = rec.get("additionalMasses") or []
     names = [m["name"] for m in additional]
     assert "Lễ Nửa Đêm" in names
     assert "Lễ Rạng Đông" in names
     midnight = next(m for m in additional if m["name"] == "Lễ Nửa Đêm")
     assert midnight["readings"]["firstReading"] == "Is 9, 2-4. 6-7 (Hr 1-3. 5-6)"
+    assert "Dân tộc bước đi trong u tối" in midnight["readings"]["firstReadingText"]
+    assert "Ân sủng của Thiên Chúa" in midnight["readings"]["secondReadingText"]
     assert midnight["readings"]["gospel"] == "Lc 2, 1-14"
+    assert "hoàng đế Cêsarê Augustô" in midnight["readings"]["gospelText"]
 
 
 @pytest.mark.unit()
@@ -402,15 +466,18 @@ def test_overrides_applied_and_validator_catches_errors(tmp_path: Path):
     bad = tmp_path / "01-03.json"
     bad.write_text(
         '{"date":"2026-01-03","monthDay":"1/3","season":"Christmas","source":"thanhlinh",'
-        '"readings":{"firstReading":"Sirarch 2,29-3,","psalm":"Tv 97, 1-4","psalmRefrain":"A",'
-        '"psalmText":"Ðáp: A","gospelAcclamationText":"Alleluia.","gospel":"Ga 1, 29-34"},'
+        '"readings":{"firstReading":"Sirarch 2,29-3,","firstReadingText":"Ðọc sách.","psalm":"Tv 97, 1-4",'
+        '"psalmRefrain":"A","psalmText":"Ðáp: A","epistleText":"Top level","gospelAcclamationText":"Alleluia.",'
+        '"gospel":"Ga 1, 29-34"},'
         '"sourceLink":"https://thanhlinh.net/loi-chua-370",'
         '"apiEndpoint":"https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2026/01-03.json"}',
         encoding="utf-8",
     )
-    errs, _ = validate_file(2026, bad)
+    errs, warns = validate_file(2026, bad)
     assert any("Unknown Bible book" in e for e in errs)
     assert any("U+00D0" in e for e in errs)
+    assert any("additionalReadings" in e for e in errs)
+    assert any("gospelText" in w for w in warns)
 
     # Index consistency check catches stale index.json
     r_dir = tmp_path / "readings"
@@ -428,3 +495,94 @@ def test_overrides_applied_and_validator_catches_errors(tmp_path: Path):
     assert validate_index(r_dir, idx_file) == []
     idx_file.write_text('{"years": {}}', encoding="utf-8")
     assert validate_index(r_dir, idx_file) != []
+
+
+@pytest.mark.unit()
+def test_reading_text_edge_cases_sequence_bare_header_and_ktcgkpv():
+    # Sequence (Ca Tiếp Liên) must not bleed into secondReadingText; bare Bài Đọc I still captures text
+    html = (
+        '<div class="sub-heading"><h4>Chủ nhật 05/04/2026</h4><h4>Mùa phục sinh</h4></div>'
+        '<div class="article-body-content"><div class="field--name-body">'
+        "<p>Bài Đọc I:</p>"
+        "<p>Trích sách Công Vụ.</p>"
+        "<p>Ông Phêrô lên tiếng.</p>"
+        "<p>-----------</p>"
+        "<p>Hoặc (bài vắn): Cv 10, 34a</p><p>Bài vắn bỏ qua.</p>"
+        "<p>Đáp Ca: Tv 117, 1-2</p><p>Đáp: Đây là ngày.</p><p>1. Hãy cảm tạ.</p>"
+        "<p>Bài Đọc II: Cl 3, 1-4</p>"
+        "<p>Trích thư Côlôsê.</p><p>Anh em đã được trỗi dậy.</p>"
+        "<p>Ca Tiếp Liên</p><p>Nào dâng lời ca ngợi.</p>"
+        "<p>Alleluia: 1 Cr 5, 7b-8a</p><p>Alleluia!</p>"
+        "<p>Phúc Âm: Ga 20, 1-9</p>"
+        "<p>Tin Mừng theo Thánh Gioan.</p><p>Sáng sớm ngày thứ nhất.</p>"
+        "</div></div>"
+    )
+    _, rec = parse_thanhlinh_html(html, slug=727)
+    assert rec is not None
+    r = rec["readings"]
+    assert r["firstReading"] == "Cv 6, 8-10; 7, 54-59"
+    assert r["firstReadingText"] == "Trích sách Công Vụ.\nÔng Phêrô lên tiếng."
+    assert "Bài vắn" not in r["firstReadingText"]
+    assert r["secondReadingText"] == "Trích thư Côlôsê.\nAnh em đã được trỗi dậy."
+    assert "Ca Tiếp Liên" not in r["secondReadingText"]
+    assert "Nào dâng lời ca ngợi" not in r["secondReadingText"]
+    assert r["gospelText"] == "Tin Mừng theo Thánh Gioan.\nSáng sớm ngày thứ nhất."
+
+    # ktcgkpv payload extracts EPITOMIZE, LEAD (without holycross glyph), and CONTENT paragraphs/poems
+    payload = {
+        "success": True,
+        "data": {
+            "mass_reading": [
+                {
+                    "date_info": {"season": "ADV"},
+                    "display_text": "Thứ Ba tuần 3 Mùa Vọng",
+                    "reading1": [
+                        {
+                            "INDEXING": "Xp 3,1-2.9-13",
+                            "EPITOMIZE": "Ơn cứu độ thời Đấng Mê-si-a.",
+                            "LEAD": "Bài trích sách ngôn sứ Xô-phô-ni-a.",
+                            "CONTENT": (
+                                "<p><sup>1</sup> Đức Chúa phán như sau :</p>"
+                                '<p class="poem"><sup></sup><span>Khốn cho thành phản loạn,</span><br />'
+                                "<sup>2</sup><span>không nghe tiếng kêu mời.</span></p>"
+                            ),
+                            "INDEXING_2": "Tv 33,2-3",
+                            "CONTENT_2": '<p class="response"><span class="pre">Đ.</span><span class="body">Kẻ nghèo kêu xin.</span></p><p class="leading"><sup>2</sup><span>Tôi chúc tụng.</span></p>',
+                        }
+                    ],
+                    "reading2": [
+                        {
+                            "INDEXING": "Tt 3,4-7",
+                            "EPITOMIZE": "Vì thương xót.",
+                            "LEAD": "Bài trích thư ông Ti-tô.",
+                            "CONTENT": "<p><sup>4</sup> Anh thân mến.<sup>5</sup> Người đã cứu.</p>",
+                        }
+                    ],
+                    "gospel": [
+                        {
+                            "INDEXING": "Mt 21,28-32",
+                            "EPITOMIZE": "Ông Gio-an đã đến.",
+                            "LEAD": '<span class="holycross">&#x2720;</span>Tin Mừng theo thánh Mát-thêu.',
+                            "CONTENT": "<p><sup>28</sup> Khi ấy, Đức Giê-su nói :</p><p><sup>29</sup> Nó đáp : Không muốn!</p>",
+                            "CONTENT_2": "<p>Ha-lê-lui-a.</p>",
+                        }
+                    ],
+                    "is_special": False,
+                }
+            ]
+        },
+    }
+    ktcg_rec = parse_ktcgkpv_payload(payload, date(2026, 12, 15))
+    assert ktcg_rec is not None
+    kr = ktcg_rec["readings"]
+    assert kr["firstReadingText"] == (
+        "Ơn cứu độ thời Đấng Mê-si-a.\n"
+        "Bài trích sách ngôn sứ Xô-phô-ni-a.\n"
+        "Đức Chúa phán như sau:\n"
+        "Khốn cho thành phản loạn,\n"
+        "không nghe tiếng kêu mời."
+    )
+    assert kr["secondReadingText"] == "Vì thương xót.\nBài trích thư ông Ti-tô.\nAnh thân mến. Người đã cứu."
+    assert kr["gospelText"] == (
+        "Ông Gio-an đã đến.\nTin Mừng theo thánh Mát-thêu.\nKhi ấy, Đức Giê-su nói:\nNó đáp: Không muốn!"
+    )

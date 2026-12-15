@@ -23,8 +23,8 @@ pip install -r requirements.txt
 
 - `src/` — Python scraper, year-generation scripts, liturgical override rules, schema validator, and `pytest` unit tests.
 - `mappings/` — The 73-book biblical crosswalk mapping between USCCB, `ktcgkpv`, and `thanhlinh` conventions.
-- `readings/` — Generated static daily JSON endpoints (`{YYYY}/{MM-DD}.json`) and the coverage manifest (`index.json`).
-- `static/` & `index.html` — Static GitHub Pages landing page and interactive date-picker UI.
+- `readings/` — Generated static daily JSON endpoints (`{YYYY}/{MM-DD}.json`) and the coverage manifest (`index.json`), including citations and `\n`-delimited full reading/psalm/acclamation/gospel texts (`firstReadingText`, `secondReadingText`, `gospelText`, plus `thirdReadingText`–`seventhReadingText` and `epistleText` under `additionalReadings`).
+- `static/` & `index.html` — Static GitHub Pages landing page and interactive date-picker UI (supporting collapsible full reading texts, `additionalReadings`, and `additionalMasses`).
 - `.github/workflows/` — GitHub Actions CI checks and scheduled reading sync workflows.
 
 ### Key Paths
@@ -41,8 +41,8 @@ pip install -r requirements.txt
 | `static/front-page.html` | Landing page HTML template |
 | `static/app.js` | Frontend logic and dynamic date-picker behavior |
 | `static/styles.css` | Landing page styling |
-| `src/scraper.py` | Core scraper and USCCB-aligned reading matcher |
-| `src/validate.py` | Schema and data-integrity validator for generated readings |
+| `src/scraper.py` | Core scraper, `ReadingSlot` schema ordering, reading-text parser, and USCCB-aligned matcher |
+| `src/validate.py` | Schema, nesting, encoding, and reading-text validator for generated readings |
 | `src/overrides.json` | Manual liturgical/date override rules |
 | `src/generate_*_readings.py` | Per-year reading generation entry points |
 | `src/tests/` | Unit tests (`pytest`) and test fixtures |
