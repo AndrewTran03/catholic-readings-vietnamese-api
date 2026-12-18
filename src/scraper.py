@@ -119,7 +119,11 @@ VIET_SEASONS = (
 )
 
 DATE_DMY_RE = re.compile(r"\b(\d{1,2})/(\d{1,2})/(\d{4})\b")
-USCCB_DATE_RE = re.compile(r"bible\.usccb\.org/bible/readings/(\d{2})(\d{2})(\d{2})\.cfm", re.I)
+USCCB_DATE_RE = re.compile(
+    r"bible\.usccb\.org/bible/readings/(\d{2})(\d{2})(\d{2})?(?:-[A-Za-z0-9-]+)?\.cfm",
+    re.I,
+)
+THANHLINH_SHIFTED_SUBHEADING_END = date(2025, 10, 15)
 SLUG_RE = re.compile(r"/loi-chua-(\d+)\b")
 CF_PREFIX_RE = re.compile(r"^(?:x\.|cf\.|(?:x|cf)\s+|(?:x|cf)(?=[1-3]\s*[A-Za-zĐđ]))\s*", re.I)
 BOOK_TOKEN_RE = re.compile(r"^((?:[1-3]\s*)?[A-Za-zĐđÔôƠơƯưĂăÂâÊêà-ỹ]+\.?)(?=\s*\d|\s*$)")
@@ -931,19 +935,32 @@ def parse_thanhlinh_html(html: str, slug: int) -> Tuple[Optional[date], Optional
     soup = BeautifulSoup(html, "html.parser")
     subheadings = [clean_line(h.get_text(" ")) for h in soup.select("div.sub-heading h4") if h.get_text(strip=True)]
 
-    parsed_date: Optional[date] = None
+    sub_date: Optional[date] = None
     for h in subheadings:
         if m := DATE_DMY_RE.search(h):
             try:
-                parsed_date = date(int(m.group(3)), int(m.group(2)), int(m.group(1)))
+                sub_date = date(int(m.group(3)), int(m.group(2)), int(m.group(1)))
                 break
             except ValueError:
                 pass
-    if parsed_date is None:
-        for a in soup.select("div.article-body-content a[href]"):
-            if m := USCCB_DATE_RE.search(str(a.get("href") or "")):
-                parsed_date = date(2000 + int(m.group(3)), int(m.group(1)), int(m.group(2)))
-                break
+
+    usccb_date: Optional[date] = None
+    for a in soup.select("div.article-body-content a[href]"):
+        href = str(a.get("href") or "")
+        if m := USCCB_DATE_RE.search(href):
+            year_num = (2000 + int(m.group(3))) if m.group(3) else (sub_date.year if sub_date else None)
+            if year_num is not None:
+                try:
+                    usccb_date = date(year_num, int(m.group(1)), int(m.group(2)))
+                    break
+                except ValueError:
+                    pass
+
+    # Pre-Oct 16, 2025 thanhlinh.net sub-headings had a -1 day timezone offset; prefer the USCCB link date there.
+    if usccb_date is not None and (sub_date is None or sub_date <= THANHLINH_SHIFTED_SUBHEADING_END):
+        parsed_date = usccb_date
+    else:
+        parsed_date = sub_date or usccb_date
     if parsed_date is None:
         return None, None
 

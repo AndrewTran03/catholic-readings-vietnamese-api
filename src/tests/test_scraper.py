@@ -647,3 +647,31 @@ def test_2025_thanhlinh_edge_cases_and_override():
     assert r_361["firstReading"] == "Cv 6, 8-10; 7, 54-59"
     assert "Alleluia" not in r_361["psalmText"]
     assert r_361["gospelAcclamationText"].startswith("Alleluia, alleluia!")
+
+    # Pre-Oct 16, 2025 shifted sub-headings prefer the embedded USCCB link date (including suffixed/yearless URLs)
+    html_shifted_sunday = (
+        '<div class="sub-heading"><h4>Thứ bảy 07/06/2025</h4><h4>Mùa phục sinh Năm C</h4></div>'
+        '<div class="article-body-content"><div class="field--name-body">'
+        '<p><a href="https://bible.usccb.org/bible/readings/060825-Day.cfm">USCCB</a></p>'
+        "<p>Bài Đọc I: Cv 2, 1-11</p><p>Chúa Thánh Thần.</p>"
+        "<p>Đáp Ca: Tv 103, 1ab</p><p>Đáp: Lạy Chúa.</p><p>1. Chúc tụng Chúa.</p>"
+        "<p>Bài Đọc II: 1 Cr 12, 3b-7</p><p>Không ai có thể.</p>"
+        "<p>Alleluia: Ga 14, 16</p><p>Alleluia!</p>"
+        "<p>Phúc Âm: Ga 20, 19-23</p><p>Vào chiều ngày thứ nhất.</p>"
+        "</div></div>"
+    )
+    shifted_date, rec_shifted = parse_thanhlinh_html(html_shifted_sunday, slug=163)
+    assert shifted_date == date(2025, 6, 8) and rec_shifted is not None
+    assert rec_shifted["readings"]["secondReading"] == "1 Cr 12, 3b-7"
+
+    html_yearless_usccb = (
+        '<div class="sub-heading"><h4>Thứ tư 30/04/2025</h4><h4>Mùa phục sinh</h4></div>'
+        '<div class="article-body-content"><div class="field--name-body">'
+        '<p><a href="https://bible.usccb.org/bible/readings/0501-memorial-joseph-worker.cfm">USCCB</a></p>'
+        "<p>Bài Đọc I: St 1, 26 – 2, 3</p><p>Thiên Chúa phán.</p>"
+        "<p>Đáp Ca: Tv 89, 2</p><p>Đáp: Lạy Chúa.</p><p>1. Trước khi.</p>"
+        "<p>Phúc Âm: Mt 13, 54-58</p><p>Người về quê.</p>"
+        "</div></div>"
+    )
+    may1_date, _ = parse_thanhlinh_html(html_yearless_usccb, slug=123)
+    assert may1_date == date(2025, 5, 1)

@@ -388,7 +388,7 @@ async function loadDateRange() {
     }
   } catch {
     if (dateRangeEl !== null) {
-      dateRangeEl.textContent = "01-29-2025 onward";
+      dateRangeEl.textContent = "01-30-2025 onward";
     }
   }
 }
