@@ -2,6 +2,14 @@
   "description": "Verified citation overrides for upstream thanhlinh.net pages with omitted or typoed citation headings.",
   "thanhlinh": [
     {
+      "slug": 361,
+      "date": "2025-12-26",
+      "field": "firstReading",
+      "expectedRaw": null,
+      "override": "Cv 6, 8-10; 7, 54-59",
+      "reason": "Upstream thanhlinh.net page has bare 'Bài Ðọc I:' heading with no citation (St. Stephen)."
+    },
+    {
       "slug": 370,
       "date": "2026-01-03",
       "field": "firstReading",

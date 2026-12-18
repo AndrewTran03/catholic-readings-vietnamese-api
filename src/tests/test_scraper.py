@@ -586,3 +586,64 @@ def test_reading_text_edge_cases_sequence_bare_header_and_ktcgkpv():
     assert kr["gospelText"] == (
         "Ông Gio-an đã đến.\nTin Mừng theo thánh Mát-thêu.\nKhi ấy, Đức Giê-su nói:\nNó đáp: Không muốn!"
     )
+
+
+@pytest.mark.unit()
+def test_2025_thanhlinh_edge_cases_and_override():
+    assert normalize_citation("NĂM I St 18, 1-15") == "St 18, 1-15"
+    assert normalize_citation("x2 Tx 2:14") == "x. 2 Tx 2:14"
+    assert normalize_citation("Xh 3, 13-20") == "Xh 3, 13-20"
+
+    # Alleluia – Alleluia prose body, combined Lenten acclamation header, Đọc Bài I, and prose safety
+    html_accl = (
+        '<div class="sub-heading"><h4>Thứ năm 13/02/2025</h4><h4>Mùa thường niên</h4></div>'
+        '<div class="article-body-content"><div class="field--name-body">'
+        "<p>Đọc Bài I: Cv 14, 18-27</p>"
+        "<p>Đọc bài văn này để suy niệm.</p>"
+        "<p>Đáp Ca: Tv 144, 10-11</p><p>Đáp: Lạy Chúa.</p><p>1. Mọi công cuộc.</p>"
+        "<p>Alleluia</p>"
+        "<p>Alleluia – Alleluia – Lạy Chúa, xin hãy phán; Chúa có lời ban sự sống đời đời – Alleluia.</p>"
+        "<p>Phúc Âm: Mc 7, 24-30</p><p>Tin Mừng theo Thánh Marcô.</p>"
+        "</div></div>"
+    )
+    _, rec_accl = parse_thanhlinh_html(html_accl, slug=16)
+    assert rec_accl is not None
+    r_accl = rec_accl["readings"]
+    assert r_accl["firstReading"] == "Cv 14, 18-27"
+    assert "Đọc bài văn này" in r_accl["firstReadingText"]
+    assert "gospelAcclamation" not in r_accl
+    assert r_accl["gospelAcclamationText"].startswith("Alleluia – Alleluia – Lạy Chúa")
+
+    # Combined Alleluia hoặc Câu Xướng Trước Phúc Âm + x2 Tx + unparenthesized NĂM I + headerless Alleluia body
+    html_lenten = (
+        '<div class="sub-heading"><h4>Thứ hai 24/03/2025</h4><h4>Mùa chay</h4></div>'
+        '<div class="article-body-content"><div class="field--name-body">'
+        "<p>BÀI ĐỌC I: NĂM I St 18, 1-15</p><p>Trích sách Sáng Thế.</p>"
+        "<p>Đáp Ca: Tv 39, 7-8a</p><p>Đáp: Này con xin đến.</p><p>1. Hy sinh.</p>"
+        "<p>Alleluia hoặc Câu Xướng Trước Phúc Âm: Ga 1, 14ab</p>"
+        "<p>(Mùa Chay: bỏ Alleluia)</p><p>Ngôi Lời đã hoá thành nhục thể.</p>"
+        "<p>Phúc Âm: Lc 1, 26-38</p><p>Tin Mừng theo Thánh Luca.</p>"
+        "</div></div>"
+    )
+    _, rec_lenten = parse_thanhlinh_html(html_lenten, slug=86)
+    assert rec_lenten is not None
+    assert rec_lenten["readings"]["firstReading"] == "St 18, 1-15"
+    assert rec_lenten["readings"]["gospelAcclamation"] == "Ga 1, 14ab"
+    assert "Ngôi Lời đã hoá thành nhục thể." in rec_lenten["readings"]["gospelAcclamationText"]
+
+    # Headerless Alleluia body after psalm + Alleluia: Gc 1:21bc with dash body + 2025-12-26 override
+    html_no_hdr = (
+        '<div class="sub-heading"><h4>Thứ sáu 26/12/2025</h4><h4>Mùa giáng sinh</h4></div>'
+        '<div class="article-body-content"><div class="field--name-body">'
+        "<p>Bài Đọc I:</p><p>Trích sách Tông Đồ Công Vụ.</p>"
+        "<p>Đáp Ca: Tv 30, 3cd-4</p><p>Đáp: Lạy Chúa.</p><p>1. Xin Chúa nên núi đá.</p>"
+        '<p>Alleluia, alleluia!"Người đã gánh lấy các bệnh tật của chúng ta". Alleluia.</p>'
+        "<p>Phúc Âm: Mt 10, 17-22</p><p>Tin Mừng theo Thánh Matthêu.</p>"
+        "</div></div>"
+    )
+    _, rec_361 = parse_thanhlinh_html(html_no_hdr, slug=361)
+    assert rec_361 is not None
+    r_361 = rec_361["readings"]
+    assert r_361["firstReading"] == "Cv 6, 8-10; 7, 54-59"
+    assert "Alleluia" not in r_361["psalmText"]
+    assert r_361["gospelAcclamationText"].startswith("Alleluia, alleluia!")

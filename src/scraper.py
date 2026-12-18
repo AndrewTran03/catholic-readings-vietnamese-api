@@ -121,16 +121,23 @@ VIET_SEASONS = (
 DATE_DMY_RE = re.compile(r"\b(\d{1,2})/(\d{1,2})/(\d{4})\b")
 USCCB_DATE_RE = re.compile(r"bible\.usccb\.org/bible/readings/(\d{2})(\d{2})(\d{2})\.cfm", re.I)
 SLUG_RE = re.compile(r"/loi-chua-(\d+)\b")
-CF_PREFIX_RE = re.compile(r"^(?:x\.|cf\.|(?:x|cf)\s+)\s*", re.I)
+CF_PREFIX_RE = re.compile(r"^(?:x\.|cf\.|(?:x|cf)\s+|(?:x|cf)(?=[1-3]\s*[A-Za-zĐđ]))\s*", re.I)
 BOOK_TOKEN_RE = re.compile(r"^((?:[1-3]\s*)?[A-Za-zĐđÔôƠơƯưĂăÂâÊêà-ỹ]+\.?)(?=\s*\d|\s*$)")
 CHAPTER_SPLIT_RE = re.compile(r"\s+(?=\d)")
 CHAPTER_NUM_RE = re.compile(r"(\d+)")
-YEAR_TAG_RE = re.compile(r"^\(\s*Năm\s+(?:I{1,2}|[ABC]|chẵn|lẻ)\s*\)\s*[:.\-–]?\s*", re.I)
+YEAR_TAG_RE = re.compile(
+    r"^(?:\(\s*Năm\s+(?:I{1,2}|[ABC]|chẵn|lẻ)\s*\)|Năm\s+(?:I{1,2}|[ABC]|chẵn|lẻ)\b)\s*[:.\-–]?\s*",
+    re.I,
+)
 DOUBLED_NUM_RE = re.compile(r"^([1-3])\s+\1\s+(?=[A-ZĐ])")
 
-NUMBERED_READING_RE = re.compile(r"^Bài\s+Đọc\s*(VII|VI|IV|III|II|I|V|[1-7])(?![IVX0-9])\s*[:.\-–]?\s*(.*)$", re.I)
-FIRST_READING_RE = re.compile(r"^Bài\s+Đọc\s*(?:I(?!I|V)|1)\s*[:.\-–]?\s*(.*)$", re.I)
-BARE_READING_RE = re.compile(r"^Bài\s+Đọc\s*:\s*(.*)$", re.I)
+_READING_PREFIX = r"(?:Bài\s+Đọc|Đọc\s+Bài)"
+NUMBERED_READING_RE = re.compile(
+    rf"^{_READING_PREFIX}\s*(VII|VI|IV|III|II|I|V|[1-7])(?!\w)\s*[:.\-–]?\s*(.*)$",
+    re.I,
+)
+FIRST_READING_RE = re.compile(rf"^{_READING_PREFIX}\s*(?:I|1)(?!\w)\s*[:.\-–]?\s*(.*)$", re.I)
+BARE_READING_RE = re.compile(rf"^{_READING_PREFIX}\s*:\s*(.*)$", re.I)
 EPISTLE_RE = re.compile(r"^(?:Bài\s+Đọc\s+)?(?:Thánh\s+Thư|Thư\s+Thánh\s+Phao[\-\s]?lô)\s*[:.\-–]?\s*(.*)$", re.I)
 PSALM_HEADER_RE = re.compile(r"^(?:Thánh\s+Vịnh\s+)?Đáp\s+Ca(?:\s*[:.\-–]\s*(.*)|\s+(?=[^\n]*\d)(.*)|\s*)$", re.I)
 REFRAIN_RE = re.compile(r"^(?:Đáp|R\.)\s*:?\s*(.+)$", re.I)
@@ -138,12 +145,17 @@ ALT_PSALM_RE = re.compile(r"^Hoặc(?:\s*\([^)]*\))?\s*:\s*(?:Tv|Is|Xh|Lc|Đn|1\
 ALT_ALLELUIA_RE = re.compile(r"^Hoặc\s+đọc\s*:?\s*Alleluia\.?$", re.I)
 ALT_READING_RE = re.compile(r"^Hoặc(?:\s*\([^)]*\))?(?:\s+(?:đọc|bài)\b|\s*:)", re.I)
 SEQUENCE_RE = re.compile(r"^Ca\s+Tiếp\s+Liên\b", re.I)
-ACCL_VERSE_RE = re.compile(
-    r"^(?:Câu\s+Xướng\s+Trước\s+(?:Phúc\s+Âm|Tin\s+Mừng)|Tung\s+Hô\s+(?:Tin\s+Mừng|Phúc\s+Âm))\s*[:.\-–]?\s*(.*)$",
+_ACCL_LABEL = r"(?:Câu\s+Xướng\s+Trước\s+(?:Phúc\s+Âm|Tin\s+Mừng)|Tung\s+Hô\s+(?:Tin\s+Mừng|Phúc\s+Âm))"
+ACCL_VERSE_RE = re.compile(rf"^{_ACCL_LABEL}\s*[:.\-–]?\s*(.*)$", re.I)
+ALLELUIA_HEADER_RE = re.compile(
+    rf"^(?:Alleluia|Hal[eê]luia)(?:\s+hoặc\s+{_ACCL_LABEL})?"
+    r"(?:\s*:\s*(.*)|\s*[.\-–—]\s*(?=[^\n]*\d)(.*)|\s+(?=[^\n]*\d)(.*)|\s*)$",
     re.I,
 )
-ALLELUIA_HEADER_RE = re.compile(r"^(?:Alleluia|Hal[eê]luia)(?:\s*[:.\-–]\s*(.*)|\s+(?=[^\n]*\d)(.*)|\s*)$", re.I)
-ALLELUIA_BODY_RE = re.compile(r"^(?:Alleluia|Hal[eê]luia)\s*[,!.]+", re.I)
+ALLELUIA_BODY_RE = re.compile(
+    r"^(?:Alleluia|Hal[eê]luia)\s*(?:[,!.]+|[-–—]\s*(?:(?:Alleluia|Hal[eê]luia)\b|[^\n\d]+$))",
+    re.I,
+)
 PROCESSION_RE = re.compile(r"^Công\s+bố\s+Tin\s+Mừng\b", re.I)
 GOSPEL_HEADER_RE = re.compile(
     r"^(?:Phúc\s+Âm|Tin\s+Mừng|Bài\s+Thương\s+Khó)(?:\s+Năm\s+[ABC])?"
@@ -816,6 +828,17 @@ def _parse_single_mass_lines(lines: Sequence[str]) -> Dict[str, Any]:
                 ):
                     fields["gospelAcclamation"] = cit
                 section = "acclamation"
+            continue
+        if (
+            not accl_locked
+            and "gospel" not in fields
+            and section not in ("acclamation", "vigil_alleluia")
+            and ALLELUIA_BODY_RE.match(line)
+            and re.search(r"[^\W\d_]", re.sub(r"\b(?:alleluia|hal[eê]luia)\b", "", line, flags=re.I))
+        ):
+            lock_active_sections()
+            section = "acclamation"
+            accl_lines.append(line)
             continue
         if m := GOSPEL_HEADER_RE.match(line):
             lock_active_sections()
