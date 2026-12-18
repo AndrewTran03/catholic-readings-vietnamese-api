@@ -4,15 +4,17 @@
   "season": "Easter",
   "source": "thanhlinh",
   "readings": {
-    "firstReading": "Cv 8, 26-40",
-    "psalm": "Tv 65, 8-9. 16-17. 20",
-    "psalmRefrain": "Toàn thể đất nước, hãy reo mừng Thiên Chúa",
-    "psalmText": "Đáp: Toàn thể đất nước, hãy reo mừng Thiên Chúa\n1. Hỡi chư dân, hãy chúc tụng Thiên Chúa chúng tôi, và loan truyền lời ca ngợi khen Ngài: là Đấng đã ban cho linh hồn chúng tôi được sống, và không để chân chúng tôi xiêu té.\n2. Phàm ai tôn sợ Chúa, hãy đến, hãy nghe tôi kể lại, Chúa đã làm cho linh hồn tôi những điều trọng đại biết bao! Tôi đã mở miệng kêu lên chính Chúa, và lưỡi tôi đã ngợi khen Ngài.\n3. Chúc tụng Chúa là Đấng không hắt hủi lời tôi nguyện, và không rút lại lòng nhân hậu đối với tôi.",
-    "gospelAcclamation": "Ga 14, 18",
-    "gospelAcclamationText": "Alleluia, alleluia! – Chúa nói: “Tôi là bánh hằng sống từ trời xuống. Ai ăn bánh này sẽ được sống muôn đời” – Alleluia.",
-    "gospel": "Ga 6, 44-51"
+    "firstReading": "Cv 8, 1-8",
+    "firstReadingText": "“Đến đâu, họ cũng rao giảng lời Thiên Chúa”.\nTrích sách Tông đồ Công vụ.\nNgày ấy, Hội Thánh ở Giê-ru-sa-lem bị bách hại dữ tợn. Ngoài các tông đồ, mọi người đều phân tán đi các miền Giu-đê-a và Sa-ma-ri-a. Còn những người đạo đức lo chôn cất Tê-pha-nô; họ than khóc ông rất nhiều. Lúc đó Sao-lô tàn phá Hội Thánh; ông vào nhà này sang nhà nọ, bắt đàn ông lẫn đàn bà và tống ngục họ.\nNhững người bị phân tán, đã đi khắp nơi rao giảng lời Thiên Chúa. Phần Phi-líp-phê thì đi xuống một thành thuộc xứ Sa-ma-ri-a rao giảng Đức Ki-tô cho họ. Dân chúng chú ý đến những lời Phi-líp-phê rao giảng, vì họ cùng nghe biết và xem thấy các phép lạ ngài làm, quỷ ô uế đã ám nhiều người trong họ, lúc đó kêu lớn tiếng và xuất ra. Nhiều người bất toại và què quặt được chữa lành. Bởi đó, cả thành được vui mừng khôn tả.\nĐó là lời Chúa.",
+    "psalm": "Tv 65, 1-3a. 4-5. 6-7a",
+    "psalmRefrain": "Toàn thể đất nước, hãy reo mừng Thiên Chúa (c. 1).",
+    "psalmText": "Đáp: Toàn thể đất nước, hãy reo mừng Thiên Chúa (c. 1).\n1. Toàn thể đất nước, hãy reo mừng Thiên Chúa, hãy ca ngợi vinh quang danh Ngài, hãy kính dâng Ngài lời khen ngợi hiển vinh. Hãy thưa cùng Thiên Chúa: kinh ngạc thay sự nghiệp Chúa.\n2. Hãy tới và nhìn coi sự nghiệp của Thiên Chúa, Ngài thi thố những chuyện kinh ngạc giữa con cái người ta!\n3. Người biến bể khơi thành nơi khô cạn, người ta đã đi bộ tiến qua sông, bởi đó ta hãy hân hoan trong Chúa. Với quyền năng, Ngài thống trị tới muôn đời.",
+    "gospelAcclamation": "Ga 10, 27",
+    "gospelAcclamationText": "Alleluia, alleluia! – Chúa phán: “Tất cả những ai tin vào người Con, thì được sống muôn đời, và tôi sẽ cho họ sống lại trong ngày sau hết”. – Alleluia.",
+    "gospel": "Ga 6, 35-40",
+    "gospelText": "“Ý muốn của Cha Ta là: hễ ai thấy Con thì có sự sống đời đời”.\nTin Mừng Chúa Giê-su Ki-tô theo Thánh Gio-an.\nKhi ấy, Chúa Giê-su phán với đám đông rằng: “Chính Ta là bánh ban sự sống. Ai đến với Ta, sẽ không hề đói; ai tin vào Ta, sẽ không hề khát bao giờ. Nhưng Ta đã bảo các ngươi rằng: Các ngươi đã thấy Ta, nhưng các ngươi không chịu tin. Những ai Cha đã ban cho Ta sẽ đến với Ta. Và ai đến với Ta, Ta sẽ không xua đuổi ra ngoài. Bởi vì Ta từ trời xuống không phải để làm theo ý Ta, nhưng để làm theo ý Đấng đã sai Ta. Vậy ý của Cha, Đấng đã sai Ta, là hễ sự gì Người đã ban cho Ta, Ta chẳng để mất, nhưng ngày sau hết, Ta sẽ cho nó sống lại. Quả vậy, ý của Cha Ta là hễ ai thấy Con và tin vào Người thì có sự sống đời đời”.\nĐó là lời Chúa."
   },
-  "sourceLink": "https://thanhlinh.net/loi-chua-130",
-  "thanhlinhLink": "https://thanhlinh.net/loi-chua-130",
+  "sourceLink": "https://thanhlinh.net/loi-chua-129",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-129",
   "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/05-07.json"
 }

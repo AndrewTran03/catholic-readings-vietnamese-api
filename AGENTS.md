@@ -10,8 +10,8 @@ AI Agent Context for `catholic-readings-vietnamese-api` (CRVA) — a free static
 
 - `src/` contains the Python scraping, year-generation, liturgical override, validation, and unit-test code.
 - `mappings/` holds the 73-book biblical crosswalk mapping between USCCB, `ktcgkpv`, and `thanhlinh` conventions.
-- `readings/` stores the generated static JSON endpoints organized by year (`{YYYY}/{MM-DD}.json`) along with a coverage manifest (`index.json`).
-- `static/` and root `index.html` provide the static landing page and interactive date-picker UI for querying the API.
+- `readings/` stores the generated static JSON endpoints organized by year (`{YYYY}/{MM-DD}.json`) along with a coverage manifest (`index.json`). Each daily reading payload includes citations plus `\n`-delimited full text fields (`firstReadingText`, `secondReadingText`, `psalmText`, `gospelAcclamationText`, `gospelText`, and `additionalReadings` fields `thirdReadingText`–`seventhReadingText`, `epistleText`, and `secondPsalmText`–`seventhPsalmText` on multi-reading days like the Easter Vigil).
+- `static/` and root `index.html` provide the static landing page and interactive date-picker UI for querying the API (including collapsible reading texts, `additionalReadings`, and `additionalMasses`).
 - `.github/workflows/` defines CI checks and scheduled reading synchronization jobs.
 
 ## Key Paths
@@ -28,8 +28,8 @@ AI Agent Context for `catholic-readings-vietnamese-api` (CRVA) — a free static
 | `static/front-page.html` | Landing page HTML template |
 | `static/app.js` | Frontend logic and dynamic date-picker behavior |
 | `static/styles.css` | Landing page styling |
-| `src/scraper.py` | Core scraper and USCCB-aligned reading matcher |
-| `src/validate.py` | Schema and data-integrity validator for generated readings |
+| `src/scraper.py` | Core scraper, `ReadingSlot` schema ordering, reading-text parser, and USCCB-aligned matcher |
+| `src/validate.py` | Schema, nesting, encoding, and reading-text validator for generated readings |
 | `src/overrides.json` | Manual liturgical/date override rules |
 | `src/generate_*_readings.py` | Per-year reading generation entry points |
 | `src/tests/` | Unit tests (`pytest`) and test fixtures |

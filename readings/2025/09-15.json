@@ -4,15 +4,16 @@
   "season": "Ordinary Time",
   "source": "thanhlinh",
   "readings": {
-    "firstReading": "1 Tm 3, 1-13",
-    "psalm": "Tv 100, 1-2ab. 2cd-3ab. 5. 6",
-    "psalmRefrain": "Con sẽ sống theo lòng vô tội (c. 2b).",
-    "psalmText": "Đáp: Con sẽ sống theo lòng vô tội (c. 2b).\n1. Con sẽ ca ngợi tình thương và đức công minh, lạy Chúa, con sẽ đàn hát mừng Ngài. Con sẽ tiến thân trên đường liêm khiết, khi nào Chúa sẽ đến viếng thăm con?\n2. Con sẽ sống theo lòng vô tội trong nơi cung thất của con. Con sẽ không để bày ra trước mắt một chút chuyện chi gian trá.\n3. Ai bí mật nói xấu người lân cận, con sẽ tiêu diệt thứ người này. Hạng người mắt nhìn cao và lòng kiêu hãnh, hạng người đó con cũng không dung.\n4. Mắt con theo dõi những người trung thành trong đất nước, để họ cùng được cư ngụ với con. Ai sinh sống theo đường liêm khiết, con người đó sẽ được hầu hạ con.",
-    "gospelAcclamation": "Lc 7:16",
-    "gospelAcclamationText": "Alleluia, alleluia! - Vị ngôn sứ vĩ đại đã xuất hiện giữa chúng ta, và Thiên Chúa đã viếng thăm dân Người. - Alleluia.",
-    "gospel": "Lc 7, 11-17"
+    "firstReading": "1 Tm 2, 1-8",
+    "firstReadingText": "\"Cầu nguyện cùng Thiên Chúa cho mọi người. Ngài muốn mọi người được cứu độ\".\nTrích thư thứ nhất của Thánh Phaolô Tông đồ gửi Timôthêu.\nTrước tiên, cha khuyên hãy cầu xin, khẩn nguyện, kêu van và tạ ơn cho mọi người: cho vua chúa, và tất cả những bậc vị vọng, để chúng ta được sống bằng yên vô sự, trong tinh thần đạo đức và thanh sạch. Đó là điều tốt lành và đẹp lòng Đấng Cứu Độ chúng ta là Thiên Chúa. Người muốn cho mọi người được cứu rỗi và đến nhận biết chân lý.\nVì chỉ có một Thiên Chúa, và một Đấng Trung Gian giữa Thiên Chúa và loài người, là Đức Giêsu Kitô, cũng là con người. Người đã phó Mình làm giá cứu chuộc thay cho mọi người, để nên chứng tá trong thời của Người, mà vì chứng tá đó, cha đã được đặt lên làm kẻ rao giảng, làm Tông đồ (cha nói thật chứ không nói dối), và làm Thầy dạy dân ngoại trong đức tin và chân lý.\nVậy cha muốn rằng những người đàn ông cầu nguyện trong mọi nơi, hãy giơ lên hai tay thanh sạch, không oán hờn và cạnh tranh.\nĐó là lời Chúa.",
+    "psalm": "Tv 27, 2. 7. 8-9",
+    "psalmRefrain": "Chúc tụng Chúa, bởi Ngài đã nghe tiếng tôi van nài (c. 6).",
+    "psalmText": "Đáp: Chúc tụng Chúa, bởi Ngài đã nghe tiếng tôi van nài (c. 6).\n1. Xin nghe tiếng con van nài, khi con kêu cầu tới Chúa, khi con giang tay hướng về thánh điện của Ngài.\n2. Chúa là mãnh lực và là khiên thuẫn của tôi, lòng tôi tin cậy vào Ngài và đã được Ngài cứu trợ, bởi thế tâm hồn tôi hoan hỉ và tôi xướng ca ngợi khen Ngài.\n3. Chúa là mãnh lực của dân Ngài, là chiến lũy bảo vệ mạng sống người Chúa đã xức dầu. Xin cứu sống dân tộc và chúc phúc cho phần gia nghiệp Chúa, xin hãy chăn nuôi họ, vinh thăng họ tới muôn đời.",
+    "gospelAcclamationText": "Alleluia, alleluia! - Đức Trinh Nữ Maria là người có phúc, Bà xứng đáng lãnh nhận ngành lá tử đạo dưới chân Thập giá Chúa mà không phải chết. - Alleluia.",
+    "gospel": "Ga 19, 25-27",
+    "gospelText": "\"Bà mẹ hiền nhìn xem nỗi khổ hình của người con chí thánh mà đau lòng thổn thức tâ can\"\nTin Mừng Chúa Giêsu Kitô theo Thánh Gioan.\nKhi ấy, đứng gần thập giá Chúa Giêsu có Mẹ Người, cùng với chị Mẹ Người là Maria vợ ông Clopas, và Maria Mađalêna. Khi thấy Mẹ và bên cạnh có môn đệ Người yêu, Chúa Giêsu thưa cùng Mẹ rằng:\"Thưa Bà, này là Con Bà\". Rồi Người lại nói với môn đệ:\"Này là Mẹ con\". Và từ giờ ấy, môn đệ đã lãnh nhận Bà về nhà mình.\nĐó là lời Chúa."
   },
-  "sourceLink": "https://thanhlinh.net/loi-chua-261",
-  "thanhlinhLink": "https://thanhlinh.net/loi-chua-261",
+  "sourceLink": "https://thanhlinh.net/loi-chua-260",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-260",
   "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/09-15.json"
 }

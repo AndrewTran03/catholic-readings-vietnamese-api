@@ -10,16 +10,14 @@
       "expectedDays": 365,
       "missingCount": 29,
       "complete": false,
-      "firstDate": "2025-01-29",
+      "firstDate": "2025-01-30",
       "lastDate": "2025-12-31",
       "sources": {
         "thanhlinh": 336
       },
       "minThanhlinhSlug": 2,
       "maxThanhlinhSlug": 367,
-      "gapDates": [
-        "2025-10-15"
-      ]
+      "gapDates": []
     },
     "2026": {
       "count": 365,
@@ -29,8 +27,8 @@
       "firstDate": "2026-01-01",
       "lastDate": "2026-12-31",
       "sources": {
-        "ktcgkpv": 38,
-        "thanhlinh": 327
+        "ktcgkpv": 23,
+        "thanhlinh": 342
       },
       "minThanhlinhSlug": 368,
       "maxThanhlinhSlug": 732,
@@ -44,8 +42,8 @@
       "firstDate": "2027-01-01",
       "lastDate": "2027-04-17",
       "sources": {
-        "ktcgkpv": 27,
-        "thanhlinh": 80
+        "ktcgkpv": 28,
+        "thanhlinh": 79
       },
       "minThanhlinhSlug": 733,
       "maxThanhlinhSlug": 840,

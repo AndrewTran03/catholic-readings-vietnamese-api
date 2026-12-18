@@ -4,14 +4,19 @@
   "season": "Ordinary Time",
   "source": "thanhlinh",
   "readings": {
-    "firstReading": "Hc 17, 20-28 (Gr 24-29)",
-    "psalm": "Tv 31, 1-2. 5. 6. 7",
-    "psalmRefrain": "Chư vị hiền nhân, hãy vui mừng hân hoan trong Chúa",
-    "psalmText": "Đáp: Chư vị hiền nhân, hãy vui mừng hân hoan trong Chúa\n1. Phúc thay người được tha thứ lỗi lầm, và tội phạm của người được ơn che đậy. Phúc thay người mà Chúa không trách cứ lỗi lầm, và trong lòng người đó chẳng có mưu gian.\n2. Tôi xưng ra cùng Chúa tội phạm của tôi, và lỗi lầm của tôi, tôi đã không che giấu. Tôi nói: “Tôi thú thực cùng Chúa điều gian ác của tôi, và Chúa đã tha thứ tội lỗi cho tôi”.\n3. Bởi thế nên mọi người tín hữu sẽ nguyện cầu cùng Chúa, trong thời buổi khốn khó gian truân. Khi sóng cả ba đào ập tới, chúng sẽ không hại nổi những người này.\n4. Chúa là chỗ dung thân, Chúa giữ tôi khỏi điều nguy khổ; Chúa đùm bọc tôi trong niềm vui ơn cứu độ.",
-    "gospelAcclamationText": "Alleluia, alleluia! – Lạy Chúa, xin hãy phán vì tôi tớ Chúa đang nghe; Chúa có lời ban sự sống đời đời. – Alleluia.\n(Hoặc đọc: Alleluia, alleluia! – Đức Giê-su Ki-tô vốn giàu sang phú quý, nhưng đã trở nên khó nghèo, để lấy cái nghèo của mình mà làm cho anh em trở nên giàu có. – Alleluia)",
-    "gospel": "Mc 10, 17-27"
+    "firstReading": "Hc 27, 5-8",
+    "firstReadingText": "“Đừng ca tụng người nào trước khi nghe người ấy nói”.\nTrích sách Huấn Ca.\nKhi người ta sàng, những rác rến còn lại thế nào, thì nết xấu của một người cũng xuất hiện trong lời nói kẻ ấy như vậy. Lò lửa thì nung luyện bình sành, còn gian nan thì thử những người công chính. Xem trái liền biết cây thế nào, thì nghe lời nói cũng biết tư tưởng lòng người như thể ấy. Đừng ca tụng người nào trước khi nghe người ấy nói, vì lời nói là sự thử thách của con người.\nĐó là lời Chúa.",
+    "psalm": "Tv 91, 2-3. 13-14. 15-16",
+    "psalmRefrain": "Lạy Chúa, thiện hảo thay việc khen ngợi Chúa! (x. c. 2a).",
+    "psalmText": "Đáp: Lạy Chúa, thiện hảo thay việc khen ngợi Chúa! (x. c. 2a).\n1. Thiện hảo thay việc khen ngợi Chúa, và đàn ca danh Ngài, ôi Đấng Tối Cao, hầu loan truyền tình thương Ngài vào buổi sớm, và lòng trung tín Ngài vào lúc ban đêm.\n2. Người hiền đức như cây chà là nở hoa tươi tốt, vươn mình lên như cây hương bá đất Liban. Họ được vun trồng trong nhà Chúa, trong hành lang nhà Thiên Chúa chúng tôi họ nở bông.\n3. Ngay trong tuổi già họ còn sinh trái, họ đầy nhựa sống và họ sống xanh tươi, để họ loan truyền Chúa nhường bao công chính, Chúa là Đá Tảng của tôi, nơi Chúa chẳng có gian tà!",
+    "secondReading": "1 Cr 15, 54-58",
+    "secondReadingText": "“Người đã ban cho chúng ta sự chiến thắng nhờ Đức Giêsu Kitô”.\nTrích thư thứ nhất của Thánh Phaolô Tông đồ gửi tín hữu Côrintô.\nAnh em thân mến, khi xác hay chết này mặc lấy sự trường sinh, thì lúc ấy ứng nghiệm lời đã ghi chép rằng: “Sự chết đã tiêu tan trong chiến thắng”. “Hỡi tử thần, chiến thắng của ngươi ở đâu? Hỡi tử thần, nọc độc của ngươi ở đâu? Nọc độc của sự chết là tội, thế lực của tội là lề luật”. Cảm tạ ơn Thiên Chúa, Đấng đã ban cho chúng ta chiến thắng nhờ Đức Giêsu Kitô, Chúa chúng ta. Cho nên, hỡi anh em thân mến, anh em hãy ăn ở bền đỗ và đừng nao núng; hãy luôn luôn thăng tiến trong công trình của Chúa. Hãy biết rằng công lao khó nhọc của anh em không phải là uổng phí trong Chúa.\nĐó là lời Chúa.",
+    "gospelAcclamation": "Lc 19, 38",
+    "gospelAcclamationText": "Alleluia, alleluia! – Chúc tụng Đức Vua, Đấng nhân danh Chúa mà đến! Bình an trên trời và vinh quang trên các tầng trời. – Alleluia.",
+    "gospel": "Lc 6, 39-45",
+    "gospelText": "“Miệng nói những điều đầy ứ trong lòng”.\nTin Mừng Chúa Giêsu Kitô theo Thánh Luca.\nKhi ấy, Chúa Giêsu phán cùng các môn đệ dụ ngôn này: “Người mù có thể dẫn người mù được chăng? Cả hai lại không sa xuống hố ư? Môn đệ không trọng hơn Thầy: nếu môn đệ được giống như Thầy, thì kể là hoàn hảo rồi.\n“Sao ngươi nhìn cái rác trong mắt anh em, còn cái đà trong chính mắt ngươi thì lại không thấy? Sao ngươi có thể nói với người anh em: ‘Này anh, hãy để tôi lấy cái rác trong con mắt anh’, trong khi chính ngươi không nhìn thấy cái đà trong mắt ngươi? Hỡi kẻ giả hình, hãy lấy cái đà ra khỏi mắt mình trước đã, rồi bấy giờ ngươi sẽ trông rõ để lấy cái rác khỏi mắt anh em ngươi.\n“Không có cây nào tốt mà sinh trái xấu; và ngược lại, cũng không có cây nào xấu mà sinh trái tốt. Thật vậy, cứ xem trái thì biết cây. Người ta không hái được trái vả ở bụi gai, và cũng không hái được trái nho nơi cây dâu đất. Người hiền, bởi lòng tích chứa điều lành, nên phát xuất sự thiện; và kẻ dữ, bởi tích đầy lòng ác, nên phát xuất điều ác: vì lòng đầy, thì miệng mới nói ra”.\nĐó là lời Chúa.\nhttps://bible.usccb.org/bible/readings/030225.cfm"
   },
-  "sourceLink": "https://thanhlinh.net/loi-chua-64",
-  "thanhlinhLink": "https://thanhlinh.net/loi-chua-64",
+  "sourceLink": "https://thanhlinh.net/loi-chua-63",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-63",
   "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/03-02.json"
 }

@@ -4,15 +4,17 @@
   "season": "Ordinary Time",
   "source": "thanhlinh",
   "readings": {
-    "firstReading": "1 Tm 3, 14-16",
-    "psalm": "Tv 110, 1-2. 3-4. 5-6",
-    "psalmRefrain": "Vĩ đại thay công cuộc của Chúa (c. 2a).",
-    "psalmText": "Đáp: Vĩ đại thay công cuộc của Chúa (c. 2a).\n1. Tôi sẽ ca tụng Chúa hết lòng, trong nhóm hiền nhân và trong Công hội. Vĩ đại thay công cuộc của Chúa tôi, thực đáng cho những người mến yêu quan tâm học hỏi!\n2. Công cuộc của Chúa là sự hùng vĩ oai nghiêm, và đức công minh của Người muôn đời tồn tại. Chúa đã làm những điều lạ lùng đáng nhớ, Người thực là Đấng nhân hậu từ bi.\n3. Chúa đã ban lương thực cho những ai tôn sợ Người, cho tới muôn đời Người vẫn nhớ lời minh ước. Chúa tỏ cho dân Người thấy công cuộc quyền năng của Người, hầu ban cho họ được phần sản nghiệp của chư dân.",
-    "gospelAcclamation": "Ga 6:63c, 68c",
-    "gospelAcclamationText": "Alleluia, alleluia! - Lạy Chúa, Lời Chúa là Thần Khí và là Sự Sống; Chúa có những Lời đem lại sự sống đời đời. - Alleluia.",
-    "gospel": "Lc 7, 31-35"
+    "firstReading": "1 Tm 3, 1-13",
+    "firstReadingText": "\"Vị chủ tịch giáo đoàn phải là người không ai trách cứ được: các vị phụ tá cũng vậy, phải nắm giữ mầu nhiệm đức tin trong lương tâm trong sạch\".\nTrích thư thứ nhất của Thánh Phaolô Tông đồ gửi Timôthêu.\nĐây là lời chân thật: Nếu ai ao ước chức chủ tịch giáo đoàn, thì đó là ước ao một nhiệm vụ tốt đẹp. Vậy vị chủ tịch giáo đoàn phải là người không có ai trách cứ được, người chỉ kết hôn một lần, ăn ở tiết độ, khôn ngoan, thanh lịch, đoan trang, hiếu khách, biết giảng dạy, không mê rượu chè, không gây gỗ, nhưng hoà nhã: không cạnh tranh, không tham lam, nhưng biết cai quản gia đình mình, dạy con cái biết vâng phục và tiết hạnh. Nếu ai không biết cai quản gia đình mình, thì làm sao coi sóc được cộng đoàn Thiên Chúa? Vị chủ tịch giáo đoàn không phải là tân tòng, kẻo cậy mình kiêu căng mà sa vào án phạt của ma quỷ. Người phải có tiếng tốt nơi người ngoại, kẻo bị ô danh và sa lưới ma quỷ.\nCũng thế, những người phụ tá phải đoan trang, không ăn nói nước đôi, không nghiện rượu, không tìm lợi cách đê tiện, nhưng phải nắm giữ mầu nhiệm đức tin trong lương tâm thanh sạch. Những kẻ ấy phải được thử thách trước, rồi nếu không có gì đáng trách, thì mới được phục vụ. Người phụ nữ cũng vậy, phải đoan trang, không nói hành, phải tiết độ và trung tín trong mọi sự. Các vị phụ tá phải là người chỉ kết hôn một lần: biết coi sóc con cái và nhà cửa mình. Vì những phụ tá khi thi hành đứng đắn chức vụ, sẽ được lên bậc cao trọng và sẽ đầy hiên ngang trong lòng tin vào Đức Giêsu Kitô.\nĐó là lời Chúa.",
+    "psalm": "Tv 100, 1-2ab. 2cd-3ab. 5. 6",
+    "psalmRefrain": "Con sẽ sống theo lòng vô tội (c. 2b).",
+    "psalmText": "Đáp: Con sẽ sống theo lòng vô tội (c. 2b).\n1. Con sẽ ca ngợi tình thương và đức công minh, lạy Chúa, con sẽ đàn hát mừng Ngài. Con sẽ tiến thân trên đường liêm khiết, khi nào Chúa sẽ đến viếng thăm con?\n2. Con sẽ sống theo lòng vô tội trong nơi cung thất của con. Con sẽ không để bày ra trước mắt một chút chuyện chi gian trá.\n3. Ai bí mật nói xấu người lân cận, con sẽ tiêu diệt thứ người này. Hạng người mắt nhìn cao và lòng kiêu hãnh, hạng người đó con cũng không dung.\n4. Mắt con theo dõi những người trung thành trong đất nước, để họ cùng được cư ngụ với con. Ai sinh sống theo đường liêm khiết, con người đó sẽ được hầu hạ con.",
+    "gospelAcclamation": "Lc 7:16",
+    "gospelAcclamationText": "Alleluia, alleluia! - Vị ngôn sứ vĩ đại đã xuất hiện giữa chúng ta, và Thiên Chúa đã viếng thăm dân Người. - Alleluia.",
+    "gospel": "Lc 7, 11-17",
+    "gospelText": "\"Hỡi thanh niên, Ta truyền cho ngươi hãy chỗi dậy\".\nTin Mừng Chúa Giêsu Kitô theo Thánh Luca.\nKhi ấy, Chúa Giêsu đến một thành gọi là Naim. Các môn đệ và đám đông dân chúng cùng đi với Người. Khi Người đến gần cửa thành, thì gặp người ta đang khiêng đi chôn người con trai duy nhất của một bà goá kia và có đám đông dân thành đi đưa xác với mẹ nó. Trông thấy bà, Chúa động lòng thương và bảo bà rằng:\"Đừng khóc nữa\". Đoạn tiến lại gần, Người chạm đến quan tài và những người khiêng đứng lại. Bấy giờ Người phán:\"Hỡi thanh niên, Ta truyền cho ngươi hãy chỗi dậy\". Người chết liền ngồi lên và bắt đầu nói. Rồi Người trao lại cho mẹ nó.\nMọi người đều sợ hãi và ngợi khen Thiên Chúa rằng:\"Một tiên tri cao cả đã xuất hiện giữa chúng ta, và Thiên Chúa đã thăm viếng dân Người\". Và việc này đã loan truyền danh tiếng Người trong toàn cõi Giuđêa và khắp vùng lân cận.\nĐó là lời Chúa."
   },
-  "sourceLink": "https://thanhlinh.net/loi-chua-262",
-  "thanhlinhLink": "https://thanhlinh.net/loi-chua-262",
+  "sourceLink": "https://thanhlinh.net/loi-chua-261",
+  "thanhlinhLink": "https://thanhlinh.net/loi-chua-261",
   "apiEndpoint": "https://andrewtran03.github.io/catholic-readings-vietnamese-api/readings/2025/09-16.json"
 }
