@@ -32,6 +32,7 @@ Base URL: `https://andrewtran03.github.io/catholic-readings-vietnamese-api/`
   "monthDay": "1/1",
   "season": "Christmas",
   "source": "ktcgkpv",
+  "title": "Cuối tuần Bát Nhật Giáng Sinh - THÁNH MA-RI-A, ĐỨC MẸ CHÚA TRỜI",
   "readings": {
     "firstReading": "Ds 6,22-27",
     "firstReadingText": "Khi chúng kêu cầu danh Ta cho con cái Ít-ra-en, Ta sẽ ban phúc lành.\nBài trích sách Dân số.\nĐức Chúa phán với ông Mô-sê: ...",
@@ -59,6 +60,7 @@ Base URL: `https://andrewtran03.github.io/catholic-readings-vietnamese-api/`
   "monthDay": "4/4",
   "season": "Holy Week",
   "source": "thanhlinh",
+  "title": "Vọng Phục Sinh",
   "readings": {
     "firstReading": "St 1, 1 – 2, 2 {hoặc 1, 1. 26-31a}",
     "firstReadingText": "“Thiên Chúa thấy mọi sự Người đã làm thật là tốt đẹp”.\nTrích sách Sáng Thế.\nTừ nguyên thuỷ ...",

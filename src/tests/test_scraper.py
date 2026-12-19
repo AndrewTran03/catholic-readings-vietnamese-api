@@ -71,6 +71,7 @@ def test_fixture_solemnity_jan_1_2026():
     parsed_date, rec = parse_thanhlinh_html(_load_fixture(368), slug=368)
     assert parsed_date == date(2026, 1, 1) and rec is not None
     assert rec["season"] == "Christmas"
+    assert rec["title"] == "Thánh Ma-ri-a Mẹ Thiên Chúa"
     r = rec["readings"]
     assert r["firstReading"] == "Ds 6, 22-27"
     assert r["firstReadingText"].startswith('"Họ sẽ kêu cầu danh Ta')
@@ -110,6 +111,7 @@ def test_fixture_ash_wednesday_stops_before_mung_2_tet():
     parsed_date, rec = parse_thanhlinh_html(_load_fixture(416), slug=416)
     assert parsed_date == date(2026, 2, 18) and rec is not None
     assert rec["season"] == "Lent"
+    assert rec["title"] == "Thứ Tư lễ tro"
     r = rec["readings"]
     assert r["firstReading"] == "Ge 2, 12-18"
     assert "Trích sách Tiên tri Giô-en." in r["firstReadingText"]
@@ -297,6 +299,7 @@ def test_option_b_ktcgkpv_matches_us_aligned_option_and_rejects_vn_mismatch():
         reference_readings={"firstReading": "Kh 11, 4-12", "gospel": "Lc 20, 27-40"},
     )
     assert rec is not None
+    assert rec["title"] == "Ngày thường"
     assert rec["readings"]["firstReading"] == "Kh 11,4-12"
     assert rec["readings"]["gospel"] == "Lc 20,27-40"
 
@@ -395,13 +398,17 @@ def test_ktcgkpv_christmas_eve_and_day_preserve_additional_masses():
         thanhlinh_link="https://thanhlinh.net/loi-chua-725",
     )
     assert rec is not None
+    assert rec["title"] == "Thánh lễ Ban Sáng"
     assert rec["readings"]["firstReading"] == "2 Sm 7,1-5"
     assert len(rec["additionalMasses"]) == 2
     assert rec["additionalMasses"][0]["readings"]["firstReading"] == "Is 62,1-5"
     assert rec["additionalMasses"][1]["readings"]["firstReading"] == "Is 9,1-6"
     keys = list(rec.keys())
     assert (
-        keys.index("sourceLink")
+        keys.index("source")
+        < keys.index("title")
+        < keys.index("readings")
+        < keys.index("sourceLink")
         < keys.index("thanhlinhLink")
         < keys.index("apiEndpoint")
         < keys.index("additionalMasses")
@@ -675,3 +682,64 @@ def test_2025_thanhlinh_edge_cases_and_override():
     )
     may1_date, _ = parse_thanhlinh_html(html_yearless_usccb, slug=123)
     assert may1_date == date(2025, 5, 1)
+
+
+@pytest.mark.unit()
+def test_title_extraction_for_ktcgkpv_and_thanhlinh():
+    # thanhlinh normalizes U+00D0 ('Ð') in sub-heading titles (loi-chua-512: 'Ðức Trinh Nữ Maria, Mẹ Hội Thánh')
+    _, rec_512 = parse_thanhlinh_html(_load_fixture(512), slug=512)
+    assert rec_512 is not None
+    assert rec_512["title"] == "Đức Trinh Nữ Maria, Mẹ Hội Thánh"
+    assert "\u00d0" not in rec_512["title"]
+
+    # thanhlinh single non-date subheading uses that heading cleanly (loi-chua-488: 'Tuần 4 Mùa phục sinh Năm chẵn')
+    _, rec_488 = parse_thanhlinh_html(_load_fixture(488), slug=488)
+    assert rec_488 is not None
+    assert rec_488["title"] == "Tuần 4 Mùa phục sinh Năm chẵn"
+
+    # thanhlinh multi-Mass page appends the selected primary Mass name (loi-chua-725: 'Lễ Vọng')
+    _, rec_725 = parse_thanhlinh_html(_load_fixture(725), slug=725)
+    assert rec_725 is not None
+    assert rec_725["title"] == "Tuần 4 Mùa vọng Năm lẻ - Lễ Vọng"
+
+    # ktcgkpv prefers daily_title when display_text is generic 'Ngày thường'
+    payload_daily = {
+        "success": True,
+        "data": {
+            "mass_reading": [
+                {
+                    "date_info": {"season": "ADV", "daily_title": "Chúa Nhật Tuần IV - Mùa Vọng"},
+                    "display_text": "Ngày thường",
+                    "reading1": [{"INDEXING": "Mk 5,1-4a", "INDEXING_2": "Tv 79,2-3"}],
+                    "gospel": [{"INDEXING": "Lc 1,39-45", "CONTENT_2": "<p>Ha-lê-lui-a.</p>"}],
+                    "is_special": False,
+                }
+            ]
+        },
+    }
+    rec_daily = parse_ktcgkpv_payload(payload_daily, date(2026, 12, 20))
+    assert rec_daily is not None
+    assert rec_daily["title"] == "Chúa Nhật Tuần IV - Mùa Vọng"
+
+    # ktcgkpv combines main_title and sub_title when distinct
+    payload_jan1 = {
+        "success": True,
+        "data": {
+            "mass_reading": [
+                {
+                    "date_info": {
+                        "season": "CHR",
+                        "main_title": "Cuối tuần Bát Nhật Giáng Sinh",
+                        "sub_title": "THÁNH MA-RI-A, ĐỨC MẸ CHÚA TRỜI",
+                    },
+                    "display_text": "THÁNH MA-RI-A",
+                    "reading1": [{"INDEXING": "Ds 6,22-27", "INDEXING_2": "Tv 66,2-3"}],
+                    "gospel": [{"INDEXING": "Lc 2,16-21", "CONTENT_2": "<p>Ha-lê-lui-a.</p>"}],
+                    "is_special": False,
+                }
+            ]
+        },
+    }
+    rec_jan1 = parse_ktcgkpv_payload(payload_jan1, date(2027, 1, 1))
+    assert rec_jan1 is not None
+    assert rec_jan1["title"] == "Cuối tuần Bát Nhật Giáng Sinh - THÁNH MA-RI-A, ĐỨC MẸ CHÚA TRỜI"
