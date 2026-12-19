@@ -122,6 +122,11 @@ def validate_file(year: int, path: Path) -> Tuple[List[str], List[str]]:
         errors.append(f"Invalid season: {data.get('season')}")
     if data.get("source") not in VALID_SOURCES:
         errors.append(f"Invalid source: {data.get('source')}")
+    title = data.get("title")
+    if not isinstance(title, str) or not title.strip():
+        errors.append("Missing title")
+    elif "\u00d0" in title or "\u00f0" in title:
+        errors.append("title contains unnormalized U+00D0/U+00F0 character")
     if data.get("apiEndpoint") != f"{API_BASE}/readings/{year}/{expected_name}":
         errors.append(f"apiEndpoint mismatch: {data.get('apiEndpoint')}")
 

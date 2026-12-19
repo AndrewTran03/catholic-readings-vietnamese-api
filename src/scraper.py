@@ -462,6 +462,23 @@ def _match_ktcg_mass_to_reference(
     return None
 
 
+def _build_ktcg_title(mass: Dict[str, Any]) -> str:
+    """Build a clean liturgical day title from a `ktcgkpv.org` mass entry."""
+    date_info = mass.get("date_info") or {}
+    main_title = clean_line(str(date_info.get("main_title") or ""))
+    sub_title = clean_line(str(date_info.get("sub_title") or ""))
+    daily_title = clean_line(str(date_info.get("daily_title") or ""))
+    display_text = clean_line(str(mass.get("display_text") or ""))
+
+    if main_title and sub_title:
+        if sub_title.lower() in main_title.lower():
+            return main_title
+        if main_title.lower() in sub_title.lower():
+            return sub_title
+        return f"{main_title} - {sub_title}"
+    return daily_title or sub_title or main_title or display_text
+
+
 def parse_ktcgkpv_payload(
     payload: Dict[str, Any],
     target_date: date,
@@ -525,21 +542,25 @@ def parse_ktcgkpv_payload(
     if selected_idx is None or not selected_readings:
         return None
 
-    date_info = masses[selected_idx].get("date_info") or {}
+    selected_mass = masses[selected_idx]
+    date_info = selected_mass.get("date_info") or {}
     season = (
         "Holy Week"
         if is_holy_week(target_date)
         else KTCG_SEASONS.get(str(date_info.get("season") or "").upper().strip(), "Ordinary Time")
     )
+    title = _build_ktcg_title(selected_mass)
 
     record: Dict[str, Any] = {
         "date": target_date.isoformat(),
         "monthDay": f"{target_date.month}/{target_date.day}",
         "season": season,
         "source": "ktcgkpv",
-        "readings": selected_readings,
-        "sourceLink": KTCG_URL,
     }
+    if title:
+        record["title"] = title
+    record["readings"] = selected_readings
+    record["sourceLink"] = KTCG_URL
     if thanhlinh_link:
         record["thanhlinhLink"] = thanhlinh_link
     record["apiEndpoint"] = f"{API_BASE}/readings/{target_date.year}/{target_date.month:02d}-{target_date.day:02d}.json"
@@ -1017,17 +1038,26 @@ def parse_thanhlinh_html(html: str, slug: int) -> Tuple[Optional[date], Optional
     else:
         season = next((eng for vi, eng in VIET_SEASONS if vi in combined_sub), "Ordinary Time")
 
+    non_date_subheadings = [clean_line(h) for h in subheadings if DATE_DMY_RE.search(h) is None]
+    title = non_date_subheadings[-1] if non_date_subheadings else ""
+    if primary_idx is not None and len(named_chunks) > 1:
+        mass_name = clean_line(named_chunks[primary_idx][0])
+        if mass_name and mass_name.lower() not in title.lower():
+            title = f"{title} - {mass_name}" if title else mass_name
+
     tl_url = f"{THANHLINH_BASE}/loi-chua-{slug}"
     record: Dict[str, Any] = {
         "date": parsed_date.isoformat(),
         "monthDay": f"{parsed_date.month}/{parsed_date.day}",
         "season": season,
         "source": "thanhlinh",
-        "readings": readings,
-        "sourceLink": tl_url,
-        "thanhlinhLink": tl_url,
-        "apiEndpoint": f"{API_BASE}/readings/{parsed_date.year}/{parsed_date.month:02d}-{parsed_date.day:02d}.json",
     }
+    if title:
+        record["title"] = title
+    record["readings"] = readings
+    record["sourceLink"] = tl_url
+    record["thanhlinhLink"] = tl_url
+    record["apiEndpoint"] = f"{API_BASE}/readings/{parsed_date.year}/{parsed_date.month:02d}-{parsed_date.day:02d}.json"
 
     # Capture secondary Masses on multi-Mass pages (e.g., Vigil + Day on 06-24/06-29, Midnight/Dawn on 12-24)
     if primary_idx is not None and len(named_chunks) > 1:

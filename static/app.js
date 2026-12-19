@@ -58,6 +58,7 @@
  * @typedef {Object} DailyReadingPayload
  * @property {string} date
  * @property {string} season
+ * @property {string} [title]
  * @property {string} sourceLink
  * @property {string} [thanhlinhLink]
  * @property {ReadingsContent} [readings]
@@ -298,8 +299,13 @@ async function loadReadings() {
       ? `<p><a href="${escapeHtml(verifyUrl)}" target="_blank" rel="noopener">Verify source</a></p>`
       : "";
 
+    const titleHtml = hasText(data.title)
+      ? `<p class="reading-title"><strong>${escapeHtml(data.title)}</strong></p>`
+      : "";
+
     cardEl.innerHTML = `
         <h3>${escapeHtml(data.date)} &mdash; ${escapeHtml(data.season)}</h3>
+        ${titleHtml}
         ${renderReadingsBlock(r)}
         ${additionalMassesHtml}
         ${verifyHtml}
